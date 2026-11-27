@@ -121,12 +121,12 @@ write('fr/legal/versions.html', page('fr', 'Versions antérieures · Plugin Entr
 
 # ---------- sales pages ----------
 GAL = {
- 'en': [('chart-1-en.jpg', 'Competitive landscape (Lyon)'), ('chart-2-en.jpg', 'Profit per order (Austin)'),
-        ('chart-3-en.jpg', 'Market size (Toronto)'), ('chart-4-en.jpg', 'Ecosystem strengths and gaps (Kigali)'),
-        ('chart-5-en.jpg', 'Cash runway with a raise (Berlin)'), ('chart-6-en.jpg', 'Hard investor questions (Accra)')],
- 'fr': [('chart-1-fr.jpg', 'Paysage concurrentiel (Mauricie)'), ('chart-2-fr.jpg', 'Contexte du marché (Mauricie)'),
-        ('chart-3-fr.jpg', "Modèle d'affaires (Bruxelles)"), ('chart-4-fr.jpg', "Économie unitaire d'une heure de soins (Bruxelles)"),
-        ('chart-5-fr.jpg', 'Piste de trésorerie sans nouvelle levée')],
+ 'en': [('chart-1-en.jpg', "Porter's five forces"), ('chart-2-en.jpg', 'Unit economics'),
+        ('chart-3-en.jpg', 'Market size (TAM, SAM, SOM)'), ('chart-4-en.jpg', 'Ecosystem pillars'),
+        ('chart-5-en.jpg', 'Cash runway with a fundraise'), ('chart-6-en.jpg', 'Hard investor questions')],
+ 'fr': [('chart-1-fr.jpg', 'Les cinq forces de Porter'), ('chart-2-fr.jpg', 'Analyse PEST'),
+        ('chart-3-fr.jpg', 'Business Model Canvas'), ('chart-4-fr.jpg', 'Économie unitaire'),
+        ('chart-5-fr.jpg', 'Piste de trésorerie')],
 }
 PLAN = [('plan-1-01.jpg', 'Cover'), ('plan-5-05.jpg', 'Contents'), ('plan-8-08.jpg', 'Analysis page'), ('plan-18-18.jpg', 'Chart page')]
 
@@ -135,7 +135,7 @@ def gallery(lang):
     out = f'<div class="gallery">{figs}</div>'
     if lang == 'en':
         pages = ''.join(f'<figure><img src="/img/{f}" alt="Sample plan: {a}" loading="lazy"><figcaption>{a}</figcaption></figure>' for f, a in PLAN)
-        out += ('<h3>A sample full business plan</h3><p class="small">ThermoPass is a fictional test venture (Québec City heat-pump retrofits). '
+        out += ('<h3>A sample full business plan</h3><p class="small">ThermoPass is a fictional test venture (heat-pump retrofits). '
                 '65 pages and 30 charts, written by the plugin in one pass.</p>' f'<div class="pages">{pages}</div>')
     return out
 
@@ -149,7 +149,8 @@ def sales(lang):
     seeh = '## See real output' if lang == 'en' else '## Voyez de vrais résultats'
     a, b = mid.split(seeh)
     b_head, b_rest = b.split('\n## ', 1)
-    body_mid = md(a) + f'<section id="output"><h2>{seeh[3:]}</h2>{gallery(lang)}</section>' + md('## ' + b_rest)
+    output = f'<section id="output"><h2>{seeh[3:]}</h2>{gallery(lang)}</section>'
+    body_mid = md(a) + md('## ' + b_rest)
     body_mid = re.sub(r'<h2 id="[^"]*">', '<h2>', body_mid)
     t = T[lang]
     if lang == 'en':
@@ -176,7 +177,7 @@ def sales(lang):
         aff = f'<section id="affiliates" class="free"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% (about US$14.70) on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>'
     else:
         aff = f'<section id="affilies" class="free"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% (environ 14,70{NB}$ US) sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>'
-    body = hero + linkify(body_mid) + free + aff + cta
+    body = hero + output + linkify(body_mid) + free + aff + cta
     write('index.html' if lang == 'en' else 'fr/index.html', page(lang, title, body, '/fr/' if lang == 'en' else '/', desc))
 
 sales('en'); sales('fr')

@@ -33,7 +33,7 @@ Communiquez avec cette personne pour toute question, demande ou plainte concerna
 | Données de téléchargement de l'Édition gratuite | Adresse courriel, prénom (si le formulaire le demande), date du téléchargement | Vous, au moyen du formulaire de téléchargement |
 | Données de la liste d'envoi | Adresse courriel, prénom (s'il est fourni), la preuve de votre consentement (date, heure, formulaire utilisé, texte que vous avez accepté et, si notre fournisseur de services de courriel l'enregistre, votre adresse IP), ainsi que l'ouverture de nos courriels et les clics sur leurs liens (si notre fournisseur de services de courriel les enregistre) | Vous, lorsque vous vous inscrivez ; notre fournisseur de services de courriel |
 | Données de soutien | Vos messages et tout ce que vous choisissez de nous envoyer | Vous, lorsque vous communiquez avec nous |
-| Données du site Web | Données techniques que l'hébergeur de notre site Web enregistre pour faire fonctionner le site et en assurer la sécurité, comme l'adresse IP, le type de navigateur, les pages demandées et l'heure de la demande. Aucune donnée d'analyse ni de publicité [par défaut — à modifier au besoin]. Voir la section 11. | Votre navigateur, par l'intermédiaire de notre site Web |
+| Données du site Web | Données techniques que l'hébergeur de notre site Web enregistre pour faire fonctionner le site et en assurer la sécurité, comme l'adresse IP, le type de navigateur, les pages demandées et l'heure de la demande. Seulement si vous acceptez les témoins publicitaires : les données que Meta, LinkedIn et TikTok recueillent au moyen de leurs balises sur notre site (pages consultées, clics sur les boutons, renseignements sur le navigateur et l'appareil, identifiants de témoins), qu'ils peuvent associer à votre compte sur leur plateforme. Voir la section 11. | Votre navigateur, par l'intermédiaire de notre site Web |
 
 Le Revendeur et ses processeurs de paiement recueillent directement vos données de paiement. Leurs propres politiques de confidentialité s'appliquent à cette collecte.
 
@@ -48,6 +48,8 @@ Le Revendeur et ses processeurs de paiement recueillent directement vos données
 | Envoyer par courriel des nouvelles, des conseils et des offres | Données de la liste d'envoi | Consentement |
 | Livrer l'Édition gratuite | Données de téléchargement de l'Édition gratuite | Exécution d'un contrat (ou mesures prises à votre demande) |
 | Faire fonctionner notre site Web et en assurer la sécurité | Données du site Web | Intérêts légitimes (garder le site fonctionnel et sûr) |
+| Mesurer nos publicités sur Facebook, Instagram, LinkedIn et TikTok et les montrer aux personnes susceptibles d'être intéressées | Données du site Web (balises publicitaires) | Consentement |
+| Rémunérer l'affilié qui vous a recommandé, le cas échéant | Données de commande (code de recommandation) | Intérêts légitimes (rémunérer nos partenaires) |
 
 Nous utilisons les renseignements personnels uniquement à ces fins, ou à une fin compatible permise par la loi. Si nous souhaitons les utiliser à une nouvelle fin, nous vous demanderons d'abord votre consentement lorsque la loi l'exige.
 
@@ -59,9 +61,10 @@ Nous communiquons des renseignements personnels uniquement aux fournisseurs de s
 
 | Destinataire | Rôle | Emplacement |
 |---|---|---|
-| [nom du revendeur] | Revendeur et marchand officiel (merchant of record) : paiement en ligne, encaissement, taxes, reçus, remboursements | [emplacement du revendeur] |
+| [nom du revendeur] | Revendeur et marchand officiel (merchant of record) : paiement en ligne, encaissement, taxes, reçus, remboursements, suivi des recommandations d'affiliés | [emplacement du revendeur] |
 | Processeurs de paiement utilisés par le Revendeur | Traitement des paiements | Selon la politique de confidentialité du Revendeur |
 | [fournisseur de services de courriel] | Envoi des avis de mise à jour et des courriels de marketing | [emplacement du fournisseur de services de courriel] |
+| Meta (Facebook, Instagram), LinkedIn et TikTok | Mesure et ciblage publicitaires, seulement si vous acceptez les témoins publicitaires | États-Unis et autres pays, selon leurs politiques de confidentialité |
 | [hébergeur du site Web] | Hébergement de notre site Web et de nos pages de téléchargement | [emplacement de l'hébergeur du site Web] |
 | [fournisseur de courriel d'entreprise] | Notre courriel d'entreprise et notre boîte de soutien, et le stockage de nos dossiers | [emplacement du fournisseur de courriel d'entreprise] |
 | Conseillers professionnels (par exemple un comptable) | Conseils, sous le sceau de la confidentialité | Québec / Canada |
@@ -117,7 +120,9 @@ Selon votre lieu de résidence, vous pouvez :
 
 ## 11. Témoins (cookies) et technologies similaires
 
-Notre site Web utilise uniquement les témoins strictement nécessaires à son fonctionnement. Nous n'utilisons pas de témoins d'analyse ni de témoins publicitaires, ni aucune autre technologie permettant de vous identifier, de vous localiser ou d'effectuer votre profilage [par défaut — à modifier au besoin]. Si nous ajoutons un jour de tels outils, ils seront désactivés par défaut, ne fonctionneront que si vous les acceptez, et nous mettrons d'abord la présente politique à jour.
+Notre site Web utilise les balises publicitaires de Meta (Facebook, Instagram), de LinkedIn et de TikTok. Elles sont désactivées par défaut et ne fonctionnent que si vous les acceptez dans le bandeau de témoins. Elles nous permettent de savoir quelles publicités amènent des visiteurs et de montrer nos publicités aux personnes susceptibles d'être intéressées ; ces plateformes peuvent associer ces données à votre compte chez elles. Si vous refusez, rien n'est chargé et le site fonctionne de la même façon. Vous pouvez modifier votre choix en tout temps au moyen du lien « Paramètres des témoins » au bas de chaque page. Votre choix est enregistré dans votre navigateur.
+
+Si vous arrivez par le lien d'un affilié, le Revendeur enregistre le code de recommandation afin que l'affilié soit rémunéré. Il le fait selon sa propre politique.
 
 Les pages de paiement sont exploitées par le Revendeur, qui y dépose ses propres témoins selon sa propre politique.
 

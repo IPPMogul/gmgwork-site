@@ -82,6 +82,7 @@ def footer(lang):
     links = ' · '.join(f'<a href="/{d[i]}">{d[ti]}</a>' for d in DOCS)
     seller = 'Youssoupha Gueye · 4-7305 Rue de Chambéry, Brossard, QC, Canada'
     return (f'<footer><p>{links} · <a href="mailto:{SUPPORT}">{t["contact"]}</a> · '
+            f'<a href="#" onclick="gmgCookieSettings(event)">{"Cookie settings" if lang=="en" else "Paramètres des témoins"}</a> · '
             f'<a href="{t["other_home"]}" lang="{"fr" if lang=="en" else "en"}">{t["other"]}</a></p>'
             f'<p>© 2026 {seller}</p><p class="small">{t["foot_note"]}</p></footer>')
 
@@ -94,7 +95,8 @@ def page(lang, title, body, other_url, desc=''):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
-<link rel="stylesheet" href="/assets/style.css"></head>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/consent.js" defer></script></head>
 <body><header class="top"><a class="brand" href="{t['home']}">Entrepreneur Plugin</a>
 <nav><a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''
@@ -170,7 +172,11 @@ def sales(lang):
 <p class="small">Offerte sous la <a href="/fr/legal/licence-edition-gratuite.html">Licence de l'édition gratuite</a>. Elle s'installe comme l'édition payante (voir «{NB}Comment ça marche{NB}»).</p></section>'''
         cta = f'''<section class="cta"><h2>Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#gratuit">{t['free']}</a></p></section>'''
         title, desc = "Plugin Entrepreneur pour Claude : coach en démarrage d'entreprise et plan d'affaires", "11 compétences en entrepreneuriat pour Claude et un plan d'affaires complet dans Word. 49 $ US, paiement unique."
-    body = hero + linkify(body_mid) + free + cta
+    if lang == 'en':
+        aff = f'<section id="affiliates" class="free"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% (about US$14.70) on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>'
+    else:
+        aff = f'<section id="affilies" class="free"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% (environ 14,70{NB}$ US) sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>'
+    body = hero + linkify(body_mid) + free + aff + cta
     write('index.html' if lang == 'en' else 'fr/index.html', page(lang, title, body, '/fr/' if lang == 'en' else '/', desc))
 
 sales('en'); sales('fr')

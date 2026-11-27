@@ -34,3 +34,6 @@ mark.todo{background:#ffe08a;padding:0 2px}
 footer{border-top:1px solid var(--line);max-width:1040px;margin:0 auto;padding:20px 24px 40px;font-size:.9rem;color:var(--muted)}
 footer a{color:var(--muted)}
 @media(max-width:640px){body{font-size:17px}h1{font-size:1.8rem}}
+#consent{position:fixed;left:16px;right:16px;bottom:16px;max-width:640px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.15);padding:12px 18px;font-size:.92rem;z-index:50}
+#consent button{font:600 .95rem "Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;padding:9px 18px;border-radius:6px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin-right:8px}
+#consent button[data-v=yes]{background:var(--ink);color:#fff}

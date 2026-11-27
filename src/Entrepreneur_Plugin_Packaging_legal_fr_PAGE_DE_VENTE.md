@@ -76,7 +76,7 @@ Note de mise en page : aperçu de 4 images de pages d'un plan type (couverture,
 
 **De quoi ai-je besoin ?** D'un forfait Claude qui prend en charge les plugins, avec l'exécution de code et la création de fichiers activées (elles servent aux graphiques et aux documents Word). Le plugin fonctionne dans les conversations sur le Web, dans l'application Claude Desktop et dans Cowork.
 
-**Est-ce un abonnement ?** Non. 49 $ US une seule fois, toutes les mises à jour 1.x comprises.
+**Est-ce un abonnement ?** Non. 49 $ US une seule fois, et toutes les nouvelles versions publiées dans les 12 mois suivant votre achat sont gratuites.
 
 **Est-ce que ça fonctionne dans mon pays ?** Oui. Le plugin n'est lié à aucune région et vous demande où vous exercez vos activités quand c'est important.
 
@@ -88,7 +88,7 @@ Note de mise en page : aperçu de 4 images de pages d'un plan type (couverture,
 
 **Puis-je obtenir un remboursement ?** Le plugin est téléchargé instantanément ; nous n'offrons donc pas de remboursement en cas de changement d'avis, sauf si la loi vous y donne droit, par exemple si le fichier ne fonctionne pas comme décrit. Si quelque chose ne fonctionne pas, écrivez à [courriel du soutien] et nous corrigerons le problème. Au moment du paiement, on demande aux acheteurs de l'Union européenne et du Royaume-Uni de consentir à la livraison immédiate, ce qui met fin au droit de rétractation de 14 jours dès le début du téléchargement. Vous hésitez ? Essayez d'abord l'édition gratuite pour voir si le plugin convient à votre configuration. Modalités complètes de remboursement : Conditions du produit, section 7 ([URL des Conditions du produit]).
 
-**Que permet la licence ?** Une personne (celle dont l'adresse courriel figure sur la commande), un nombre illimité de projets d'entreprise, toutes les mises à jour 1.x comprises. Merci de ne pas partager le fichier et de ne pas laisser d'autres personnes utiliser votre copie. Ce que vous créez avec le plugin vous appartient. Pour les équipes, les incubateurs et les établissements d'enseignement, écrivez à [courriel du soutien]. Lire la licence : [URL de la licence].
+**Que permet la licence ?** Une personne (celle dont l'adresse courriel figure sur la commande), un nombre illimité de projets d'entreprise, et les nouvelles versions gratuites pendant 12 mois. Merci de ne pas partager le fichier et de ne pas laisser d'autres personnes utiliser votre copie. Ce que vous créez avec le plugin vous appartient. Pour les équipes, les incubateurs et les établissements d'enseignement, écrivez à [courriel du soutien]. Lire la licence : [URL de la licence].
 
 **Qui le vend ?** Le plugin est conçu à Montréal par [nom légal du vendeur]. Le paiement, l'encaissement et les taxes de vente sont gérés par [nom du revendeur], notre revendeur autorisé.
 

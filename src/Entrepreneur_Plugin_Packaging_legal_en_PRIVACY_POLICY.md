@@ -41,7 +41,7 @@ The Reseller and its payment processors collect your payment details directly. T
 
 | Purpose | Information used | EU/UK legal basis |
 |---|---|---|
-| Deliver the Plugin, manage your licence and send 1.x updates | Order data | Performance of a contract |
+| Deliver the Plugin, manage your licence and send new versions | Order data | Performance of a contract |
 | Answer support requests | Order data, support data | Performance of a contract; legitimate interests (helping you) |
 | Keep accounting and tax records | Order data | Legal obligation |
 | Prevent fraud and licence abuse | Order data | Legitimate interests (protecting our product) |
@@ -84,7 +84,7 @@ For EU and UK residents: we are based in Canada. EU and UK law recognise Canada 
 
 | Information | How long |
 |---|---|
-| Order data | 7 years after the end of the year of your order, for tax and accounting records [default — change if needed], or longer while you can still receive 1.x updates |
+| Order data | 7 years after the end of the year of your order, for tax and accounting records [default — change if needed], or longer while you can still receive free new versions |
 | Email-list data | Until you unsubscribe [default — change if needed]. We then keep a suppression record (your email and the date you unsubscribed) so we don't email you again, and your consent record for 3 years after you unsubscribe [default — change if needed] to prove consent |
 | Free Edition download data | 24 months after your download [default — change if needed], unless you also joined the email list |
 | Support data | 2 years after the request is closed [default — change if needed] |

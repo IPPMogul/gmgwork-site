@@ -41,7 +41,7 @@ Le Revendeur et ses processeurs de paiement recueillent directement vos données
 
 | Fin | Renseignements utilisés | Fondement juridique (UE et Royaume-Uni) |
 |---|---|---|
-| Livrer le Plugin, gérer votre licence et envoyer les mises à jour 1.x | Données de commande | Exécution d'un contrat |
+| Livrer le Plugin, gérer votre licence et envoyer les nouvelles versions | Données de commande | Exécution d'un contrat |
 | Répondre aux demandes de soutien | Données de commande, données de soutien | Exécution d'un contrat ; intérêts légitimes (vous aider) |
 | Tenir les registres comptables et fiscaux | Données de commande | Obligation légale |
 | Prévenir la fraude et l'utilisation abusive des licences | Données de commande | Intérêts légitimes (protéger notre produit) |
@@ -84,7 +84,7 @@ Pour les résidents de l'Union européenne et du Royaume-Uni : nous sommes éta
 
 | Renseignements | Durée |
 |---|---|
-| Données de commande | 7 ans après la fin de l'année de votre commande, pour les registres fiscaux et comptables [par défaut — à modifier au besoin], ou plus longtemps tant que vous pouvez recevoir des mises à jour 1.x |
+| Données de commande | 7 ans après la fin de l'année de votre commande, pour les registres fiscaux et comptables [par défaut — à modifier au besoin], ou plus longtemps tant que vous pouvez recevoir des nouvelles versions gratuites |
 | Données de la liste d'envoi | Jusqu'à votre désabonnement [par défaut — à modifier au besoin]. Nous conservons ensuite une inscription sur notre liste d'exclusion (votre adresse courriel et la date de votre désabonnement) afin de ne plus vous écrire, ainsi que la preuve de votre consentement pendant 3 ans après votre désabonnement [par défaut — à modifier au besoin] pour pouvoir démontrer ce consentement |
 | Données de téléchargement de l'Édition gratuite | 24 mois après votre téléchargement [par défaut — à modifier au besoin], sauf si vous avez aussi adhéré à la liste d'envoi |
 | Données de soutien | 2 ans après la fermeture de la demande [par défaut — à modifier au besoin] |

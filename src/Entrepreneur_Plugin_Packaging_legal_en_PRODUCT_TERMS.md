@@ -17,7 +17,7 @@ If these Product Terms and the Reseller's Buyer Terms conflict on payment, taxes
 
 ## 2. Definitions
 
-- **Plugin**: the paid Entrepreneur Plugin, version 1.x, delivered as a `.plugin` file, with every 1.x update.
+- **Plugin**: the paid Entrepreneur Plugin, delivered as a `.plugin` file, with every new version released in the 12 months after your purchase.
 - **Free Edition**: the free Entrepreneur Plugin, Free Edition (the opportunity-analysis skill only).
 - **Licence**: the Single-User Licence (LICENSE.txt) for the Plugin, or the Free Edition Licence (FREE_EDITION_LICENSE.txt) for the Free Edition.
 - **Order Email**: the email address you give at checkout.
@@ -44,11 +44,11 @@ You accept the Licence and these Product Terms by ticking the box at checkout. B
 
 ## 5. Updates
 
-- You get every 1.x update at no extra cost.
+- You get every new version we release in the 12 months after your purchase, including new major versions, at no extra cost. You keep every version you received after that.
 - We tell you about each update by email to your Order Email, with a download link [default — change if needed].
 - To update, follow INSTALL.md (remove the old version, then upload the new file).
 - We are not obliged to release updates. We will support version 1 for at least 12 months after your purchase [default — change if needed], or until we release version 2, whichever is later.
-- A future major version (2.0 or later) may be sold separately.
+- Versions released more than 12 months after your purchase may be sold separately.
 - If the Reseller changes, we will tell existing buyers how to keep getting updates.
 
 ## 6. Delivery
@@ -73,7 +73,7 @@ You are responsible for checking Outputs before you rely on them or share them w
 
 ## 9. Dependency on Anthropic
 
-The Plugin runs inside your own Claude account. Anthropic decides which Claude features exist, which plans include them and how they work. Anthropic may change or remove features the Plugin needs, such as plugins, code execution or file creation. If that happens, we will try to adapt the Plugin in a 1.x update, but we cannot promise that we can. If a change by Anthropic stops the Plugin from working substantially as described, you keep every remedy that the consumer law of your place of residence gives you.
+The Plugin runs inside your own Claude account. Anthropic decides which Claude features exist, which plans include them and how they work. Anthropic may change or remove features the Plugin needs, such as plugins, code execution or file creation. If that happens, we will try to adapt the Plugin in an update, but we cannot promise that we can. If a change by Anthropic stops the Plugin from working substantially as described, you keep every remedy that the consumer law of your place of residence gives you.
 
 We are not affiliated with, endorsed by or sponsored by Anthropic. "Claude" is a trademark of Anthropic. Your use of Claude is governed by Anthropic's terms and privacy policy.
 

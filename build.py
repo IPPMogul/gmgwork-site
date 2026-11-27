@@ -147,7 +147,7 @@ COPY = {
  'en': dict(
   h1='Turn Claude into your startup coach and business-plan writer.',
   sub='11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.',
-  paid_h='Full edition', paid_p='All 11 skills and the full business plan, in English and French. Every 1.x update included.',
+  paid_h='Full edition', paid_p='All 11 skills and the full business plan, in English and French. Plus every new version we release in the 12 months after your purchase, free.',
   paid_btn='Buy for US$49, one-time',
   free_h='Free edition', free_p="The opportunity-analysis skill: a clear read on your market and your competition, ending in a go / don't-go verdict. No email needed.",
   free_btn='Download free (English)', free_file='entrepreneur-plugin-free-1.0.2.plugin',
@@ -163,7 +163,7 @@ COPY = {
  'fr': dict(
   h1="Faites de Claude votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.",
   sub="11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.",
-  paid_h='Édition complète', paid_p="Les 11 compétences et le plan d'affaires complet, en français et en anglais. Toutes les mises à jour 1.x comprises.",
+  paid_h='Édition complète', paid_p="Les 11 compétences et le plan d'affaires complet, en français et en anglais. Et toutes les nouvelles versions publiées dans les 12 mois suivant votre achat, gratuitement.",
   paid_btn=f'Acheter pour 49{NB}$ US, paiement unique',
   free_h='Édition gratuite', free_p=f"La compétence d'analyse d'opportunité{NB}: une lecture claire de votre marché et de votre concurrence, avec un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.",
   free_btn='Télécharger gratuitement (français)', free_file='entrepreneur-plugin-free-fr-1.0.2.plugin',

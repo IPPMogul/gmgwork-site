@@ -76,7 +76,7 @@ Layout note: preview of 4 page images from a sample plan (cover, contents, one a
 
 **What do I need?** A Claude plan that supports plugins, with code execution and file creation turned on (used for charts and Word documents). It works in chat on the web, in Claude Desktop and in Cowork.
 
-**Is it a subscription?** No. $49 once, including every 1.x update.
+**Is it a subscription?** No. $49 once, and every new version released in the 12 months after your purchase is free.
 
 **Does it work in my country?** Yes. It isn't tied to any region and asks where you operate when that matters.
 
@@ -88,7 +88,7 @@ Layout note: preview of 4 page images from a sample plan (cover, contents, one a
 
 **Can I get a refund?** The plugin is an instant download, so we don't offer refunds for change of mind, except where the law gives you a right to one, for example if the file doesn't work as described. If something doesn't work, email [support email] and we'll fix it. EU and UK buyers are asked at checkout to agree to immediate delivery, which ends the 14-day withdrawal right once the download starts. Not sure it fits your setup? Try the free edition first. Full refund terms: Product Terms, section 7 ([Product Terms URL]).
 
-**What does the licence allow?** One person (the email on your order), unlimited ventures, every 1.x update included. Please don't share the file or let others use your copy. What you create with the plugin is yours. For teams, incubators and schools, email [support email]. Read the licence: [Licence URL].
+**What does the licence allow?** One person (the email on your order), unlimited ventures, and free new versions for 12 months. Please don't share the file or let others use your copy. What you create with the plugin is yours. For teams, incubators and schools, email [support email]. Read the licence: [Licence URL].
 
 **Who sells it?** The plugin is made by [Seller legal name] in Montréal. Checkout, payment and sales tax are handled by [Reseller name], our authorised reseller.
 

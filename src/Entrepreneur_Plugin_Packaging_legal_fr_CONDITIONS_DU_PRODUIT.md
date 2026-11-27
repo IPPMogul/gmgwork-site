@@ -17,7 +17,7 @@ En cas de conflit entre les présentes Conditions du produit et les conditions a
 
 ## 2. Définitions
 
-- **Plugin :** le Plugin Entrepreneur payant, version 1.x, livré sous forme de fichier `.plugin`, avec chaque mise à jour 1.x.
+- **Plugin :** le Plugin Entrepreneur payant, livré sous forme de fichier `.plugin`, avec chaque nouvelle version publiée dans les 12 mois suivant votre achat.
 - **Édition gratuite :** le Plugin Entrepreneur, Édition gratuite (la compétence d'analyse d'opportunité seulement).
 - **Licence :** la Licence d'utilisateur unique (LICENCE.txt) pour le Plugin, ou la Licence de l'Édition gratuite (LICENCE_EDITION_GRATUITE.txt) pour l'Édition gratuite.
 - **Courriel de commande :** l'adresse courriel que vous fournissez au moment du paiement.
@@ -44,11 +44,11 @@ Vous acceptez la Licence et les présentes Conditions du produit en cochant la c
 
 ## 5. Mises à jour
 
-- Vous recevez chaque mise à jour 1.x sans frais supplémentaires.
+- Vous recevez chaque nouvelle version publiée dans les 12 mois suivant votre achat, y compris les nouvelles versions majeures, sans frais supplémentaires. Vous conservez toutes les versions reçues par la suite.
 - Nous vous informons de chaque mise à jour par courriel, à votre Courriel de commande, avec un lien de téléchargement [par défaut — à modifier au besoin].
 - Pour faire la mise à jour, suivez INSTALLATION.md (retirez l'ancienne version, puis téléversez le nouveau fichier).
 - Nous ne sommes pas tenus de publier des mises à jour. Nous assurerons le soutien de la version 1 pendant au moins 12 mois après votre achat [par défaut — à modifier au besoin], ou jusqu'à la publication de la version 2, selon la plus tardive de ces deux dates.
-- Une future version majeure (2.0 ou ultérieure) pourrait être vendue séparément.
+- Les versions publiées plus de 12 mois après votre achat pourraient être vendues séparément.
 - Si le Revendeur change, nous indiquerons aux acheteurs existants comment continuer à recevoir les mises à jour.
 
 ## 6. Livraison
@@ -73,7 +73,7 @@ Il vous incombe de vérifier les Résultats avant de vous y fier ou de les commu
 
 ## 9. Dépendance envers Anthropic
 
-Le Plugin fonctionne dans votre propre compte Claude. Anthropic décide quelles fonctionnalités de Claude existent, quels forfaits les incluent et comment elles fonctionnent. Anthropic peut modifier ou retirer des fonctionnalités dont le Plugin a besoin, comme les plugins, l'exécution de code ou la création de fichiers. Le cas échéant, nous tenterons d'adapter le Plugin dans une mise à jour 1.x, mais nous ne pouvons pas promettre d'y parvenir. Si un changement apporté par Anthropic empêche le Plugin de fonctionner pour l'essentiel comme décrit, vous conservez tous les recours que vous accordent les lois sur la protection du consommateur de votre lieu de résidence.
+Le Plugin fonctionne dans votre propre compte Claude. Anthropic décide quelles fonctionnalités de Claude existent, quels forfaits les incluent et comment elles fonctionnent. Anthropic peut modifier ou retirer des fonctionnalités dont le Plugin a besoin, comme les plugins, l'exécution de code ou la création de fichiers. Le cas échéant, nous tenterons d'adapter le Plugin dans une mise à jour, mais nous ne pouvons pas promettre d'y parvenir. Si un changement apporté par Anthropic empêche le Plugin de fonctionner pour l'essentiel comme décrit, vous conservez tous les recours que vous accordent les lois sur la protection du consommateur de votre lieu de résidence.
 
 Nous ne sommes ni affiliés à Anthropic, ni approuvés, ni commandités par elle. « Claude » est une marque de commerce d'Anthropic. Votre utilisation de Claude est régie par les conditions et la politique de confidentialité d'Anthropic.
 

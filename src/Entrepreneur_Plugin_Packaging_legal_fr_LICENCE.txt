@@ -1,5 +1,5 @@
 PLUGIN ENTREPRENEUR - LICENCE D'UTILISATEUR UNIQUE
-Version 1.x
+Version 1
 
 Copyright (c) 2026 [nom légal du vendeur]. Tous droits réservés.
 Date d'entrée en vigueur : [date d'entrée en vigueur]
@@ -16,10 +16,10 @@ l'auteur du Plugin et le concédant de la licence.
 « Vous », « votre » et « vos » désignent l'Utilisateur désigné (défini
 ci-dessous).
 
-« Plugin » désigne le Plugin Entrepreneur payant, version 1.x : le fichier
-.plugin et chacun des fichiers d'instructions, fichiers de référence et
-scripts qu'il contient, sous leur forme originale ou modifiée, ainsi que
-chaque mise à jour 1.x que nous publions. Il comprend l'édition anglaise et
+« Plugin » désigne le Plugin Entrepreneur payant : le fichier .plugin et
+chacun des fichiers d'instructions, fichiers de référence et scripts qu'il
+contient, sous leur forme originale ou modifiée, ainsi que chaque nouvelle
+version que vous recevez en vertu de la section 6. Il comprend l'édition anglaise et
 l'édition française.
 
 « Édition gratuite » désigne le Plugin Entrepreneur, Édition gratuite (analyse
@@ -107,9 +107,12 @@ sections 2 et 3 continuent de s'appliquer à la copie modifiée.
 ----------------------------------------------------------------------------
 6. MISES À JOUR
 ----------------------------------------------------------------------------
-Votre licence couvre chaque mise à jour 1.x que nous publions, sans frais
-supplémentaires. Nous ne sommes pas tenus de publier des mises à jour. Une
-future version majeure (2.0 ou ultérieure) pourrait être vendue séparément.
+Votre licence couvre chaque nouvelle version du Plugin, y compris les
+nouvelles versions majeures, que nous publions dans les 12 mois suivant votre
+achat, sans frais supplémentaires. Vous conservez le droit d'utiliser toutes
+les versions reçues après ces 12 mois. Les versions publiées par la suite
+pourraient être vendues séparément. Nous ne sommes pas tenus de publier de
+nouvelles versions.
 Le mode de livraison des mises à jour est précisé dans les Conditions du
 produit.
 

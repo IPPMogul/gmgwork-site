@@ -195,11 +195,12 @@ def sales(lang):
     output = f'<section id="output"><h2>{c["see"]}</h2>{gallery(lang)}</section>'
     a, b = c['pair']
     pair = f'<div class="two"><div>{h(a)}</div><div>{h(b)}</div></div>'
-    rest = ''.join(h(k) for k in c['order'] if k not in c['pair'])
+    keys = [k for k in c['order'] if k not in c['pair']]
+    rest = ''.join(h(k) + (output if k.startswith(('What changes', 'Ce que le plugin')) else '') for k in keys)
     cta = f'''<section class="cta"><h2>{c['cta_h']}</h2><p><a class="btn" href="{BUY}">{c['paid_btn']}</a> <a class="link" href="#buy">{T[lang]['free']}</a></p><p class="small">{c['creem']}</p></section>'''
     faqp = '/faq.html' if lang == 'en' else '/fr/faq.html'
     more = f'<p class="faqlink"><a class="link" href="{faqp}">{c["faq_more"]} →</a></p>'
-    body = hero + pair + output + rest + more + c['aff'] + cta
+    body = hero + pair + rest + more + c['aff'] + cta
     fq = f'<article class="legal">{h(c["faq"])}<p><a class="btn" href="{BUY}">{c["paid_btn"]}</a></p><p class="small">{c["creem"]}</p></article>'
     write(faqp.lstrip('/'), page(lang, ('FAQ' if lang == 'en' else 'Foire aux questions') + ' · Entrepreneur Plugin', fq, '/fr/faq.html' if lang == 'en' else '/faq.html'))
     write('index.html' if lang == 'en' else 'fr/index.html', page(lang, c['title'], body, '/fr/' if lang == 'en' else '/', c['desc']))

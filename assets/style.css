@@ -46,3 +46,4 @@ footer a{color:var(--muted)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 28px 20px;margin-top:40px}
 @media(max-width:760px){.offer,.two{grid-template-columns:1fr}}
+.faqlink{margin-top:28px;font-size:1.05rem} nav a{margin-left:4px}

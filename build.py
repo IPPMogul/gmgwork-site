@@ -98,7 +98,7 @@ def page(lang, title, body, other_url, desc=''):
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/consent.js" defer></script></head>
 <body><header class="top"><a class="brand" href="{t['home']}">Entrepreneur Plugin <span class="by">{'by' if lang=='en' else 'par'} Useful Agents</span></a>
-<nav><a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
+<nav><a href="{'/faq.html' if lang=='en' else '/fr/faq.html'}">FAQ</a> · <a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''
 
 def write(rel, s):
@@ -154,7 +154,7 @@ COPY = {
   free_lic='/legal/free-edition-license.html', free_lic_t='Free Edition Licence',
   creem='Secure checkout by Creem, our authorised reseller. Your card statement will show CREEM.',
   tag='One payment. No subscription. Works inside the Claude you already use.',
-  order=['Who it\'s for', 'How it works', 'The problem', 'What changes with the plugin', 'The 11 skills', 'FAQ'],
+  order=['Who it\'s for', 'How it works', 'The problem', 'What changes with the plugin', 'The 11 skills'], faq='FAQ', faq_more='Questions? Read the FAQ',
   pair=('Who it\'s for', 'How it works'), see='See real output',
   cta_h='Your next investor meeting deserves a better plan.',
   aff=f'<section id="affiliates" class="box"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% (about US$14.70) on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>',
@@ -170,7 +170,7 @@ COPY = {
   free_lic='/fr/legal/licence-edition-gratuite.html', free_lic_t="Licence de l'édition gratuite",
   creem='Paiement sécurisé par Creem, notre revendeur autorisé. Votre relevé de carte indiquera CREEM.',
   tag='Un seul paiement. Aucun abonnement. Fonctionne dans le Claude que vous utilisez déjà.',
-  order=['Pour qui ?', 'Comment ça marche', 'Le problème', 'Ce que le plugin change', 'Les 11 compétences', 'Foire aux questions'],
+  order=['Pour qui ?', 'Comment ça marche', 'Le problème', 'Ce que le plugin change', 'Les 11 compétences'], faq='Foire aux questions', faq_more='Des questions ? Consultez la foire aux questions',
   pair=('Pour qui ?', 'Comment ça marche'), see='Voyez de vrais résultats',
   cta_h='Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.',
   aff=f'<section id="affilies" class="box"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% (environ 14,70{NB}$ US) sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>',
@@ -197,7 +197,11 @@ def sales(lang):
     pair = f'<div class="two"><div>{h(a)}</div><div>{h(b)}</div></div>'
     rest = ''.join(h(k) for k in c['order'] if k not in c['pair'])
     cta = f'''<section class="cta"><h2>{c['cta_h']}</h2><p><a class="btn" href="{BUY}">{c['paid_btn']}</a> <a class="link" href="#buy">{T[lang]['free']}</a></p><p class="small">{c['creem']}</p></section>'''
-    body = hero + pair + output + rest + c['aff'] + cta
+    faqp = '/faq.html' if lang == 'en' else '/fr/faq.html'
+    more = f'<p class="faqlink"><a class="link" href="{faqp}">{c["faq_more"]} →</a></p>'
+    body = hero + pair + output + rest + more + c['aff'] + cta
+    fq = f'<article class="legal">{h(c["faq"])}<p><a class="btn" href="{BUY}">{c["paid_btn"]}</a></p><p class="small">{c["creem"]}</p></article>'
+    write(faqp.lstrip('/'), page(lang, ('FAQ' if lang == 'en' else 'Foire aux questions') + ' · Entrepreneur Plugin', fq, '/fr/faq.html' if lang == 'en' else '/faq.html'))
     write('index.html' if lang == 'en' else 'fr/index.html', page(lang, c['title'], body, '/fr/' if lang == 'en' else '/', c['desc']))
 
 sales('en'); sales('fr')

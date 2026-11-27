@@ -38,3 +38,11 @@ footer a{color:var(--muted)}
 #consent button{font:600 .95rem "Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;padding:9px 18px;border-radius:6px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin-right:8px}
 #consent button[data-v=yes]{background:var(--ink);color:#fff}
 .brand .by{font-weight:400;color:var(--muted);font-size:.9rem;margin-left:4px}
+.offer{display:grid;grid-template-columns:3fr 2fr;gap:20px;margin:28px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 24px 14px}
+.card.paid{border:2px solid var(--accent)}
+.card h3{margin-top:.8em}
+.card .btn{margin-right:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 28px 20px;margin-top:40px}
+@media(max-width:760px){.offer,.two{grid-template-columns:1fr}}

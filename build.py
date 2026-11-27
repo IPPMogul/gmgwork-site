@@ -139,46 +139,66 @@ def gallery(lang):
                 '65 pages and 30 charts, written by the plugin in one pass.</p>' f'<div class="pages">{pages}</div>')
     return out
 
+def sections(text):
+    parts = re.split(r'^## ', text, flags=re.M)
+    return {pp.split('\n', 1)[0].strip(): '## ' + pp for pp in parts if pp.strip()}
+
+COPY = {
+ 'en': dict(
+  h1='Turn Claude into your startup coach and business-plan writer.',
+  sub='11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.',
+  paid_h='Full edition', paid_p='All 11 skills and the full business plan, in English and French. Every 1.x update included.',
+  paid_btn='Buy for US$49, one-time',
+  free_h='Free edition', free_p="The opportunity-analysis skill: a clear read on your market and your competition, ending in a go / don't-go verdict. No email needed.",
+  free_btn='Download free (English)', free_file='entrepreneur-plugin-free-1.0.2.plugin',
+  free_lic='/legal/free-edition-license.html', free_lic_t='Free Edition Licence',
+  creem='Secure checkout by Creem, our authorised reseller. Your card statement will show CREEM.',
+  tag='One payment. No subscription. Works inside the Claude you already use.',
+  order=['Who it\'s for', 'How it works', 'The problem', 'What changes with the plugin', 'The 11 skills', 'FAQ'],
+  pair=('Who it\'s for', 'How it works'), see='See real output',
+  cta_h='Your next investor meeting deserves a better plan.',
+  aff=f'<section id="affiliates" class="box"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% (about US$14.70) on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>',
+  title='Entrepreneur Plugin for Claude: startup coach and business-plan writer',
+  desc='11 entrepreneurship skills for Claude and a full investor-ready business plan in Word. $49 one-time.'),
+ 'fr': dict(
+  h1="Faites de Claude votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.",
+  sub="11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.",
+  paid_h='Édition complète', paid_p="Les 11 compétences et le plan d'affaires complet, en français et en anglais. Toutes les mises à jour 1.x comprises.",
+  paid_btn=f'Acheter pour 49{NB}$ US, paiement unique',
+  free_h='Édition gratuite', free_p=f"La compétence d'analyse d'opportunité{NB}: une lecture claire de votre marché et de votre concurrence, avec un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.",
+  free_btn='Télécharger gratuitement (français)', free_file='entrepreneur-plugin-free-fr-1.0.2.plugin',
+  free_lic='/fr/legal/licence-edition-gratuite.html', free_lic_t="Licence de l'édition gratuite",
+  creem='Paiement sécurisé par Creem, notre revendeur autorisé. Votre relevé de carte indiquera CREEM.',
+  tag='Un seul paiement. Aucun abonnement. Fonctionne dans le Claude que vous utilisez déjà.',
+  order=['Pour qui ?', 'Comment ça marche', 'Le problème', 'Ce que le plugin change', 'Les 11 compétences', 'Foire aux questions'],
+  pair=('Pour qui ?', 'Comment ça marche'), see='Voyez de vrais résultats',
+  cta_h='Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.',
+  aff=f'<section id="affilies" class="box"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% (environ 14,70{NB}$ US) sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>',
+  title="Plugin Entrepreneur pour Claude : coach en démarrage d'entreprise et plan d'affaires",
+  desc="11 compétences en entrepreneuriat pour Claude et un plan d'affaires complet dans Word. 49 $ US, paiement unique."),
+}
+
 def sales(lang):
+    c = COPY[lang]
     src = L('en_LANDING_COPY.md' if lang == 'en' else 'fr_PAGE_DE_VENTE.md')
     start = '## The problem' if lang == 'en' else '## Le problème'
     end = '## Final call to action' if lang == 'en' else "## Appel à l'action final"
     mid = src[src.index(start):src.index(end)]
     mid = re.sub(r'^(Layout note|Note de mise en page)\s?:.*\n?', '', mid, flags=re.M)
-    mid = fill(mid, lang)
-    seeh = '## See real output' if lang == 'en' else '## Voyez de vrais résultats'
-    a, b = mid.split(seeh)
-    b_head, b_rest = b.split('\n## ', 1)
-    output = f'<section id="output"><h2>{seeh[3:]}</h2>{gallery(lang)}</section>'
-    body_mid = md(a) + md('## ' + b_rest)
-    body_mid = re.sub(r'<h2 id="[^"]*">', '<h2>', body_mid)
-    t = T[lang]
-    if lang == 'en':
-        hero = f'''<section class="hero"><h1>Turn Claude into your startup coach and business-plan writer.</h1>
-<p class="sub">11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.</p>
-<p><a class="btn" href="{BUY}">{t['buy']}, one-time</a> <a class="link" href="#free">Try the free edition first (opportunity analysis)</a></p><p class="small">Secure checkout by Creem, our authorised reseller. Your card statement will show CREEM.</p>
-<p class="small"><em>One payment. No subscription. In English or French. Works inside the Claude you already use.</em></p></section>'''
-        free = f'''<section id="free" class="free"><h2>Free edition</h2><p>The opportunity-analysis skill, free: a clear read on your market and your competition, ending in a go / don't-go verdict. No email needed.</p>
-<p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-1.0.2.plugin" download>Download the free edition (English)</a></p>
-<p class="small">Licensed under the <a href="/legal/free-edition-license.html">Free Edition Licence</a>. Install it the same way as the paid edition (see "How it works").</p></section>'''
-        cta = f'''<section class="cta"><h2>Your next investor meeting deserves a better plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#free">{t['free']}</a></p><p class="small">Secure checkout by Creem, our authorised reseller. Your card statement will show CREEM.</p></section>'''
-        title, desc = 'Entrepreneur Plugin for Claude: startup coach and business-plan writer', '11 entrepreneurship skills for Claude and a full investor-ready business plan in Word. $49 one-time.'
-    else:
-        hero = f'''<section class="hero"><h1>Faites de Claude votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.</h1>
-<p class="sub">11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.</p>
-<p><a class="btn" href="{BUY}">{t['buy']}, paiement unique</a> <a class="link" href="#gratuit">Essayez d'abord l'édition gratuite (analyse d'opportunité)</a></p><p class="small">Paiement sécurisé par Creem, notre revendeur autorisé. Votre relevé de carte indiquera CREEM.</p>
-<p class="small"><em>Un seul paiement. Aucun abonnement. Offert en français et en anglais. Fonctionne dans le Claude que vous utilisez déjà.</em></p></section>'''
-        free = f'''<section id="gratuit" class="free"><h2>Édition gratuite</h2><p>La compétence d'analyse d'opportunité, gratuite{NB}: une lecture claire de votre marché et de votre concurrence, avec un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.</p>
-<p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-fr-1.0.2.plugin" download>Télécharger l'édition gratuite (français)</a></p>
-<p class="small">Offerte sous la <a href="/fr/legal/licence-edition-gratuite.html">Licence de l'édition gratuite</a>. Elle s'installe comme l'édition payante (voir «{NB}Comment ça marche{NB}»).</p></section>'''
-        cta = f'''<section class="cta"><h2>Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#gratuit">{t['free']}</a></p><p class="small">Paiement sécurisé par Creem, notre revendeur autorisé. Votre relevé de carte indiquera CREEM.</p></section>'''
-        title, desc = "Plugin Entrepreneur pour Claude : coach en démarrage d'entreprise et plan d'affaires", "11 compétences en entrepreneuriat pour Claude et un plan d'affaires complet dans Word. 49 $ US, paiement unique."
-    if lang == 'en':
-        aff = f'<section id="affiliates" class="free"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% (about US$14.70) on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>'
-    else:
-        aff = f'<section id="affilies" class="free"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% (environ 14,70{NB}$ US) sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>'
-    body = hero + output + linkify(body_mid) + free + aff + cta
-    write('index.html' if lang == 'en' else 'fr/index.html', page(lang, title, body, '/fr/' if lang == 'en' else '/', desc))
+    sec = sections(fill(mid, lang))
+    def h(name): return re.sub(r'<h2 id="[^"]*">', '<h2>', linkify(md(sec[[k for k in sec if k.replace(NB, ' ').startswith(name.replace(NB, ' ').rstrip(' ?'))][0]])))
+    offer = f'''<div class="offer" id="buy">
+<div class="card paid"><h3>{c['paid_h']}</h3><p>{c['paid_p']}</p><p><a class="btn" href="{BUY}">{c['paid_btn']}</a></p><p class="small">{c['creem']}</p></div>
+<div class="card freecard" id="{'free' if lang=='en' else 'gratuit'}"><h3>{c['free_h']}</h3><p>{c['free_p']}</p><p><a class="btn alt" href="/downloads/{c['free_file']}" download>{c['free_btn']}</a></p><p class="small"><a href="{c['free_lic']}">{c['free_lic_t']}</a></p></div>
+</div>'''
+    hero = f'''<section class="hero"><h1>{c['h1']}</h1><p class="sub">{c['sub']}</p>{offer}<p class="small"><em>{c['tag']}</em></p></section>'''
+    output = f'<section id="output"><h2>{c["see"]}</h2>{gallery(lang)}</section>'
+    a, b = c['pair']
+    pair = f'<div class="two"><div>{h(a)}</div><div>{h(b)}</div></div>'
+    rest = ''.join(h(k) for k in c['order'] if k not in c['pair'])
+    cta = f'''<section class="cta"><h2>{c['cta_h']}</h2><p><a class="btn" href="{BUY}">{c['paid_btn']}</a> <a class="link" href="#buy">{T[lang]['free']}</a></p><p class="small">{c['creem']}</p></section>'''
+    body = hero + pair + output + rest + c['aff'] + cta
+    write('index.html' if lang == 'en' else 'fr/index.html', page(lang, c['title'], body, '/fr/' if lang == 'en' else '/', c['desc']))
 
 sales('en'); sales('fr')
 (OUT / 'CNAME').write_text('usefulagents.net\n')

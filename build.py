@@ -132,8 +132,12 @@ PLAN = [('plan-1-01.jpg', 'Cover'), ('plan-5-05.jpg', 'Contents'), ('plan-8-08.j
 
 def gallery(lang):
     figs = ''.join(f'<figure><a href="/img/{f}"><img src="/img/{f}" alt="{a}" loading="lazy"></a><figcaption>{a}</figcaption></figure>' for f, a in GAL[lang])
-    more = 'And many more tested and proven frameworks.' if lang == 'en' else "Et bien d'autres cadres d'analyse éprouvés."
-    out = f'<div class="gallery">{figs}<figure class="morecard"><p>{more}</p></figure></div>'
+    if lang == 'en':
+        big, line, chips = '+15', 'more proven frameworks, built in', ['SWOT', 'Blue Ocean', 'Business Model Canvas', 'Crossing the Chasm', 'Stage-Gate', 'Value chain', 'PEST', 'Triple Helix', 'Growth stages', 'Pitch legitimacy']
+    else:
+        big, line, chips = '+15', "autres cadres d'analyse éprouvés, intégrés", ['FFOM (SWOT)', 'Océan bleu', 'TAM / SAM / SOM', 'Franchir le gouffre', 'Stage-Gate', 'Chaîne de valeur', 'Triple hélice', 'Piliers du FEM', 'Stades de croissance', 'Légitimité']
+    tags = ''.join(f'<span>{c}</span>' for c in chips)
+    out = f'<div class="gallery">{figs}<figure class="morecard"><div class="big">{big}</div><div class="line">{line}</div><div class="chips">{tags}<span class="etc">…</span></div></figure></div>'
     if lang == 'en':
         pages = ''.join(f'<figure><img src="/img/{f}" alt="Sample plan: {a}" loading="lazy"><figcaption>{a}</figcaption></figure>' for f, a in PLAN)
         out += ('<h3>A sample full business plan</h3><p class="small">ThermoPass is a fictional test venture (heat-pump retrofits). '

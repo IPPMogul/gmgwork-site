@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Build gmgwork.org static site from project markdown (EN + FR)."""
+"""Build usefulagents.net static site from project markdown (EN + FR)."""
 import re, subprocess, pathlib, html
 
 P = pathlib.Path('/home/claude/gmgwork-site/src')
 OUT = pathlib.Path('/home/claude/site')
-SITE = 'https://gmgwork.org'
+SITE = 'https://usefulagents.net'
 BUY = 'https://creem.io/test/product/prod_6ZwVq1Vs3454xwJMrhOaDe'  # TEST link: swap for live product URL at launch
-SUPPORT = 'support@gmgwork.org'
+SUPPORT = 'support@usefulagents.net'
 
 def L(name): return (P / f'Entrepreneur_Plugin_Packaging_legal_{name}').read_text()
 
@@ -65,7 +65,7 @@ def mark(h):
 
 def linkify(h):
     h = re.sub(r'(?<![">=/])(https://[^\s<)"]+[^\s<).,;"])', r'<a href="\1">\1</a>', h)
-    return re.sub(r'(?<![\w:>/])(support@gmgwork\.org)', r'<a href="mailto:\1">\1</a>', h)
+    return re.sub(r'(?<![\w:>/])(support@usefulagents\.net)', r'<a href="mailto:\1">\1</a>', h)
 
 def md(text):
     return subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html5'], input=text, capture_output=True, text=True, check=True).stdout
@@ -80,7 +80,7 @@ T = {
 def footer(lang):
     t = T[lang]; i = 2 if lang == 'en' else 5; ti = 3 if lang == 'en' else 6
     links = ' · '.join(f'<a href="/{d[i]}">{d[ti]}</a>' for d in DOCS)
-    seller = 'Youssoupha Gueye · 4-7305 Rue de Chambéry, Brossard, QC, Canada'
+    seller = ('Useful Agents · a brand of Youssoupha Gueye' if lang == 'en' else f'Useful Agents · une marque de Youssoupha Gueye') + ' · 4-7305 Rue de Chambéry, Brossard, QC, Canada'
     return (f'<footer><p>{links} · <a href="mailto:{SUPPORT}">{t["contact"]}</a> · '
             f'<a href="#" onclick="gmgCookieSettings(event)">{"Cookie settings" if lang=="en" else "Paramètres des témoins"}</a> · '
             f'<a href="{t["other_home"]}" lang="{"fr" if lang=="en" else "en"}">{t["other"]}</a></p>'
@@ -97,7 +97,7 @@ def page(lang, title, body, other_url, desc=''):
 <link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/consent.js" defer></script></head>
-<body><header class="top"><a class="brand" href="{t['home']}">Entrepreneur Plugin</a>
+<body><header class="top"><a class="brand" href="{t['home']}">Entrepreneur Plugin <span class="by">{'by' if lang=='en' else 'par'} Useful Agents</span></a>
 <nav><a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''
 
@@ -155,22 +155,22 @@ def sales(lang):
     if lang == 'en':
         hero = f'''<section class="hero"><h1>Turn Claude into your startup coach and business-plan writer.</h1>
 <p class="sub">11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.</p>
-<p><a class="btn" href="{BUY}">{t['buy']}, one-time</a> <a class="link" href="#free">Try the free edition first (opportunity analysis)</a></p>
+<p><a class="btn" href="{BUY}">{t['buy']}, one-time</a> <a class="link" href="#free">Try the free edition first (opportunity analysis)</a></p><p class="small">Secure checkout by Creem, our authorised reseller. Your card statement will show CREEM.</p>
 <p class="small"><em>One payment. No subscription. In English or French. Works inside the Claude you already use.</em></p></section>'''
         free = f'''<section id="free" class="free"><h2>Free edition</h2><p>The opportunity-analysis skill, free: a clear read on your market and your competition, ending in a go / don't-go verdict. No email needed.</p>
 <p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-1.0.2.plugin" download>Download the free edition (English)</a></p>
 <p class="small">Licensed under the <a href="/legal/free-edition-license.html">Free Edition Licence</a>. Install it the same way as the paid edition (see "How it works").</p></section>'''
-        cta = f'''<section class="cta"><h2>Your next investor meeting deserves a better plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#free">{t['free']}</a></p></section>'''
+        cta = f'''<section class="cta"><h2>Your next investor meeting deserves a better plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#free">{t['free']}</a></p><p class="small">Secure checkout by Creem, our authorised reseller. Your card statement will show CREEM.</p></section>'''
         title, desc = 'Entrepreneur Plugin for Claude: startup coach and business-plan writer', '11 entrepreneurship skills for Claude and a full investor-ready business plan in Word. $49 one-time.'
     else:
         hero = f'''<section class="hero"><h1>Faites de Claude votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.</h1>
 <p class="sub">11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.</p>
-<p><a class="btn" href="{BUY}">{t['buy']}, paiement unique</a> <a class="link" href="#gratuit">Essayez d'abord l'édition gratuite (analyse d'opportunité)</a></p>
+<p><a class="btn" href="{BUY}">{t['buy']}, paiement unique</a> <a class="link" href="#gratuit">Essayez d'abord l'édition gratuite (analyse d'opportunité)</a></p><p class="small">Paiement sécurisé par Creem, notre revendeur autorisé. Votre relevé de carte indiquera CREEM.</p>
 <p class="small"><em>Un seul paiement. Aucun abonnement. Offert en français et en anglais. Fonctionne dans le Claude que vous utilisez déjà.</em></p></section>'''
         free = f'''<section id="gratuit" class="free"><h2>Édition gratuite</h2><p>La compétence d'analyse d'opportunité, gratuite{NB}: une lecture claire de votre marché et de votre concurrence, avec un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.</p>
 <p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-fr-1.0.2.plugin" download>Télécharger l'édition gratuite (français)</a></p>
 <p class="small">Offerte sous la <a href="/fr/legal/licence-edition-gratuite.html">Licence de l'édition gratuite</a>. Elle s'installe comme l'édition payante (voir «{NB}Comment ça marche{NB}»).</p></section>'''
-        cta = f'''<section class="cta"><h2>Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#gratuit">{t['free']}</a></p></section>'''
+        cta = f'''<section class="cta"><h2>Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#gratuit">{t['free']}</a></p><p class="small">Paiement sécurisé par Creem, notre revendeur autorisé. Votre relevé de carte indiquera CREEM.</p></section>'''
         title, desc = "Plugin Entrepreneur pour Claude : coach en démarrage d'entreprise et plan d'affaires", "11 compétences en entrepreneuriat pour Claude et un plan d'affaires complet dans Word. 49 $ US, paiement unique."
     if lang == 'en':
         aff = f'<section id="affiliates" class="free"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% (about US$14.70) on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>'
@@ -180,6 +180,6 @@ def sales(lang):
     write('index.html' if lang == 'en' else 'fr/index.html', page(lang, title, body, '/fr/' if lang == 'en' else '/', desc))
 
 sales('en'); sales('fr')
-(OUT / 'CNAME').write_text('gmgwork.org\n')
+(OUT / 'CNAME').write_text('usefulagents.net\n')
 (OUT / '.nojekyll').write_text('')
 print('built')

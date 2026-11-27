@@ -32,7 +32,7 @@ Les logiciels de plan d'affaires vous font remplir des gabarits. Les robots conv
 ## Ce que le plugin change
 
 - **Il pose des questions avant de supposer.** Votre pays, votre clientèle, votre stade de développement : si la réponse peut changer le conseil, il vous la demande d'abord. Tout ce qu'il ne peut pas confirmer est signalé pour que vous le vérifiiez.
-- **Il s'appuie sur de vrais cadres d'analyse.** Les cinq forces de Porter, le Business Model Canvas, TAM/SAM/SOM, Stage-Gate, les stades de croissance des entreprises et plus encore. Chacun est appliqué à votre projet, pas expliqué dans l'abstrait.
+- **Il repose sur des méthodes éprouvées.** Chaque compétence applique des méthodes issues de la recherche universitaire en entrepreneuriat et en stratégie, éprouvées auprès de vraies entreprises. Elles sont appliquées à votre projet, pas expliquées dans l'abstrait.
 - **Il tranche.** Chaque réponse se termine par une recommandation et par le facteur décisif. Par exemple : un service de contenants réutilisables ne fonctionne que si au moins 97 % des contenants reviennent.
 - **Il trace des graphiques dignes d'une rencontre avec des investisseurs.** Un style uniforme, lisible par les personnes daltoniennes. Chaque graphique est vérifié automatiquement pour repérer les textes qui se chevauchent ou qui sont coupés.
 
@@ -40,16 +40,16 @@ Les logiciels de plan d'affaires vous font remplir des gabarits. Les robots conv
 
 | Vous voulez parler de… | Vous obtenez |
 |---|---|
-| Opportunité | PEST, cinq forces de Porter, océan rouge ou océan bleu, un verdict : on y va ou pas |
-| Modèle d'affaires | Business Model Canvas, rentabilité unitaire, ce qui cassera en premier |
-| Mise en marché | Taille du marché calculée à partir de la base, marché tête de pont, canaux, prix, plan sur 12 mois |
-| Développement de produit | Questions à poser aux clients, type de produit minimum viable, étapes Stage-Gate avec critères d'abandon |
-| Stratégie de propriété intellectuelle | Brevet ou secret commercial, protection en couches, veille technologique |
-| Écosystème | Les acteurs qui comptent (gouvernement, universités, industrie, bailleurs de fonds) et qui approcher en premier |
-| Planification financière | Autonomie financière (dépenses brutes ou nettes), quand lever des fonds, combien lever |
-| Lancement de l'entreprise | Structure juridique, répartition équitable de l'actionnariat, acquisition progressive des actions, vos 90 premiers jours |
-| Opérations | Stade de croissance, qui décide de quoi, quoi garder à l'interne et quoi confier à l'externe |
-| Pitch | Structure de la présentation, pitch éclair, les questions difficiles et comment y répondre |
+| Opportunité | Une lecture claire de votre marché et de votre concurrence, avec un verdict : on y va ou pas |
+| Modèle d'affaires | Votre modèle d'affaires mis à plat, vos chiffres par client et ce qui cassera en premier |
+| Mise en marché | La taille réelle de votre marché, à qui vendre d'abord, par quels canaux, à quel prix, et un plan sur 12 mois |
+| Développement de produit | Quoi demander aux clients, quoi construire d'abord, et quand continuer ou arrêter |
+| Stratégie de propriété intellectuelle | Quoi protéger, comment le protéger, et quoi surveiller dans votre domaine |
+| Écosystème | Les acteurs qui comptent autour de votre projet et qui approcher en premier |
+| Planification financière | Combien de temps votre encaisse va durer, quand lever des fonds et combien |
+| Lancement de l'entreprise | Structure juridique, partage équitable entre cofondateurs et vos 90 premiers jours |
+| Opérations | Votre stade de croissance, qui décide de quoi, et quoi garder à l'interne ou confier à l'externe |
+| Pitch | Votre présentation, votre pitch éclair et vos réponses aux questions difficiles |
 | **Plan d'affaires complet** | Un plan d'affaires complet dans Word : sommaire exécutif, 15 sections, une trentaine de graphiques, une vraie table des matières |
 
 Inutile de nommer une compétence. Décrivez votre problème et Claude choisit la bonne.

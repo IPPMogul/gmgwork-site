@@ -33,7 +33,7 @@ Contact this person for any question, request or complaint about your personal i
 | Free Edition download data | Email, first name (if the form asks for it), date of download | You, on the download form |
 | Email-list data | Email, first name (if given), your consent record (date, time, form used, the text you agreed to and, if our email service provider records it, your IP address), and whether you open our emails and click their links (if our email service provider records this) | You, when you opt in; our email service provider |
 | Support data | Your messages and anything you choose to send us | You, when you contact us |
-| Website data | Technical data that our website host records to run and secure the site, such as IP address, browser type, pages requested and time of the request. Only if you accept advertising cookies: data that Meta, LinkedIn and TikTok collect through their tags on our site (pages visited, button clicks, browser and device details, cookie identifiers), which they may link to your account on their platform. See section 11. | Your browser, through our website |
+| Website data | Technical data that our website host records to run and secure the site, such as IP address, browser type, pages requested and time of the request. Only if you accept advertising cookies: data that third-party social media and advertising platforms collect through their tags on our site (pages visited, button clicks, browser and device details, cookie identifiers), which they may link to your account on their platform. See section 11. | Your browser, through our website |
 
 The Reseller and its payment processors collect your payment details directly. Their own privacy policies apply to that.
 
@@ -48,7 +48,7 @@ The Reseller and its payment processors collect your payment details directly. T
 | Send news, tips and offers by email | Email-list data | Consent |
 | Deliver the Free Edition | Free Edition download data | Performance of a contract (or steps you asked for) |
 | Run and secure our website | Website data | Legitimate interests (keeping the site working and safe) |
-| Measure our ads on Facebook, Instagram, LinkedIn and TikTok and show them to people likely to be interested | Website data (advertising tags) | Consent |
+| Measure our ads on social media and show them to people likely to be interested | Website data (advertising tags) | Consent |
 | Credit the affiliate who referred you, if any | Order data (referral code) | Legitimate interests (paying our partners) |
 
 We use personal information only for these purposes, or for a compatible purpose allowed by law. If we want to use it for a new purpose, we will ask for your consent first where the law requires it.
@@ -66,7 +66,7 @@ We share personal information only with service providers that help us run the b
 | [Email service provider] | Sending update notices and marketing emails | [Email service provider location] |
 | [Website host] | Hosting our website and download pages | [Website host location] |
 | [Business email provider] | Our business email and support mailbox, and storage of our records | [Business email provider location] |
-| Meta (Facebook, Instagram), LinkedIn and TikTok | Advertising measurement and targeting, only if you accept advertising cookies | United States and other countries, as stated in their privacy policies |
+| Third-party social media and advertising platforms | Advertising measurement and targeting, only if you accept advertising cookies | United States and other countries, as stated in their privacy policies |
 | Professional advisers (for example an accountant) | Advice, under confidentiality | Québec / Canada |
 | Public authorities | Only when the law requires it | Where required |
 
@@ -120,7 +120,7 @@ Depending on where you live, you can:
 
 ## 11. Cookies and similar technologies
 
-Our website uses the advertising tags of Meta (Facebook, Instagram), LinkedIn and TikTok. They are off by default and run only if you accept them in the cookie banner. They help us see which ads bring visitors and show our ads to people likely to be interested; the platforms may link this data to your account with them. If you refuse, nothing is loaded and the site works the same. You can change your choice at any time with the "Cookie settings" link at the bottom of every page. Your choice is stored in your browser.
+Our website uses advertising tags from third-party social media and advertising platforms. They are off by default and run only if you accept them in the cookie banner. They help us see which ads bring visitors and show our ads to people likely to be interested; the platforms may link this data to your account with them. If you refuse, nothing is loaded and the site works the same. You can change your choice at any time with the "Cookie settings" link at the bottom of every page. Your choice is stored in your browser.
 
 If you arrive through an affiliate's link, the Reseller records the referral code so the affiliate can be credited. It does this under its own policy.
 

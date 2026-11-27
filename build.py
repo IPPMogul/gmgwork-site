@@ -121,11 +121,11 @@ write('fr/legal/versions.html', page('fr', 'Versions antérieures · Plugin Entr
 
 # ---------- sales pages ----------
 GAL = {
- 'en': [('chart-1-en.jpg', "Porter's five forces (Lyon)"), ('chart-2-en.jpg', 'Unit-economics waterfall (Austin)'),
-        ('chart-3-en.jpg', 'Market size (Toronto)'), ('chart-4-en.jpg', 'Stage-gate plan (Kenya)'),
+ 'en': [('chart-1-en.jpg', 'Competitive landscape (Lyon)'), ('chart-2-en.jpg', 'Profit per order (Austin)'),
+        ('chart-3-en.jpg', 'Market size (Toronto)'), ('chart-4-en.jpg', 'Product roadmap with decision points (Kenya)'),
         ('chart-5-en.jpg', 'Cash runway with a raise (Berlin)'), ('chart-6-en.jpg', 'Hard investor questions (Accra)')],
- 'fr': [('chart-1-fr.jpg', 'Cinq forces de Porter (Mauricie)'), ('chart-2-fr.jpg', 'Analyse PEST (Mauricie)'),
-        ('chart-3-fr.jpg', 'Business Model Canvas (Bruxelles)'), ('chart-4-fr.jpg', "Économie unitaire d'une heure de soins (Bruxelles)"),
+ 'fr': [('chart-1-fr.jpg', 'Paysage concurrentiel (Mauricie)'), ('chart-2-fr.jpg', 'Contexte du marché (Mauricie)'),
+        ('chart-3-fr.jpg', "Modèle d'affaires (Bruxelles)"), ('chart-4-fr.jpg', "Économie unitaire d'une heure de soins (Bruxelles)"),
         ('chart-5-fr.jpg', 'Piste de trésorerie sans nouvelle levée')],
 }
 PLAN = [('plan-1-01.jpg', 'Cover'), ('plan-5-05.jpg', 'Contents'), ('plan-8-08.jpg', 'Analysis page'), ('plan-18-18.jpg', 'Chart page')]
@@ -157,7 +157,7 @@ def sales(lang):
 <p class="sub">11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.</p>
 <p><a class="btn" href="{BUY}">{t['buy']}, one-time</a> <a class="link" href="#free">Try the free edition first (opportunity analysis)</a></p>
 <p class="small"><em>One payment. No subscription. In English or French. Works inside the Claude you already use.</em></p></section>'''
-        free = f'''<section id="free" class="free"><h2>Free edition</h2><p>The opportunity-analysis skill, free: PEST, Porter's five forces, red vs blue ocean and a go / don't-go verdict. No email needed.</p>
+        free = f'''<section id="free" class="free"><h2>Free edition</h2><p>The opportunity-analysis skill, free: a clear read on your market and your competition, ending in a go / don't-go verdict. No email needed.</p>
 <p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-1.0.2.plugin" download>Download the free edition (English)</a></p>
 <p class="small">Licensed under the <a href="/legal/free-edition-license.html">Free Edition Licence</a>. Install it the same way as the paid edition (see "How it works").</p></section>'''
         cta = f'''<section class="cta"><h2>Your next investor meeting deserves a better plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#free">{t['free']}</a></p></section>'''
@@ -167,7 +167,7 @@ def sales(lang):
 <p class="sub">11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.</p>
 <p><a class="btn" href="{BUY}">{t['buy']}, paiement unique</a> <a class="link" href="#gratuit">Essayez d'abord l'édition gratuite (analyse d'opportunité)</a></p>
 <p class="small"><em>Un seul paiement. Aucun abonnement. Offert en français et en anglais. Fonctionne dans le Claude que vous utilisez déjà.</em></p></section>'''
-        free = f'''<section id="gratuit" class="free"><h2>Édition gratuite</h2><p>La compétence d'analyse d'opportunité, gratuite{NB}: PEST, cinq forces de Porter, océan rouge ou océan bleu et un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.</p>
+        free = f'''<section id="gratuit" class="free"><h2>Édition gratuite</h2><p>La compétence d'analyse d'opportunité, gratuite{NB}: une lecture claire de votre marché et de votre concurrence, avec un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.</p>
 <p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-fr-1.0.2.plugin" download>Télécharger l'édition gratuite (français)</a></p>
 <p class="small">Offerte sous la <a href="/fr/legal/licence-edition-gratuite.html">Licence de l'édition gratuite</a>. Elle s'installe comme l'édition payante (voir «{NB}Comment ça marche{NB}»).</p></section>'''
         cta = f'''<section class="cta"><h2>Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#gratuit">{t['free']}</a></p></section>'''

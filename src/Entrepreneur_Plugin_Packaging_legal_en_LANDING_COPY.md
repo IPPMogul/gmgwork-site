@@ -32,7 +32,7 @@ Business-plan software asks you to fill in templates. General AI chat gives you 
 ## What changes with the plugin
 
 - **It asks before it assumes.** Your country, your customer, your stage: if the answer would change the advice, it asks first. Anything it can't confirm is labelled for you to check.
-- **It uses real frameworks.** Porter's five forces, the Business Model Canvas, TAM/SAM/SOM, Stage-Gate, the startup growth stages and more. Each one is applied to your venture, not explained in the abstract.
+- **It's built on proven methods.** Every skill applies methods from academic research in entrepreneurship and strategy, proven in practice with real ventures. They are applied to your venture, not explained in the abstract.
 - **It gives you a verdict.** Every answer ends with a recommendation and the deciding factor. For example, a reusable-container service only works if containers come back at least 97% of the time.
 - **It draws charts you'd put in front of an investor.** One consistent, colour-blind-safe style. Every chart is automatically checked for overlapping or cut-off text.
 
@@ -40,16 +40,16 @@ Business-plan software asks you to fill in templates. General AI chat gives you 
 
 | Ask about… | You get |
 |---|---|
-| Opportunity | PEST, Porter's five forces, red vs blue ocean, a go / don't-go verdict |
-| Business model | Business Model Canvas, unit economics, what breaks first |
-| Go-to-market | Bottom-up market size, beachhead, channels, pricing, 12-month plan |
-| Product development | Customer questions, MVP type, stage-gates with kill criteria |
-| IP strategy | Patent vs trade secret, layered protection, technology watch |
-| Ecosystem | Who matters (government, universities, industry, funders) and who to approach first |
-| Financial planning | Runway (gross vs net burn), when to raise, how much to raise |
-| Venture launch | Legal structure, a fair equity split, vesting, your first 90 days |
-| Operations | Growth stage, who decides what, what to keep in-house vs outsource |
-| Pitching | Deck structure, elevator pitch, the hard questions and how to answer them |
+| Opportunity | A clear read on your market and your competition, ending in a go / don't-go verdict |
+| Business model | Your business model laid out, your numbers per customer, and what breaks first |
+| Go-to-market | How big your market really is, who to sell to first, which channels, what price, and a 12-month plan |
+| Product development | What to ask customers, what to build first, and when to continue or stop |
+| IP strategy | What to protect, how to protect it, and what to keep an eye on in your field |
+| Ecosystem | Who matters around your venture and who to approach first |
+| Financial planning | How long your cash lasts, when to raise and how much |
+| Venture launch | Legal structure, a fair co-founder split and your first 90 days |
+| Operations | Your growth stage, who decides what, and what to keep in-house or outsource |
+| Pitching | Your deck, your elevator pitch, and answers to the hard questions |
 | **Full business plan** | A complete Word business plan: executive summary, 15 sections, about 30 charts, a real table of contents |
 
 You don't need to name a skill. Describe your problem and Claude picks the right one.

@@ -5,10 +5,10 @@
   var KEY = 'gmg_consent_v1';
   var fr = (document.documentElement.lang || '').indexOf('fr') === 0;
   var T = fr ? {
-    msg: "Nous aimerions utiliser les balises publicitaires de Meta, LinkedIn et TikTok pour mesurer nos publicités. Elles restent désactivées si vous refusez.",
+    msg: "Nous aimerions utiliser les balises publicitaires de plateformes tierces (médias sociaux) pour mesurer nos publicités. Elles restent désactivées si vous refusez.",
     yes: 'Accepter', no: 'Refuser', more: 'Politique de confidentialité', url: '/fr/legal/confidentialite.html#11-témoins-cookies-et-technologies-similaires'
   } : {
-    msg: 'We would like to use Meta, LinkedIn and TikTok advertising tags to measure our ads. They stay off if you refuse.',
+    msg: 'We would like to use advertising tags from third-party platforms (social media) to measure our ads. They stay off if you refuse.',
     yes: 'Accept', no: 'Refuse', more: 'Privacy Policy', url: '/legal/privacy.html#11-cookies-and-similar-technologies'
   };
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }

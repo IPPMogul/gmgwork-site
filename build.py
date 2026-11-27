@@ -30,14 +30,14 @@ COMMON = {  # EN placeholder -> value ; FR placeholder -> value
         '[Product Terms URL]': U['terms'][0], '[Privacy Policy URL]': U['privacy'][0],
         '[Licence URL]': U['license'][0], '[Free Edition download URL]': SITE + '/#free',
         '[Past versions URL]': SITE + '/legal/versions.html', '[Reseller name]': 'Creem',
-        '[Website host]': 'GitHub, Inc. (GitHub Pages)', '[Website host location]': 'United States'},
+        '[Website host]': 'GitHub, Inc. (GitHub Pages)', '[Website host location]': 'United States', '[Seller legal name]': 'Youssoupha Gueye', '[address]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[Founder full name]': 'Youssoupha Gueye'},
  'fr': {'[courriel du soutien]': SUPPORT, '[courriel relatif à la confidentialité]': SUPPORT,
         '[URL du site Web]': SITE + '/fr/', '[URL des Conditions du produit]': U['terms'][1],
         '[URL de la Politique de confidentialité]': U['privacy'][1], '[URL de la licence]': U['license'][1],
         "[URL de téléchargement de l'Édition gratuite]": SITE + '/fr/#gratuit',
         '[URL des versions antérieures]': SITE + '/fr/legal/versions.html', '[nom du revendeur]': 'Creem',
         "[hébergeur du site Web]": 'GitHub, Inc. (GitHub Pages)',
-        "[emplacement de l'hébergeur du site Web]": 'États-Unis'},
+        "[emplacement de l'hébergeur du site Web]": 'États-Unis', '[nom légal du vendeur]': 'Youssoupha Gueye', '[adresse]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[nom complet du fondateur]': 'Youssoupha Gueye'},
 }
 NB = ' '
 
@@ -70,7 +70,7 @@ T = {
 def footer(lang):
     t = T[lang]; i = 2 if lang == 'en' else 5; ti = 3 if lang == 'en' else 6
     links = ' · '.join(f'<a href="/{d[i]}">{d[ti]}</a>' for d in DOCS)
-    seller = '[Seller legal name] · [address]' if lang == 'en' else '[nom légal du vendeur] · [adresse]'
+    seller = 'Youssoupha Gueye · 4-7305 Rue de Chambéry, Brossard, QC, Canada'
     return (f'<footer><p>{links} · <a href="mailto:{SUPPORT}">{t["contact"]}</a> · '
             f'<a href="{t["other_home"]}" lang="{"fr" if lang=="en" else "en"}">{t["other"]}</a></p>'
             f'<p>© 2026 {seller}</p><p class="small">{t["foot_note"]}</p></footer>')

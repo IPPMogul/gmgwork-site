@@ -157,7 +157,7 @@ COPY = {
   order=['Who it\'s for', 'How it works', 'The problem', 'What changes with the plugin', 'The 11 skills'], faq='FAQ', faq_more='Questions? Read the FAQ',
   pair=('Who it\'s for', 'How it works'), see='See real output',
   cta_h='Your next investor meeting deserves a better plan.',
-  aff=f'<section id="affiliates" class="box"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% (about US$14.70) on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>',
+  aff=f'<section id="affiliates" class="box"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>',
   title='Entrepreneur Plugin for Claude: startup coach and business-plan writer',
   desc='11 entrepreneurship skills for Claude and a full investor-ready business plan in Word. $49 one-time.'),
  'fr': dict(
@@ -173,7 +173,7 @@ COPY = {
   order=['Pour qui ?', 'Comment ça marche', 'Le problème', 'Ce que le plugin change', 'Les 11 compétences'], faq='Foire aux questions', faq_more='Des questions ? Consultez la foire aux questions',
   pair=('Pour qui ?', 'Comment ça marche'), see='Voyez de vrais résultats',
   cta_h='Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.',
-  aff=f'<section id="affilies" class="box"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% (environ 14,70{NB}$ US) sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>',
+  aff=f'<section id="affilies" class="box"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>',
   title="Plugin Entrepreneur pour Claude : coach en démarrage d'entreprise et plan d'affaires",
   desc="11 compétences en entrepreneuriat pour Claude et un plan d'affaires complet dans Word. 49 $ US, paiement unique."),
 }

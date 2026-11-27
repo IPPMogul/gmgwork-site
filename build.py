@@ -132,7 +132,8 @@ PLAN = [('plan-1-01.jpg', 'Cover'), ('plan-5-05.jpg', 'Contents'), ('plan-8-08.j
 
 def gallery(lang):
     figs = ''.join(f'<figure><a href="/img/{f}"><img src="/img/{f}" alt="{a}" loading="lazy"></a><figcaption>{a}</figcaption></figure>' for f, a in GAL[lang])
-    out = f'<div class="gallery">{figs}</div>'
+    more = 'And many more tested and proven frameworks.' if lang == 'en' else "Et bien d'autres cadres d'analyse éprouvés."
+    out = f'<div class="gallery">{figs}</div><p class="more">{more}</p>'
     if lang == 'en':
         pages = ''.join(f'<figure><img src="/img/{f}" alt="Sample plan: {a}" loading="lazy"><figcaption>{a}</figcaption></figure>' for f, a in PLAN)
         out += ('<h3>A sample full business plan</h3><p class="small">ThermoPass is a fictional test venture (heat-pump retrofits). '

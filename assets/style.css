@@ -47,3 +47,4 @@ footer a{color:var(--muted)}
 .box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 28px 20px;margin-top:40px}
 @media(max-width:760px){.offer,.two{grid-template-columns:1fr}}
 .faqlink{margin-top:28px;font-size:1.05rem} nav a{margin-left:4px}
+.more{font-family:"Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;font-size:1.15rem;margin:18px 0 8px}

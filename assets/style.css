@@ -48,9 +48,6 @@ footer a{color:var(--muted)}
 @media(max-width:760px){.offer,.two{grid-template-columns:1fr}}
 .faqlink{margin-top:28px;font-size:1.05rem} nav a{margin-left:4px}
 .more{font-family:"Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;font-size:1.15rem;margin:18px 0 8px}
-figure.morecard{display:flex;flex-direction:column;justify-content:center;padding:22px 22px 18px;border:2px solid var(--accent)}
-figure.morecard .big{font:700 4.2rem/1 "Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;color:var(--accent);letter-spacing:-.02em}
-figure.morecard .line{font:600 1.2rem/1.25 "Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;margin:6px 0 16px}
-figure.morecard .chips{display:flex;flex-wrap:wrap;gap:6px}
-figure.morecard .chips span{font:500 .8rem/1 "Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;background:#f3ece6;color:var(--accent-d);padding:6px 9px;border-radius:999px}
-figure.morecard .chips span.etc{background:none;padding:6px 2px}
+figure.morecard{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;border:2px solid var(--accent);min-height:220px}
+figure.morecard .big{font:700 4.5rem/1 "Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;color:var(--accent);letter-spacing:-.02em}
+figure.morecard .line{font:600 1.25rem/1.3 "Franklin Gothic Medium","Libre Franklin",Arial,sans-serif;margin-top:10px;max-width:16em}

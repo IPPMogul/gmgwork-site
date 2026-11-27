@@ -86,6 +86,9 @@ def footer(lang):
             f'<a href="{t["other_home"]}" lang="{"fr" if lang=="en" else "en"}">{t["other"]}</a></p>'
             f'<p>© 2026 {seller}</p><p class="small">{t["foot_note"]}</p></footer>')
 
+import hashlib
+VER = hashlib.md5((OUT/'assets/style.css').read_bytes()+(OUT/'assets/consent.js').read_bytes()).hexdigest()[:8]
+
 def page(lang, title, body, other_url, desc=''):
     t = T[lang]
     return f'''<!DOCTYPE html>
@@ -95,8 +98,8 @@ def page(lang, title, body, other_url, desc=''):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
-<link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/consent.js" defer></script></head>
+<link rel="stylesheet" href="/assets/style.css?v={VER}">
+<script src="/assets/consent.js?v={VER}" defer></script></head>
 <body><header class="top"><a class="brand" href="{t['home']}">Entrepreneur Plugin <span class="by">{'by' if lang=='en' else 'par'} Useful Agents</span></a>
 <nav><a href="{'/faq.html' if lang=='en' else '/fr/faq.html'}">FAQ</a> · <a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''
@@ -132,12 +135,8 @@ PLAN = [('plan-1-01.jpg', 'Cover'), ('plan-5-05.jpg', 'Contents'), ('plan-8-08.j
 
 def gallery(lang):
     figs = ''.join(f'<figure><a href="/img/{f}"><img src="/img/{f}" alt="{a}" loading="lazy"></a><figcaption>{a}</figcaption></figure>' for f, a in GAL[lang])
-    if lang == 'en':
-        big, line, chips = '+15', 'more proven frameworks, built in', ['SWOT', 'Blue Ocean', 'Business Model Canvas', 'Crossing the Chasm', 'Stage-Gate', 'Value chain', 'PEST', 'Triple Helix', 'Growth stages', 'Pitch legitimacy']
-    else:
-        big, line, chips = '+15', "autres cadres d'analyse éprouvés, intégrés", ['FFOM (SWOT)', 'Océan bleu', 'TAM / SAM / SOM', 'Franchir le gouffre', 'Stage-Gate', 'Chaîne de valeur', 'Triple hélice', 'Piliers du FEM', 'Stades de croissance', 'Légitimité']
-    tags = ''.join(f'<span>{c}</span>' for c in chips)
-    out = f'<div class="gallery">{figs}<figure class="morecard"><div class="big">{big}</div><div class="line">{line}</div><div class="chips">{tags}<span class="etc">…</span></div></figure></div>'
+    line = 'more proven industry frameworks' if lang == 'en' else "autres cadres d'analyse reconnus dans l'industrie"
+    out = f'<div class="gallery">{figs}<figure class="morecard"><div class="big">+15</div><div class="line">{line}</div></figure></div>'
     if lang == 'en':
         pages = ''.join(f'<figure><img src="/img/{f}" alt="Sample plan: {a}" loading="lazy"><figcaption>{a}</figcaption></figure>' for f, a in PLAN)
         out += ('<h3>A sample full business plan</h3><p class="small">ThermoPass is a fictional test venture (heat-pump retrofits). '

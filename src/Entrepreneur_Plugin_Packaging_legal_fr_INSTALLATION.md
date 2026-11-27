@@ -1,4 +1,4 @@
-# Installer le Plugin Entrepreneur
+# Installer le Plugin Useful Agents pour les fondateurs
 
 **Ce qu'il vous faut :** un compte Claude dont le forfait prend en charge les plugins, avec **l'exécution de code et la création de fichiers** activées (nécessaires pour le rapport complet et ses graphiques). Le plugin fonctionne dans les conversations sur le Web, dans l'onglet **Chat** de l'application Claude Desktop et dans Cowork.
 

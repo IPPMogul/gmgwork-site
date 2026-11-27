@@ -1,4 +1,4 @@
-# Conditions du produit : Plugin Entrepreneur
+# Conditions du produit : Plugin Useful Agents pour les fondateurs
 
 **Date d'entrée en vigueur :** [date d'entrée en vigueur]
 **Fournisseur :** [nom légal du vendeur], [adresse], [courriel du soutien], [NEQ, s'il y a immatriculation]
@@ -7,7 +7,7 @@ Une version anglaise des présentes conditions est disponible à l'adresse [URL 
 
 ## 1. Qui fait quoi
 
-- **Nous** (« nous », « notre », « nos ») sommes [nom légal du vendeur], l'auteur du Plugin Entrepreneur et le concédant de sa licence.
+- **Nous** (« nous », « notre », « nos ») sommes [nom légal du vendeur], l'auteur du Plugin Useful Agents pour les fondateurs et le concédant de sa licence.
 - **Le Revendeur** est l'entreprise qui vous vend le Plugin au moment du paiement : [nom du revendeur]. Le Revendeur est le marchand officiel (merchant of record) : il est un revendeur autorisé du Plugin et il est le vendeur qui figure sur votre reçu.
 - **Les conditions applicables aux acheteurs (Buyer Terms) du Revendeur régissent le paiement, les taxes et les remboursements.** Elles se trouvent à l'adresse [URL des conditions d'achat du revendeur].
 - **Les présentes Conditions du produit régissent le Plugin lui-même :** ce qu'il est, la licence, les mises à jour, la livraison et le soutien.
@@ -17,8 +17,8 @@ En cas de conflit entre les présentes Conditions du produit et les conditions a
 
 ## 2. Définitions
 
-- **Plugin :** le Plugin Entrepreneur payant, livré sous forme de fichier `.plugin`, avec chaque nouvelle version publiée dans les 12 mois suivant votre achat.
-- **Édition gratuite :** le Plugin Entrepreneur, Édition gratuite (la compétence d'analyse d'opportunité seulement).
+- **Plugin :** le Plugin Useful Agents pour les fondateurs payant, livré sous forme de fichier `.plugin`, avec chaque nouvelle version publiée dans les 12 mois suivant votre achat.
+- **Édition gratuite :** le Plugin Useful Agents pour les fondateurs, Édition gratuite (la compétence d'analyse d'opportunité seulement).
 - **Licence :** la Licence d'utilisateur unique (LICENCE.txt) pour le Plugin, ou la Licence de l'Édition gratuite (LICENCE_EDITION_GRATUITE.txt) pour l'Édition gratuite.
 - **Courriel de commande :** l'adresse courriel que vous fournissez au moment du paiement.
 - **Résultats :** les documents, analyses, plans, tableaux et graphiques que vous produisez avec le Plugin.

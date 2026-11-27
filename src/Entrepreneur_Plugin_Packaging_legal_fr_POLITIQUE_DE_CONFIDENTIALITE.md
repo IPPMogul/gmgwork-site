@@ -1,4 +1,4 @@
-# Politique de confidentialité : Plugin Entrepreneur
+# Politique de confidentialité : Plugin Useful Agents pour les fondateurs
 
 **Date d'entrée en vigueur :** [date d'entrée en vigueur]
 
@@ -6,7 +6,7 @@ Une version anglaise de la présente politique est disponible à l'adresse [URL 
 
 ## 1. Qui nous sommes
 
-[nom légal du vendeur] (« nous », « notre », « nos ») conçoit le Plugin Entrepreneur et en concède la licence. Adresse : [adresse]. Numéro d'entreprise du Québec (NEQ) : [NEQ, s'il y a immatriculation].
+[nom légal du vendeur] (« nous », « notre », « nos ») conçoit le Plugin Useful Agents pour les fondateurs et en concède la licence. Adresse : [adresse]. Numéro d'entreprise du Québec (NEQ) : [NEQ, s'il y a immatriculation].
 
 La présente politique explique comment nous traitons les **renseignements personnels**, c'est-à-dire les renseignements qui concernent une personne physique et permettent, directement ou indirectement, de l'identifier. Pour l'Union européenne et le Royaume-Uni, nous sommes le « responsable du traitement » des renseignements personnels décrits ici.
 

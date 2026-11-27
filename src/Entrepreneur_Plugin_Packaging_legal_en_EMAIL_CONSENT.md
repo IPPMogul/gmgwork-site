@@ -1,4 +1,4 @@
-# Email Consent Kit: Entrepreneur Plugin
+# Email Consent Kit: Useful Agents for Founders
 
 > Internal kit, not published as is. Built for Canada's Anti-Spam Legislation (CASL) and the EU/UK GDPR. Square brackets are placeholders (see PLACEHOLDERS.md). Curly braces, such as {first name}, are merge fields that your email tool fills in.
 
@@ -13,7 +13,7 @@
 
 Place below the terms checkbox. Keep it separate: the order must go through whether or not it is ticked.
 
-> ☐ Yes, email me tips, news and offers about Entrepreneur Plugin from [Seller legal name], [address], [support email]. I can unsubscribe at any time.
+> ☐ Yes, email me tips, news and offers about Useful Agents for Founders from [Seller legal name], [address], [support email]. I can unsubscribe at any time.
 
 If the Reseller's checkout can't show a custom marketing checkbox with this text, or can't pass the answer to your email tool, don't add buyers to the marketing list. Send them only transactional emails, and invite them to opt in through a link in the receipt or in the first update email.
 
@@ -22,7 +22,7 @@ If the Reseller's checkout can't show a custom marketing checkbox with this text
 The download must work whether or not the box is ticked. Do not make marketing consent a condition of the free download.
 
 > Email: ________
-> ☐ Yes, also email me tips, news and offers about Entrepreneur Plugin, including the paid edition, from [Seller legal name], [address], [support email]. I can unsubscribe at any time.
+> ☐ Yes, also email me tips, news and offers about Useful Agents for Founders, including the paid edition, from [Seller legal name], [address], [support email]. I can unsubscribe at any time.
 > **Get the Free Edition** (button)
 >
 > We use your email to send the download link. See our Privacy Policy ([Privacy Policy URL]).
@@ -35,7 +35,7 @@ Send only to people who ticked an opt-in box. Add them to the marketing list onl
 >
 > Hi {first name},
 >
-> You asked to get tips, news and offers about Entrepreneur Plugin from [Seller legal name].
+> You asked to get tips, news and offers about Useful Agents for Founders from [Seller legal name].
 >
 > **Confirm my subscription** (button)
 >
@@ -51,9 +51,9 @@ Double opt-in isn't required by CASL, but it gives strong proof of consent and i
 
 ## 4. Mandatory footer for every commercial email
 
-> You're receiving this email because you signed up for news about Entrepreneur Plugin on {signup date}.
+> You're receiving this email because you signed up for news about Useful Agents for Founders on {signup date}.
 >
-> [Seller legal name] (Entrepreneur Plugin) · [address] · [support email] · [Website URL]
+> [Seller legal name] (Useful Agents for Founders) · [address] · [support email] · [Website URL]
 >
 > Unsubscribe (link) · Privacy Policy (link to [Privacy Policy URL])
 

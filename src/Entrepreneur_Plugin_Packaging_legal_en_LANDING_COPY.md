@@ -1,4 +1,4 @@
-# Landing page copy — Entrepreneur Plugin
+# Landing page copy — Useful Agents for Founders
 
 Status: final text, ready to publish once the placeholders are filled. All proof shown comes from the approved Output Review Pack.
 Square brackets are placeholders (see PLACEHOLDERS.md). Lines starting with "Layout note:" are instructions for building the page, not page text.
@@ -11,14 +11,14 @@ Square brackets are placeholders (see PLACEHOLDERS.md). Lines starting with "Lay
 
 **Subhead:** 11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.
 
-**Primary button:** Get the Entrepreneur Plugin: $49, one-time
+**Primary button:** Get the Useful Agents for Founders: $49, one-time
 **Secondary link:** Try the free edition first (opportunity analysis)
 
 *One payment. No subscription. In English or French. Works inside the Claude you already use.*
 
 **Free edition form** (if it asks for an email; opt-in box from EMAIL_CONSENT.md section 2, unchecked by default, download works either way):
 > Email: ________
-> ☐ Yes, also email me tips, news and offers about Entrepreneur Plugin, including the paid edition, from [Seller legal name], [address], [support email]. I can unsubscribe at any time.
+> ☐ Yes, also email me tips, news and offers about Useful Agents for Founders, including the paid edition, from [Seller legal name], [address], [support email]. I can unsubscribe at any time.
 > **Get the Free Edition** (button)
 >
 > We use your email to send the download link. See our Privacy Policy ([Privacy Policy URL]).
@@ -64,7 +64,7 @@ Layout note: preview of 4 page images from a sample plan (cover, contents, one a
 
 - Founders writing their first business plan or preparing a raise
 - Incubator and accelerator staff coaching many ventures
-- Students in entrepreneurship programmes
+- Entrepreneurship educators and their students, to learn and apply the frameworks
 
 ## How it works
 
@@ -99,7 +99,7 @@ Layout note: preview of 4 page images from a sample plan (cover, contents, one a
 ## Final call to action
 
 **Your next investor meeting deserves a better plan.**
-**Get the Entrepreneur Plugin: $49** (button) · **Try the free edition** (link)
+**Get the Useful Agents for Founders: $49** (button) · **Try the free edition** (link)
 
 ## Footer
 

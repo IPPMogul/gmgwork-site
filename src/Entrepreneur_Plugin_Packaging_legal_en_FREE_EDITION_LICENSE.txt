@@ -8,7 +8,7 @@ A French version of this Licence is available at [French version URL]. Use
 whichever version you prefer.
 
 "We" and "us" mean [Seller legal name], [address]. "You" means the person who
-downloads the Free Edition. "Free Edition" means the free Entrepreneur Plugin,
+downloads the Free Edition. "Free Edition" means the free Useful Agents for Founders,
 Free Edition (the opportunity-analysis skill only), with every file in it and
 every 1.x update. "Outputs" means what you produce with it.
 

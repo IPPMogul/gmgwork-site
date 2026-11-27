@@ -1,6 +1,6 @@
-# Third-Party Notices: Entrepreneur Plugin
+# Third-Party Notices: Useful Agents for Founders
 
-**Applies to:** Entrepreneur Plugin 1.x and Entrepreneur Plugin, Free Edition 1.x
+**Applies to:** Useful Agents for Founders 1.x and Useful Agents for Founders, Free Edition 1.x
 **Effective date:** [effective date]
 
 This file forms part of the Single-User Licence (LICENSE.txt) and the Free Edition Licence (FREE_EDITION_LICENSE.txt).

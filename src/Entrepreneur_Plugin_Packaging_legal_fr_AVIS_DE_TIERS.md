@@ -1,6 +1,6 @@
-# Avis de tiers : Plugin Entrepreneur
+# Avis de tiers : Plugin Useful Agents pour les fondateurs
 
-**S'applique à :** Plugin Entrepreneur 1.x et Plugin Entrepreneur, Édition gratuite 1.x
+**S'applique à :** Plugin Useful Agents pour les fondateurs 1.x et Plugin Useful Agents pour les fondateurs, Édition gratuite 1.x
 **Date d'entrée en vigueur :** [date d'entrée en vigueur]
 
 Le présent fichier fait partie de la Licence d'utilisateur unique (LICENCE.txt) et de la Licence de l'Édition gratuite (LICENCE_EDITION_GRATUITE.txt).

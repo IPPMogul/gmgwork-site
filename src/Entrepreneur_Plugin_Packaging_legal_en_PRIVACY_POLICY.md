@@ -1,4 +1,4 @@
-# Privacy Policy: Entrepreneur Plugin
+# Privacy Policy: Useful Agents for Founders
 
 **Effective date:** [effective date]
 
@@ -6,7 +6,7 @@ A French version of this policy is available at [French version URL].
 
 ## 1. Who we are
 
-[Seller legal name] ("we", "us", "our") makes and licenses the Entrepreneur Plugin. Address: [address]. Québec enterprise number (NEQ): [NEQ, if registered].
+[Seller legal name] ("we", "us", "our") makes and licenses the Useful Agents for Founders. Address: [address]. Québec enterprise number (NEQ): [NEQ, if registered].
 
 This policy explains how we handle **personal information**: information about a person that can identify them, directly or indirectly. For the EU and UK, we are the "controller" of the personal information described here.
 

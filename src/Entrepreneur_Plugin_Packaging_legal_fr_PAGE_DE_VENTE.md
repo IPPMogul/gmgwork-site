@@ -1,4 +1,4 @@
-# Texte de la page de vente : Plugin Entrepreneur
+# Texte de la page de vente : Plugin Useful Agents pour les fondateurs
 
 Statut : texte final, prêt à publier une fois les éléments à remplir complétés. Toutes les preuves présentées proviennent de la trousse d'examen des résultats approuvée (Output Review Pack).
 Les crochets indiquent des éléments à remplir (voir PLACEHOLDERS.md). Les lignes qui commencent par « Note de mise en page : » sont des instructions pour construire la page, et non du texte de la page.
@@ -11,14 +11,14 @@ Les crochets indiquent des éléments à remplir (voir PLACEHOLDERS.md). Les lig
 
 **Sous-titre :** 11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.
 
-**Bouton principal :** Obtenir le Plugin Entrepreneur : 49 $ US, paiement unique
+**Bouton principal :** Obtenir le Plugin Useful Agents pour les fondateurs : 49 $ US, paiement unique
 **Lien secondaire :** Essayez d'abord l'édition gratuite (analyse d'opportunité)
 
 *Un seul paiement. Aucun abonnement. Offert en français et en anglais. Fonctionne dans le Claude que vous utilisez déjà.*
 
 **Formulaire de l'édition gratuite** (s'il demande une adresse courriel ; case d'adhésion tirée de CONSENTEMENT_COURRIEL.md, section 2, décochée par défaut ; le téléchargement fonctionne dans les deux cas) :
 > Courriel : ________
-> ☐ Oui, envoyez-moi aussi par courriel des conseils, des nouvelles et des offres au sujet du Plugin Entrepreneur, y compris l'édition payante, de la part de [nom légal du vendeur], [adresse], [courriel du soutien]. Je peux me désabonner en tout temps.
+> ☐ Oui, envoyez-moi aussi par courriel des conseils, des nouvelles et des offres au sujet du Plugin Useful Agents pour les fondateurs, y compris l'édition payante, de la part de [nom légal du vendeur], [adresse], [courriel du soutien]. Je peux me désabonner en tout temps.
 > **Obtenir l'Édition gratuite** (bouton)
 >
 > Nous utilisons votre adresse courriel pour vous envoyer le lien de téléchargement. Consultez notre Politique de confidentialité ([URL de la Politique de confidentialité]).
@@ -64,7 +64,7 @@ Note de mise en page : aperçu de 4 images de pages d'un plan type (couverture,
 
 - Les fondateurs qui rédigent leur premier plan d'affaires ou qui préparent une levée de fonds
 - Le personnel des incubateurs et des accélérateurs qui accompagne de nombreux projets
-- Les étudiants des programmes en entrepreneuriat
+- Le personnel enseignant en entrepreneuriat et ses étudiants, pour apprendre et appliquer les cadres d'analyse
 
 ## Comment ça marche
 
@@ -99,7 +99,7 @@ Note de mise en page : aperçu de 4 images de pages d'un plan type (couverture,
 ## Appel à l'action final
 
 **Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.**
-**Obtenir le Plugin Entrepreneur : 49 $ US** (bouton) · **Essayer l'édition gratuite** (lien)
+**Obtenir le Plugin Useful Agents pour les fondateurs : 49 $ US** (bouton) · **Essayer l'édition gratuite** (lien)
 
 ## Pied de page
 

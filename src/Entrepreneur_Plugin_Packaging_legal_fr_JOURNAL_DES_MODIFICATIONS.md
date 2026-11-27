@@ -1,4 +1,4 @@
-# Plugin Entrepreneur : journal des modifications
+# Plugin Useful Agents pour les fondateurs : journal des modifications
 
 ## 1.0.2 (2026-11-26)
 Corrections issues du deuxième examen (éditions anglaise et française).

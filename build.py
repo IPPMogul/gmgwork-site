@@ -71,9 +71,9 @@ def md(text):
     return subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html5'], input=text, capture_output=True, text=True, check=True).stdout
 
 T = {
- 'en': dict(lang='en', home='/', other_home='/fr/', other='Français', buy='Get the Entrepreneur Plugin: $49',
+ 'en': dict(lang='en', home='/', other_home='/fr/', other='Français', buy='Get Useful Agents for Founders: $49',
             free='Try the free edition', contact='Contact', foot_note='Claude is a trademark of Anthropic. This plugin is independent and not made by Anthropic.'),
- 'fr': dict(lang='fr-CA', home='/fr/', other_home='/', other='English', buy=f'Obtenir le Plugin Entrepreneur{NB}: 49{NB}$ US',
+ 'fr': dict(lang='fr-CA', home='/fr/', other_home='/', other='English', buy=f'Obtenir Useful Agents pour les fondateurs{NB}: 49{NB}$ US',
             free="Essayer l'édition gratuite", contact='Nous joindre', foot_note="Claude est une marque de commerce d'Anthropic. Ce plugin est indépendant et n'est pas conçu par Anthropic."),
 }
 
@@ -99,7 +99,7 @@ def page(lang, title, body, other_url, desc=''):
 <link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
 <link rel="stylesheet" href="/assets/style.css?v={VER}">
 <script src="/assets/consent.js?v={VER}" defer></script></head>
-<body><header class="top"><a class="brand" href="{t['home']}">Entrepreneur Plugin <span class="by">{'by' if lang=='en' else 'par'} Useful Agents</span></a>
+<body><header class="top"><a class="brand" href="{t['home']}">Useful Agents <span class="by">{'for Founders' if lang=='en' else 'pour les fondateurs'}</span></a>
 <nav><a href="{'/faq.html' if lang=='en' else '/fr/faq.html'}">FAQ</a> · <a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''
 
@@ -114,11 +114,11 @@ for key, es, ep, et, fs, fp, ft in DOCS:
             body = f'<h1>{title}</h1><pre class="licence">{linkify(html.escape(raw))}</pre>'
         else:
             body = linkify(md(raw))
-        write(path, page(lang, f'{title} · Entrepreneur Plugin', f'<article class="legal">{body}</article>', other))
+        write(path, page(lang, f'{title} · {"Useful Agents for Founders" if lang == "en" else "Useful Agents pour les fondateurs"}', f'<article class="legal">{body}</article>', other))
 
-write('legal/versions.html', page('en', 'Past versions · Entrepreneur Plugin',
+write('legal/versions.html', page('en', 'Past versions · Useful Agents for Founders',
       '<article class="legal"><h1>Past versions of our terms</h1><p>No past versions yet. The current versions are linked at the bottom of this page.</p></article>', '/fr/legal/versions.html'))
-write('fr/legal/versions.html', page('fr', 'Versions antérieures · Plugin Entrepreneur',
+write('fr/legal/versions.html', page('fr', 'Versions antérieures · Useful Agents pour les fondateurs',
       "<article class=\"legal\"><h1>Versions antérieures de nos conditions</h1><p>Aucune version antérieure pour l'instant. Les versions en vigueur sont accessibles au bas de cette page.</p></article>", '/legal/versions.html'))
 
 # ---------- sales pages ----------
@@ -153,7 +153,7 @@ COPY = {
   paid_h='Full edition', paid_p='All 11 skills and the full business plan, in English and French. Plus every new version we release in the 12 months after your purchase, free.',
   paid_btn='Buy for US$49, one-time',
   free_h='Free edition', free_p="The opportunity-analysis skill: a clear read on your market and your competition, ending in a go / don't-go verdict. No email needed.",
-  free_btn='Download free (English)', free_file='entrepreneur-plugin-free-1.0.2.plugin',
+  free_btn='Download free (English)', free_file='useful-agents-founders-free-1.0.3.plugin',
   free_lic='/legal/free-edition-license.html', free_lic_t='Free Edition Licence',
   creem='Secure checkout by Creem, our authorised reseller. Your card statement will show CREEM.',
   tag='One payment. No subscription. Works inside the Claude you already use.',
@@ -161,7 +161,7 @@ COPY = {
   pair=('Who it\'s for', 'How it works'), see='See real output',
   cta_h='Your next investor meeting deserves a better plan.',
   aff=f'<section id="affiliates" class="box"><h2>Become an affiliate</h2><p>Coach founders, teach entrepreneurship or create content for startups? Earn 30% on every sale you refer. Tracking and payouts are handled by Creem, our reseller.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Affiliate%20program">Email us to join</a></p></section>',
-  title='Entrepreneur Plugin for Claude: startup coach and business-plan writer',
+  title='Useful Agents for Founders: a Claude plugin that coaches founders and writes business plans',
   desc='11 entrepreneurship skills for Claude and a full investor-ready business plan in Word. $49 one-time.'),
  'fr': dict(
   h1="Faites de Claude votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.",
@@ -169,7 +169,7 @@ COPY = {
   paid_h='Édition complète', paid_p="Les 11 compétences et le plan d'affaires complet, en français et en anglais. Et toutes les nouvelles versions publiées dans les 12 mois suivant votre achat, gratuitement.",
   paid_btn=f'Acheter pour 49{NB}$ US, paiement unique',
   free_h='Édition gratuite', free_p=f"La compétence d'analyse d'opportunité{NB}: une lecture claire de votre marché et de votre concurrence, avec un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.",
-  free_btn='Télécharger gratuitement (français)', free_file='entrepreneur-plugin-free-fr-1.0.2.plugin',
+  free_btn='Télécharger gratuitement (français)', free_file='useful-agents-founders-free-fr-1.0.3.plugin',
   free_lic='/fr/legal/licence-edition-gratuite.html', free_lic_t="Licence de l'édition gratuite",
   creem='Paiement sécurisé par Creem, notre revendeur autorisé. Votre relevé de carte indiquera CREEM.',
   tag='Un seul paiement. Aucun abonnement. Fonctionne dans le Claude que vous utilisez déjà.',
@@ -177,7 +177,7 @@ COPY = {
   pair=('Pour qui ?', 'Comment ça marche'), see='Voyez de vrais résultats',
   cta_h='Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.',
   aff=f'<section id="affilies" class="box"><h2>Devenez affilié</h2><p>Vous accompagnez des fondateurs, enseignez l\'entrepreneuriat ou créez du contenu pour les jeunes entreprises{NB}? Touchez 30{NB}% sur chaque vente que vous recommandez. Le suivi et les paiements sont gérés par Creem, notre revendeur.</p><p><a class="link" href="mailto:{SUPPORT}?subject=Programme%20d%27affiliation">Écrivez-nous pour vous joindre au programme</a></p></section>',
-  title="Plugin Entrepreneur pour Claude : coach en démarrage d'entreprise et plan d'affaires",
+  title="Useful Agents pour les fondateurs : un plugin Claude qui accompagne les fondateurs et rédige des plans d'affaires",
   desc="11 compétences en entrepreneuriat pour Claude et un plan d'affaires complet dans Word. 49 $ US, paiement unique."),
 }
 
@@ -205,10 +205,17 @@ def sales(lang):
     more = f'<p class="faqlink"><a class="link" href="{faqp}">{c["faq_more"]} →</a></p>'
     body = hero + pair + rest + more + c['aff'] + cta
     fq = f'<article class="legal">{h(c["faq"])}<p><a class="btn" href="{BUY}">{c["paid_btn"]}</a></p><p class="small">{c["creem"]}</p></article>'
-    write(faqp.lstrip('/'), page(lang, ('FAQ' if lang == 'en' else 'Foire aux questions') + ' · Entrepreneur Plugin', fq, '/fr/faq.html' if lang == 'en' else '/faq.html'))
+    write(faqp.lstrip('/'), page(lang, ('FAQ' if lang == 'en' else 'Foire aux questions') + ' · ' + ('Useful Agents for Founders' if lang == 'en' else 'Useful Agents pour les fondateurs'), fq, '/fr/faq.html' if lang == 'en' else '/faq.html'))
     write('index.html' if lang == 'en' else 'fr/index.html', page(lang, c['title'], body, '/fr/' if lang == 'en' else '/', c['desc']))
 
 sales('en'); sales('fr')
 (OUT / 'CNAME').write_text('usefulagents.net\n')
 (OUT / '.nojekyll').write_text('')
 print('built')
+
+# ---------- legal texts for inside the .plugin packages ----------
+PKG = pathlib.Path('/home/claude/pkg/legal_out'); PKG.mkdir(parents=True, exist_ok=True)
+for key, src, lang, out in [('license','en_LICENSE.txt','en','LICENSE.txt'), ('free','en_FREE_EDITION_LICENSE.txt','en','FREE_EDITION_LICENSE.txt'),
+                            ('notices','en_NOTICES.md','en','NOTICES.md'), ('license','fr_LICENCE.txt','fr','LICENCE.txt'),
+                            ('free','fr_LICENCE_EDITION_GRATUITE.txt','fr','LICENCE_EDITION_GRATUITE.txt'), ('notices','fr_AVIS_DE_TIERS.md','fr','AVIS_DE_TIERS.md')]:
+    (PKG / out).write_text(fill(L(src), lang, key))

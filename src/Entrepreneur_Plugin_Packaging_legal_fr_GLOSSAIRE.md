@@ -1,4 +1,4 @@
-# Glossaire de traduction : documents du Plugin Entrepreneur (anglais → français du Québec)
+# Glossaire de traduction : documents du Plugin Useful Agents pour les fondateurs (anglais → français du Québec)
 
 À l'intention du fondateur. Les choix suivent l'usage de l'Office québécois de la langue française (OQLF) et la terminologie des lois québécoises lorsqu'elle existe. La colonne « Sûr ? » indique les choix à valider : **À valider** = choix incertain ou qui mérite un second avis.
 
@@ -23,7 +23,7 @@ Les documents français renvoient aux noms de fichiers français (p. ex. « voi
 
 | Anglais | Français | Sûr ? | Remarque |
 |---|---|---|---|
-| Entrepreneur Plugin | Plugin Entrepreneur | Oui | Nom imposé. |
+| Useful Agents for Founders | Plugin Useful Agents pour les fondateurs | Oui | Nom imposé. |
 | plugin (nom commun) | plugin ; « module d'extension » à la première mention dans les Conditions du produit | **À valider** | L'OQLF privilégie « module d'extension » (ou « plugiciel »), mais « plugin » est le terme affiché dans Claude et fait partie du nom du produit. |
 | Free Edition | Édition gratuite | Oui | Majuscule quand c'est le terme défini. |
 | skill | compétence | Oui | Terme employé par Claude en français. |

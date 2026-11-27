@@ -1,4 +1,4 @@
-# Product Terms: Entrepreneur Plugin
+# Product Terms: Useful Agents for Founders
 
 **Effective date:** [effective date]
 **Supplier:** [Seller legal name], [address], [support email], [NEQ, if registered]
@@ -7,7 +7,7 @@ A French version of these terms is available at [French version URL]. See sectio
 
 ## 1. Who does what
 
-- **We** ("we", "us", "our") are [Seller legal name], the author of the Entrepreneur Plugin and its licensor.
+- **We** ("we", "us", "our") are [Seller legal name], the author of the Useful Agents for Founders and its licensor.
 - **The Reseller** is the company that sells the Plugin to you at checkout: [Reseller name]. The Reseller is the merchant of record: it is an authorised reseller of the Plugin, and it is the seller on your receipt.
 - **The Reseller's Buyer Terms govern payment, taxes and refunds.** They are at [Reseller buyer terms URL].
 - **These Product Terms govern the Plugin itself:** what it is, the licence, updates, delivery and support.
@@ -17,8 +17,8 @@ If these Product Terms and the Reseller's Buyer Terms conflict on payment, taxes
 
 ## 2. Definitions
 
-- **Plugin**: the paid Entrepreneur Plugin, delivered as a `.plugin` file, with every new version released in the 12 months after your purchase.
-- **Free Edition**: the free Entrepreneur Plugin, Free Edition (the opportunity-analysis skill only).
+- **Plugin**: the paid Useful Agents for Founders, delivered as a `.plugin` file, with every new version released in the 12 months after your purchase.
+- **Free Edition**: the free Useful Agents for Founders, Free Edition (the opportunity-analysis skill only).
 - **Licence**: the Single-User Licence (LICENSE.txt) for the Plugin, or the Free Edition Licence (FREE_EDITION_LICENSE.txt) for the Free Edition.
 - **Order Email**: the email address you give at checkout.
 - **Outputs**: the documents, analyses, plans, tables and charts you produce with the Plugin.

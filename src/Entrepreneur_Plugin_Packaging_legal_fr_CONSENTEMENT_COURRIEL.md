@@ -1,4 +1,4 @@
-# Trousse de consentement aux courriels : Plugin Entrepreneur
+# Trousse de consentement aux courriels : Plugin Useful Agents pour les fondateurs
 
 > Trousse interne, à ne pas publier telle quelle. Conçue en fonction de la Loi canadienne anti-pourriel (LCAP) et du RGPD (Règlement général sur la protection des données) de l'Union européenne et du Royaume-Uni. Les crochets indiquent des éléments à remplir (voir PLACEHOLDERS.md). Les accolades, comme {prénom}, indiquent des champs de fusion que votre outil d'envoi remplit.
 
@@ -13,7 +13,7 @@
 
 À placer sous la case d'acceptation des conditions. Gardez-la distincte : la commande doit pouvoir être passée, que la case soit cochée ou non.
 
-> ☐ Oui, envoyez-moi par courriel des conseils, des nouvelles et des offres au sujet du Plugin Entrepreneur de la part de [nom légal du vendeur], [adresse], [courriel du soutien]. Je peux me désabonner en tout temps.
+> ☐ Oui, envoyez-moi par courriel des conseils, des nouvelles et des offres au sujet du Plugin Useful Agents pour les fondateurs de la part de [nom légal du vendeur], [adresse], [courriel du soutien]. Je peux me désabonner en tout temps.
 
 Si la page de paiement du Revendeur ne permet pas d'afficher une case de marketing personnalisée avec ce texte, ou ne transmet pas la réponse à votre outil d'envoi, n'ajoutez pas les acheteurs à la liste de marketing. Envoyez-leur uniquement des courriels transactionnels, et invitez-les à s'inscrire au moyen d'un lien dans le reçu ou dans le premier courriel de mise à jour.
 
@@ -22,7 +22,7 @@ Si la page de paiement du Revendeur ne permet pas d'afficher une case de marketi
 Le téléchargement doit fonctionner, que la case soit cochée ou non. Ne faites pas du consentement au marketing une condition du téléchargement gratuit.
 
 > Courriel : ________
-> ☐ Oui, envoyez-moi aussi par courriel des conseils, des nouvelles et des offres au sujet du Plugin Entrepreneur, y compris l'édition payante, de la part de [nom légal du vendeur], [adresse], [courriel du soutien]. Je peux me désabonner en tout temps.
+> ☐ Oui, envoyez-moi aussi par courriel des conseils, des nouvelles et des offres au sujet du Plugin Useful Agents pour les fondateurs, y compris l'édition payante, de la part de [nom légal du vendeur], [adresse], [courriel du soutien]. Je peux me désabonner en tout temps.
 > **Obtenir l'Édition gratuite** (bouton)
 >
 > Nous utilisons votre adresse courriel pour vous envoyer le lien de téléchargement. Consultez notre Politique de confidentialité ([URL de la Politique de confidentialité]).
@@ -35,7 +35,7 @@ Le téléchargement doit fonctionner, que la case soit cochée ou non. Ne faites
 >
 > Bonjour {prénom},
 >
-> Vous avez demandé à recevoir des conseils, des nouvelles et des offres au sujet du Plugin Entrepreneur de la part de [nom légal du vendeur].
+> Vous avez demandé à recevoir des conseils, des nouvelles et des offres au sujet du Plugin Useful Agents pour les fondateurs de la part de [nom légal du vendeur].
 >
 > **Confirmer mon abonnement** (bouton)
 >
@@ -51,9 +51,9 @@ La double confirmation d'adhésion n'est pas exigée par la LCAP, mais elle four
 
 ## 4. Pied de page obligatoire de chaque courriel commercial
 
-> Vous recevez ce courriel parce que vous avez demandé à recevoir des nouvelles du Plugin Entrepreneur le {date d'inscription}.
+> Vous recevez ce courriel parce que vous avez demandé à recevoir des nouvelles du Plugin Useful Agents pour les fondateurs le {date d'inscription}.
 >
-> [nom légal du vendeur] (Plugin Entrepreneur) · [adresse] · [courriel du soutien] · [URL du site Web]
+> [nom légal du vendeur] (Plugin Useful Agents pour les fondateurs) · [adresse] · [courriel du soutien] · [URL du site Web]
 >
 > Se désabonner (lien) · Politique de confidentialité (lien vers [URL de la Politique de confidentialité])
 

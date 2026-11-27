@@ -1,4 +1,4 @@
-# Launch Legal Checklist: Entrepreneur Plugin
+# Launch Legal Checklist: Useful Agents for Founders
 
 > Founder-only to-do. Decided 2026-11-26: no lawyer review (low-stakes USD 49 digital product). The documents are final apart from the placeholders in PLACEHOLDERS.md. Tick each box before the product page goes live.
 
@@ -21,8 +21,8 @@ Then:
 
 ## 2. Business registration
 
-- [ ] **Register "Entrepreneur Plugin" with the Registraire des entreprises du Québec (REQ)** if you sell under that name rather than your own full name. Add the NEQ to the documents. If you sell under your own name only, delete [NEQ, if registered].
-- [ ] **Name check:** search "Entrepreneur Plugin" and "Entrepreneur" in the Canadian Trademarks Database and the USPTO search tool. "Entrepreneur" is a registered mark of a US magazine publisher. Keep "Plugin" in every use, never use their logo or styling, and keep the name change option open (see residual risks).
+- [ ] **Register "Useful Agents for Founders" with the Registraire des entreprises du Québec (REQ)** if you sell under that name rather than your own full name. Add the NEQ to the documents. If you sell under your own name only, delete [NEQ, if registered].
+- [ ] **Name check:** search "Useful Agents for Founders" and "Entrepreneur" in the Canadian Trademarks Database and the USPTO search tool. "Entrepreneur" is a registered mark of a US magazine publisher. Keep "Plugin" in every use, never use their logo or styling, and keep the name change option open (see residual risks).
 - [ ] **Taxes:** check with Revenu Québec's online guidance (or an accountant, if you already have one) whether you must register for GST/QST yourself, and how to report the Reseller's payouts as income.
 
 ## 3. Checkout and receipt settings

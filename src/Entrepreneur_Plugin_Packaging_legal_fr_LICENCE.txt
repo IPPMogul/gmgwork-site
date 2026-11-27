@@ -16,13 +16,13 @@ l'auteur du Plugin et le concédant de la licence.
 « Vous », « votre » et « vos » désignent l'Utilisateur désigné (défini
 ci-dessous).
 
-« Plugin » désigne le Plugin Entrepreneur payant : le fichier .plugin et
+« Plugin » désigne le Plugin Useful Agents pour les fondateurs payant : le fichier .plugin et
 chacun des fichiers d'instructions, fichiers de référence et scripts qu'il
 contient, sous leur forme originale ou modifiée, ainsi que chaque nouvelle
 version que vous recevez en vertu de la section 6. Il comprend l'édition anglaise et
 l'édition française.
 
-« Édition gratuite » désigne le Plugin Entrepreneur, Édition gratuite (analyse
+« Édition gratuite » désigne le Plugin Useful Agents pour les fondateurs, Édition gratuite (analyse
 d'opportunité seulement). Elle est régie par sa propre licence :
 LICENCE_EDITION_GRATUITE.txt.
 

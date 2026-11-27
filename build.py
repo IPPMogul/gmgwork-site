@@ -122,7 +122,7 @@ write('fr/legal/versions.html', page('fr', 'Versions antérieures · Plugin Entr
 # ---------- sales pages ----------
 GAL = {
  'en': [('chart-1-en.jpg', 'Competitive landscape (Lyon)'), ('chart-2-en.jpg', 'Profit per order (Austin)'),
-        ('chart-3-en.jpg', 'Market size (Toronto)'), ('chart-4-en.jpg', 'Product roadmap with decision points (Kenya)'),
+        ('chart-3-en.jpg', 'Market size (Toronto)'), ('chart-4-en.jpg', 'Ecosystem strengths and gaps (Kigali)'),
         ('chart-5-en.jpg', 'Cash runway with a raise (Berlin)'), ('chart-6-en.jpg', 'Hard investor questions (Accra)')],
  'fr': [('chart-1-fr.jpg', 'Paysage concurrentiel (Mauricie)'), ('chart-2-fr.jpg', 'Contexte du marché (Mauricie)'),
         ('chart-3-fr.jpg', "Modèle d'affaires (Bruxelles)"), ('chart-4-fr.jpg', "Économie unitaire d'une heure de soins (Bruxelles)"),

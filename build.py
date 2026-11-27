@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Build gmgwork.org static site from project markdown (EN + FR)."""
+import re, subprocess, pathlib, html
+
+P = pathlib.Path('/mnt/project')
+OUT = pathlib.Path('/home/claude/site')
+SITE = 'https://gmgwork.org'
+BUY = 'https://creem.io/test/product/prod_6ZwVq1Vs3454xwJMrhOaDe'  # TEST link: swap for live product URL at launch
+SUPPORT = 'support@gmgwork.org'
+
+def L(name): return (P / f'Entrepreneur_Plugin_Packaging_legal_{name}').read_text()
+
+# doc key: (en src, en path, en title, fr src, fr path, fr title)
+DOCS = [
+ ('terms',  'en_PRODUCT_TERMS.md', 'legal/terms.html', 'Product Terms',
+            'fr_CONDITIONS_DU_PRODUIT.md', 'fr/legal/conditions.html', 'Conditions du produit'),
+ ('license','en_LICENSE.txt', 'legal/license.html', 'Licence',
+            'fr_LICENCE.txt', 'fr/legal/licence.html', 'Licence'),
+ ('free',   'en_FREE_EDITION_LICENSE.txt', 'legal/free-edition-license.html', 'Free Edition Licence',
+            'fr_LICENCE_EDITION_GRATUITE.txt', 'fr/legal/licence-edition-gratuite.html', "Licence de l'édition gratuite"),
+ ('privacy','en_PRIVACY_POLICY.md', 'legal/privacy.html', 'Privacy Policy',
+            'fr_POLITIQUE_DE_CONFIDENTIALITE.md', 'fr/legal/confidentialite.html', 'Politique de confidentialité'),
+ ('notices','en_NOTICES.md', 'legal/notices.html', 'Notices',
+            'fr_AVIS_DE_TIERS.md', 'fr/legal/avis-de-tiers.html', 'Avis de tiers'),
+]
+U = {d[0]: (f'{SITE}/{d[2]}', f'{SITE}/{d[5]}') for d in DOCS}
+
+COMMON = {  # EN placeholder -> value ; FR placeholder -> value
+ 'en': {'[support email]': SUPPORT, '[privacy email]': SUPPORT, '[Website URL]': SITE + '/',
+        '[Product Terms URL]': U['terms'][0], '[Privacy Policy URL]': U['privacy'][0],
+        '[Licence URL]': U['license'][0], '[Free Edition download URL]': SITE + '/#free',
+        '[Past versions URL]': SITE + '/legal/versions.html', '[Reseller name]': 'Creem',
+        '[Website host]': 'GitHub, Inc. (GitHub Pages)', '[Website host location]': 'United States'},
+ 'fr': {'[courriel du soutien]': SUPPORT, '[courriel relatif à la confidentialité]': SUPPORT,
+        '[URL du site Web]': SITE + '/fr/', '[URL des Conditions du produit]': U['terms'][1],
+        '[URL de la Politique de confidentialité]': U['privacy'][1], '[URL de la licence]': U['license'][1],
+        "[URL de téléchargement de l'Édition gratuite]": SITE + '/fr/#gratuit',
+        '[URL des versions antérieures]': SITE + '/fr/legal/versions.html', '[nom du revendeur]': 'Creem',
+        "[hébergeur du site Web]": 'GitHub, Inc. (GitHub Pages)',
+        "[emplacement de l'hébergeur du site Web]": 'États-Unis'},
+}
+NB = ' '
+
+def fill(text, lang, key=None):
+    for k, v in COMMON[lang].items():
+        text = text.replace(k, v)
+    if key:
+        other = U[key][1] if lang == 'en' else U[key][0]
+        text = text.replace('[French version URL]', other).replace('[URL de la version anglaise]', other)
+    return text
+
+def mark(h):
+    # highlight any remaining placeholder so nothing unfinished goes unnoticed
+    return re.sub(r'\[([^\[\]<>]{2,90})\]', r'<mark class="todo">[\1]</mark>', h)
+
+def linkify(h):
+    h = re.sub(r'(?<![">=/])(https://[^\s<)"]+[^\s<).,;"])', r'<a href="\1">\1</a>', h)
+    return re.sub(r'(?<![\w:>/])(support@gmgwork\.org)', r'<a href="mailto:\1">\1</a>', h)
+
+def md(text):
+    return subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html5'], input=text, capture_output=True, text=True, check=True).stdout
+
+T = {
+ 'en': dict(lang='en', home='/', other_home='/fr/', other='Français', buy='Get the Entrepreneur Plugin: $49',
+            free='Try the free edition', contact='Contact', foot_note='Claude is a trademark of Anthropic. This plugin is independent and not made by Anthropic.'),
+ 'fr': dict(lang='fr-CA', home='/fr/', other_home='/', other='English', buy=f'Obtenir le Plugin Entrepreneur{NB}: 49{NB}$ US',
+            free="Essayer l'édition gratuite", contact='Nous joindre', foot_note="Claude est une marque de commerce d'Anthropic. Ce plugin est indépendant et n'est pas conçu par Anthropic."),
+}
+
+def footer(lang):
+    t = T[lang]; i = 2 if lang == 'en' else 5; ti = 3 if lang == 'en' else 6
+    links = ' · '.join(f'<a href="/{d[i]}">{d[ti]}</a>' for d in DOCS)
+    seller = '[Seller legal name] · [address]' if lang == 'en' else '[nom légal du vendeur] · [adresse]'
+    return (f'<footer><p>{links} · <a href="mailto:{SUPPORT}">{t["contact"]}</a> · '
+            f'<a href="{t["other_home"]}" lang="{"fr" if lang=="en" else "en"}">{t["other"]}</a></p>'
+            f'<p>© 2026 {seller}</p><p class="small">{t["foot_note"]}</p></footer>')
+
+def page(lang, title, body, other_url, desc=''):
+    t = T[lang]
+    return f'''<!DOCTYPE html>
+<html lang="{t['lang']}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
+<link rel="stylesheet" href="/assets/style.css"></head>
+<body><header class="top"><a class="brand" href="{t['home']}">Entrepreneur Plugin</a>
+<nav><a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
+<main>{body}</main>{footer(lang)}</body></html>'''
+
+def write(rel, s):
+    f = OUT / rel; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(mark(s))
+
+# ---------- legal pages ----------
+for key, es, ep, et, fs, fp, ft in DOCS:
+    for lang, src, path, title, other in (('en', es, ep, et, f'/{fp}'), ('fr', fs, fp, ft, f'/{ep}')):
+        raw = fill(L(src), lang, key)
+        if src.endswith('.txt'):
+            body = f'<h1>{title}</h1><pre class="licence">{linkify(html.escape(raw))}</pre>'
+        else:
+            body = linkify(md(raw))
+        write(path, page(lang, f'{title} · Entrepreneur Plugin', f'<article class="legal">{body}</article>', other))
+
+write('legal/versions.html', page('en', 'Past versions · Entrepreneur Plugin',
+      '<article class="legal"><h1>Past versions of our terms</h1><p>No past versions yet. The current versions are linked at the bottom of this page.</p></article>', '/fr/legal/versions.html'))
+write('fr/legal/versions.html', page('fr', 'Versions antérieures · Plugin Entrepreneur',
+      "<article class=\"legal\"><h1>Versions antérieures de nos conditions</h1><p>Aucune version antérieure pour l'instant. Les versions en vigueur sont accessibles au bas de cette page.</p></article>", '/legal/versions.html'))
+
+# ---------- sales pages ----------
+GAL = {
+ 'en': [('chart-1-en.jpg', "Porter's five forces (Lyon)"), ('chart-2-en.jpg', 'Unit-economics waterfall (Austin)'),
+        ('chart-3-en.jpg', 'Market size (Toronto)'), ('chart-4-en.jpg', 'Stage-gate plan (Kenya)'),
+        ('chart-5-en.jpg', 'Cash runway with a raise (Berlin)'), ('chart-6-en.jpg', 'Hard investor questions (Accra)')],
+ 'fr': [('chart-1-fr.jpg', 'Cinq forces de Porter (Mauricie)'), ('chart-2-fr.jpg', 'Analyse PEST (Mauricie)'),
+        ('chart-3-fr.jpg', 'Business Model Canvas (Bruxelles)'), ('chart-4-fr.jpg', "Économie unitaire d'une heure de soins (Bruxelles)"),
+        ('chart-5-fr.jpg', 'Piste de trésorerie sans nouvelle levée')],
+}
+PLAN = [('plan-1-01.jpg', 'Cover'), ('plan-5-05.jpg', 'Contents'), ('plan-8-08.jpg', 'Analysis page'), ('plan-18-18.jpg', 'Chart page')]
+
+def gallery(lang):
+    figs = ''.join(f'<figure><a href="/img/{f}"><img src="/img/{f}" alt="{a}" loading="lazy"></a><figcaption>{a}</figcaption></figure>' for f, a in GAL[lang])
+    out = f'<div class="gallery">{figs}</div>'
+    if lang == 'en':
+        pages = ''.join(f'<figure><img src="/img/{f}" alt="Sample plan: {a}" loading="lazy"><figcaption>{a}</figcaption></figure>' for f, a in PLAN)
+        out += ('<h3>A sample full business plan</h3><p class="small">ThermoPass is a fictional test venture (Québec City heat-pump retrofits). '
+                '65 pages and 30 charts, written by the plugin in one pass.</p>' f'<div class="pages">{pages}</div>')
+    return out
+
+def sales(lang):
+    src = L('en_LANDING_COPY.md' if lang == 'en' else 'fr_PAGE_DE_VENTE.md')
+    start = '## The problem' if lang == 'en' else '## Le problème'
+    end = '## Final call to action' if lang == 'en' else "## Appel à l'action final"
+    mid = src[src.index(start):src.index(end)]
+    mid = re.sub(r'^(Layout note|Note de mise en page)\s?:.*\n?', '', mid, flags=re.M)
+    mid = fill(mid, lang)
+    seeh = '## See real output' if lang == 'en' else '## Voyez de vrais résultats'
+    a, b = mid.split(seeh)
+    b_head, b_rest = b.split('\n## ', 1)
+    body_mid = md(a) + f'<section id="output"><h2>{seeh[3:]}</h2>{gallery(lang)}</section>' + md('## ' + b_rest)
+    body_mid = re.sub(r'<h2 id="[^"]*">', '<h2>', body_mid)
+    t = T[lang]
+    if lang == 'en':
+        hero = f'''<section class="hero"><h1>Turn Claude into your startup coach and business-plan writer.</h1>
+<p class="sub">11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.</p>
+<p><a class="btn" href="{BUY}">{t['buy']}, one-time</a> <a class="link" href="#free">Try the free edition first (opportunity analysis)</a></p>
+<p class="small"><em>One payment. No subscription. In English or French. Works inside the Claude you already use.</em></p></section>'''
+        free = f'''<section id="free" class="free"><h2>Free edition</h2><p>The opportunity-analysis skill, free: PEST, Porter's five forces, red vs blue ocean and a go / don't-go verdict. No email needed.</p>
+<p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-1.0.2.plugin" download>Download the free edition (English)</a></p>
+<p class="small">Licensed under the <a href="/legal/free-edition-license.html">Free Edition Licence</a>. Install it the same way as the paid edition (see "How it works").</p></section>'''
+        cta = f'''<section class="cta"><h2>Your next investor meeting deserves a better plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#free">{t['free']}</a></p></section>'''
+        title, desc = 'Entrepreneur Plugin for Claude: startup coach and business-plan writer', '11 entrepreneurship skills for Claude and a full investor-ready business plan in Word. $49 one-time.'
+    else:
+        hero = f'''<section class="hero"><h1>Faites de Claude votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.</h1>
+<p class="sub">11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.</p>
+<p><a class="btn" href="{BUY}">{t['buy']}, paiement unique</a> <a class="link" href="#gratuit">Essayez d'abord l'édition gratuite (analyse d'opportunité)</a></p>
+<p class="small"><em>Un seul paiement. Aucun abonnement. Offert en français et en anglais. Fonctionne dans le Claude que vous utilisez déjà.</em></p></section>'''
+        free = f'''<section id="gratuit" class="free"><h2>Édition gratuite</h2><p>La compétence d'analyse d'opportunité, gratuite{NB}: PEST, cinq forces de Porter, océan rouge ou océan bleu et un verdict{NB}: on y va ou pas. Aucune adresse courriel requise.</p>
+<p><a class="btn alt" href="/downloads/entrepreneur-plugin-free-fr-1.0.2.plugin" download>Télécharger l'édition gratuite (français)</a></p>
+<p class="small">Offerte sous la <a href="/fr/legal/licence-edition-gratuite.html">Licence de l'édition gratuite</a>. Elle s'installe comme l'édition payante (voir «{NB}Comment ça marche{NB}»).</p></section>'''
+        cta = f'''<section class="cta"><h2>Votre prochaine rencontre avec des investisseurs mérite un meilleur plan.</h2><p><a class="btn" href="{BUY}">{t['buy']}</a> <a class="link" href="#gratuit">{t['free']}</a></p></section>'''
+        title, desc = "Plugin Entrepreneur pour Claude : coach en démarrage d'entreprise et plan d'affaires", "11 compétences en entrepreneuriat pour Claude et un plan d'affaires complet dans Word. 49 $ US, paiement unique."
+    body = hero + linkify(body_mid) + free + cta
+    write('index.html' if lang == 'en' else 'fr/index.html', page(lang, title, body, '/fr/' if lang == 'en' else '/', desc))
+
+sales('en'); sales('fr')
+(OUT / 'CNAME').write_text('gmgwork.org\n')
+(OUT / '.nojekyll').write_text('')
+print('built')

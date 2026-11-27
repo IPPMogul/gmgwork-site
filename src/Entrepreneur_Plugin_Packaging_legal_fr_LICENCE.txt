@@ -1,0 +1,225 @@
+PLUGIN ENTREPRENEUR - LICENCE D'UTILISATEUR UNIQUE
+Version 1.x
+
+Copyright (c) 2026 [nom légal du vendeur]. Tous droits réservés.
+Date d'entrée en vigueur : [date d'entrée en vigueur]
+
+Une version anglaise de la présente licence est disponible à l'adresse
+[URL de la version anglaise]. Utilisez la version de votre choix.
+
+----------------------------------------------------------------------------
+DÉFINITIONS
+----------------------------------------------------------------------------
+« Nous », « notre » et « nos » désignent [nom légal du vendeur], [adresse],
+l'auteur du Plugin et le concédant de la licence.
+
+« Vous », « votre » et « vos » désignent l'Utilisateur désigné (défini
+ci-dessous).
+
+« Plugin » désigne le Plugin Entrepreneur payant, version 1.x : le fichier
+.plugin et chacun des fichiers d'instructions, fichiers de référence et
+scripts qu'il contient, sous leur forme originale ou modifiée, ainsi que
+chaque mise à jour 1.x que nous publions. Il comprend l'édition anglaise et
+l'édition française.
+
+« Édition gratuite » désigne le Plugin Entrepreneur, Édition gratuite (analyse
+d'opportunité seulement). Elle est régie par sa propre licence :
+LICENCE_EDITION_GRATUITE.txt.
+
+« Utilisateur désigné » désigne la seule personne physique dont l'adresse
+courriel figure sur la commande (le « Courriel de commande »). Si une
+entreprise ou une autre organisation passe la commande, l'Utilisateur désigné
+est la personne dont l'adresse courriel est le Courriel de commande. Si
+l'Utilisateur désigné quitte votre organisation, vous pouvez nous demander une
+fois de transférer la licence à une autre personne physique.
+
+« Résultats » désigne les documents, analyses, plans, tableaux et graphiques
+que vous produisez en utilisant le Plugin.
+
+« Revendeur » désigne l'entreprise qui vous vend le Plugin au moment du
+paiement à titre de marchand officiel (merchant of record) :
+[nom du revendeur].
+
+« Conditions du produit » désigne nos Conditions du produit, accessibles à
+l'adresse [URL des Conditions du produit], qui font partie de la présente
+licence.
+
+----------------------------------------------------------------------------
+1. ACCEPTATION
+----------------------------------------------------------------------------
+Vous acceptez la présente licence lorsque vous cochez, au moment du paiement,
+la case qui y renvoie. Avant que vous payiez, le processus de paiement vous
+donne accès, par des liens, au texte intégral de la présente licence et des
+Conditions du produit, que vous pouvez lire, enregistrer et imprimer. Si vous
+n'êtes pas d'accord, ne finalisez pas votre commande.
+
+----------------------------------------------------------------------------
+2. CONCESSION DE LICENCE
+----------------------------------------------------------------------------
+Une fois votre commande payée, nous accordons à l'Utilisateur désigné une
+licence non exclusive, incessible et perpétuelle lui permettant d'installer et
+d'utiliser le Plugin dans ses propres comptes Claude et sur ses propres
+appareils, pour un usage personnel ou pour un usage interne d'entreprise. Vous
+pouvez l'utiliser pour autant de projets d'entreprise que vous le souhaitez.
+
+----------------------------------------------------------------------------
+3. RESTRICTIONS
+----------------------------------------------------------------------------
+Il vous est interdit :
+(a) de partager, de vendre, de revendre, de louer, de concéder en sous-licence,
+    de téléverser ou de distribuer de toute autre façon le Plugin, en tout ou
+    en partie, sous sa forme originale ou modifiée ;
+(b) de publier les fichiers du Plugin ou leur contenu sur une place de marché,
+    un dépôt, un service de partage de fichiers ou un site Web, quel qu'il
+    soit ;
+(c) de permettre à une autre personne d'utiliser votre copie. L'utilisation en
+    équipe exige une licence par utilisateur. Pour les licences destinées aux
+    équipes, aux incubateurs et aux établissements d'enseignement,
+    communiquez avec nous ;
+(d) d'utiliser le Plugin, ou toute partie de ses fichiers, pour concevoir,
+    entraîner ou améliorer un produit ou un service qui fait concurrence au
+    Plugin ;
+(e) d'utiliser les fichiers du Plugin pour entraîner, affiner (fine-tuning) ou
+    évaluer un modèle d'intelligence artificielle ou d'apprentissage
+    automatique, ou de les inclure dans un jeu de données.
+    L'utilisation normale du Plugin dans Claude, telle que la décrit le guide
+    d'installation, est permise et ne constitue pas de l'« entraînement » au
+    sens du présent paragraphe.
+
+Ces restrictions s'appliquent uniquement aux fichiers du Plugin. Elles ne
+s'appliquent pas à vos Résultats.
+
+----------------------------------------------------------------------------
+4. VOS RÉSULTATS
+----------------------------------------------------------------------------
+Entre vous et nous, vos Résultats vous appartiennent. Vous pouvez les
+utiliser, les partager et les vendre comme vous le souhaitez. Certains
+graphiques suivent des cadres de tiers qui comportent leur propre mention de
+crédit (par exemple le Business Model Canvas). Conservez ces mentions de
+crédit lorsque vous partagez le graphique. Voir AVIS_DE_TIERS.md.
+
+----------------------------------------------------------------------------
+5. MODIFICATIONS
+----------------------------------------------------------------------------
+Vous pouvez modifier votre copie du Plugin pour votre propre usage. Les
+sections 2 et 3 continuent de s'appliquer à la copie modifiée.
+
+----------------------------------------------------------------------------
+6. MISES À JOUR
+----------------------------------------------------------------------------
+Votre licence couvre chaque mise à jour 1.x que nous publions, sans frais
+supplémentaires. Nous ne sommes pas tenus de publier des mises à jour. Une
+future version majeure (2.0 ou ultérieure) pourrait être vendue séparément.
+Le mode de livraison des mises à jour est précisé dans les Conditions du
+produit.
+
+----------------------------------------------------------------------------
+7. AUCUN CONSEIL PROFESSIONNEL
+----------------------------------------------------------------------------
+Le Plugin fournit des cadres d'analyse généraux à visée éducative. Il ne
+constitue pas un avis juridique, fiscal, comptable, financier ou en matière de
+placement. Les Résultats peuvent contenir des erreurs ou des faits périmés.
+Vérifiez-les, et consultez des professionnels autorisés à exercer dans votre
+territoire avant de vous y fier.
+
+----------------------------------------------------------------------------
+8. GARANTIE ET RESPONSABILITÉ
+----------------------------------------------------------------------------
+Il est possible que certaines des limites prévues à la présente section ne
+s'appliquent pas à vous en vertu des lois sur la protection du consommateur
+de votre lieu de résidence, notamment au Québec. Si vous êtes un consommateur,
+vous conservez tous les droits que ces lois vous accordent et qui ne peuvent
+pas être exclus par contrat. En particulier, si vous êtes un consommateur au
+Québec, vous conservez les garanties légales prévues par la Loi sur la
+protection du consommateur, et la dernière phrase de la section 8.1 ainsi que
+l'ensemble de la section 8.2 ne s'appliquent pas à vous dans la mesure où
+cette loi ne les permet pas.
+
+8.1 Notre engagement. Nous nous engageons à ce que le Plugin, installé comme
+le décrit le guide d'installation, fonctionne pour l'essentiel comme le décrit
+la page du produit. Si ce n'est pas le cas, communiquez avec nous : nous le
+corrigerons, le remplacerons ou, si nous ne le pouvons pas, obtiendrons un
+remboursement par l'intermédiaire du Revendeur. Vos droits prévus par les
+Conditions du produit (section « Remboursements ») et par la loi continuent de
+s'appliquer. Sous réserve de cet engagement et dans la mesure permise par la
+loi, le Plugin est fourni « tel quel », sans aucune autre garantie, expresse
+ou implicite.
+
+8.2 Limitation de responsabilité. Dans la mesure permise par la loi, notre
+responsabilité totale envers vous, pour l'ensemble des réclamations relatives
+au Plugin, est limitée au prix que vous avez payé pour celui-ci. Dans la
+mesure permise par la loi, nous ne sommes pas responsables des pertes
+indirectes, comme la perte de profits, la perte de financement ou la perte de
+données. Aucune disposition de la présente licence ne limite ni n'exclut une
+responsabilité que la loi ne permet pas de limiter ou d'exclure, notamment la
+responsabilité pour une faute intentionnelle ou une faute lourde et pour un
+préjudice corporel ou moral.
+
+----------------------------------------------------------------------------
+9. RÉSILIATION
+----------------------------------------------------------------------------
+Si vous contrevenez de façon importante à la présente licence, nous pouvons y
+mettre fin par un avis envoyé à votre Courriel de commande. S'il est possible
+de remédier au manquement, nous vous accorderons d'abord 15 jours pour le
+faire. Un manquement aux paragraphes 3a) ou 3b) (distribution) ne peut pas
+être corrigé et met fin à la licence dès l'avis. À sa fin, vous devez cesser
+d'utiliser le Plugin et supprimer toutes les copies. Les sections 4, 7, 8 et
+11 continuent de s'appliquer après sa fin.
+
+----------------------------------------------------------------------------
+10. INDÉPENDANCE PAR RAPPORT À ANTHROPIC
+----------------------------------------------------------------------------
+Nous sommes indépendants. Nous ne sommes ni affiliés à Anthropic, ni
+approuvés, ni commandités par elle. « Claude » est une marque de commerce
+d'Anthropic. Le Plugin fonctionne dans votre propre compte Claude. Votre
+utilisation de Claude est régie par les conditions et la politique de
+confidentialité d'Anthropic, et non par la présente licence. Les
+fonctionnalités de Claude dont le Plugin a besoin sont déterminées par
+Anthropic et peuvent changer.
+
+----------------------------------------------------------------------------
+11. DROIT APPLICABLE
+----------------------------------------------------------------------------
+La présente licence est régie par les lois de la province de Québec et par
+les lois fédérales du Canada qui s'y appliquent. La Convention des Nations
+Unies sur les contrats de vente internationale de marchandises ne s'applique
+pas.
+
+Si vous êtes un consommateur, ce choix ne vous prive pas de la protection des
+lois impératives sur la protection du consommateur de votre lieu de
+résidence. Vous pouvez intenter un recours devant tout tribunal compétent en
+vertu de ces lois, notamment les tribunaux de votre lieu de résidence. Aucune
+disposition de la présente licence ne vous oblige à recourir à l'arbitrage ni
+à renoncer à une action collective.
+
+Si vous n'êtes pas un consommateur, les tribunaux du district judiciaire de
+Montréal (Québec) ont compétence exclusive.
+
+----------------------------------------------------------------------------
+12. AVIS DE TIERS
+----------------------------------------------------------------------------
+Le Plugin nomme et applique des cadres d'analyse et des marques de tiers. Les
+crédits, licences et avis relatifs aux marques de commerce figurent dans
+AVIS_DE_TIERS.md, qui fait partie de la présente licence.
+
+----------------------------------------------------------------------------
+13. INTÉGRALITÉ DE L'ENTENTE
+----------------------------------------------------------------------------
+La présente licence, les Conditions du produit et AVIS_DE_TIERS.md
+constituent l'intégralité de l'entente entre vous et nous au sujet du Plugin.
+Les conditions applicables aux acheteurs (Buyer Terms) du Revendeur régissent
+le paiement, les taxes et les remboursements. Cela ne limite en rien ce que
+nous affirmons sur la page du produit au sujet de ce que fait le Plugin. Si
+une partie de la présente licence est invalide, le reste continue de
+s'appliquer.
+
+----------------------------------------------------------------------------
+14. CESSION
+----------------------------------------------------------------------------
+Nous pouvons céder la présente licence à une société que nous contrôlons ou à
+l'acquéreur de l'entreprise du Plugin, à condition que vos droits ne soient
+pas réduits. Vous ne pouvez pas céder votre licence, sauf pour le changement
+unique d'Utilisateur désigné prévu dans les définitions.
+
+COORDONNÉES
+[nom légal du vendeur] - [adresse] - [courriel du soutien]

@@ -1,0 +1,193 @@
+ENTREPRENEUR PLUGIN - SINGLE-USER LICENCE
+Version 1.x
+
+Copyright (c) 2026 [Seller legal name]. All rights reserved.
+Effective date: [effective date]
+
+A French version of this Licence is available at [French version URL]. Use
+whichever version you prefer.
+
+----------------------------------------------------------------------------
+DEFINITIONS
+----------------------------------------------------------------------------
+"We", "us" and "our" mean [Seller legal name], [address], the author and
+licensor of the Plugin.
+
+"You" and "your" mean the Named User (defined below).
+
+"Plugin" means the paid Entrepreneur Plugin, version 1.x: the .plugin file and
+every instruction file, reference file and script inside it, in original or
+modified form, and every 1.x update we release. It includes both the English
+and the French editions.
+
+"Free Edition" means the free Entrepreneur Plugin, Free Edition (opportunity
+analysis only). It has its own licence: FREE_EDITION_LICENSE.txt.
+
+"Named User" means the one individual whose email address appears on the
+order (the "Order Email"). If a company or other organisation places the
+order, the Named User is the person whose email is the Order Email. If the
+Named User leaves your organisation, you may ask us once to move the licence
+to another individual.
+
+"Outputs" means the documents, analyses, plans, tables and charts that you
+produce by using the Plugin.
+
+"Reseller" means the company that sells the Plugin to you at checkout as
+merchant of record: [Reseller name].
+
+"Product Terms" means our Product Terms at [Product Terms URL], which form
+part of this Licence.
+
+----------------------------------------------------------------------------
+1. ACCEPTANCE
+----------------------------------------------------------------------------
+You accept this Licence when you tick the box at checkout that links to it.
+Before you pay, the checkout gives you links to the full text of this Licence
+and of the Product Terms, which you can read, save and print. If you do not
+agree, do not complete your order.
+
+----------------------------------------------------------------------------
+2. GRANT
+----------------------------------------------------------------------------
+Once your order is paid, we give the Named User a non-exclusive,
+non-transferable, perpetual licence to install and use the Plugin in the Named
+User's own Claude accounts and on the Named User's own devices, for personal
+use or for internal business use. You may use it for as many ventures as you
+like.
+
+----------------------------------------------------------------------------
+3. RESTRICTIONS
+----------------------------------------------------------------------------
+You may not:
+(a) share, sell, resell, rent, sublicense, upload or otherwise distribute the
+    Plugin, in whole or in part, in original or modified form;
+(b) publish the Plugin's files or their contents on any marketplace,
+    repository, file-sharing service or website;
+(c) let any other person use your copy. Team use needs one licence per user.
+    For team, incubator and school licences, contact us;
+(d) use the Plugin, or any part of its files, to build, train or improve a
+    product or service that competes with the Plugin;
+(e) use the Plugin's files to train, fine-tune or evaluate an artificial
+    intelligence or machine-learning model, or include them in a dataset.
+    Using the Plugin inside Claude in the normal way, as described in the
+    installation guide, is allowed and is not "training" under this clause.
+
+These restrictions apply to the Plugin's files only. They do not apply to
+your Outputs.
+
+----------------------------------------------------------------------------
+4. YOUR OUTPUTS
+----------------------------------------------------------------------------
+As between you and us, your Outputs belong to you. You may use, share and sell
+them as you wish. Some charts follow third-party frameworks that carry their
+own credit line (for example the Business Model Canvas). Keep those credit
+lines when you share the chart. See NOTICES.md.
+
+----------------------------------------------------------------------------
+5. MODIFICATIONS
+----------------------------------------------------------------------------
+You may edit your copy of the Plugin for your own use. Sections 2 and 3 still
+apply to the edited copy.
+
+----------------------------------------------------------------------------
+6. UPDATES
+----------------------------------------------------------------------------
+Your licence covers every 1.x update we release, at no extra cost. We are not
+obliged to release updates. A future major version (2.0 or later) may be sold
+separately. How we deliver updates is set out in the Product Terms.
+
+----------------------------------------------------------------------------
+7. NO PROFESSIONAL ADVICE
+----------------------------------------------------------------------------
+The Plugin provides general educational frameworks. It is not legal, tax,
+accounting, financial or investment advice. Outputs can contain errors or
+out-of-date facts. Check them, and consult licensed professionals in your
+jurisdiction before you rely on them.
+
+----------------------------------------------------------------------------
+8. WARRANTY AND LIABILITY
+----------------------------------------------------------------------------
+Some of the limits in this section may not apply to you under the consumer
+law of your place of residence, including Québec. If you are a consumer, you
+keep every right that such law gives you and that cannot be excluded by
+contract. In particular, if you are a consumer in Québec, you keep the legal
+warranties of the Consumer Protection Act, and the last sentence of section
+8.1 and all of section 8.2 do not apply to you to the extent that Act does
+not allow them.
+
+8.1 Our promise. We promise that the Plugin, when installed as described in
+the installation guide, will work substantially as described on the product
+page. If it doesn't, contact us and we will fix it, replace it or, if we
+can't, arrange a refund through the Reseller. Your rights under the Product
+Terms ("Refunds") and the law still apply. Apart from this promise and to the
+extent the law allows, the Plugin is provided "as is", without any other
+warranty, express or implied.
+
+8.2 Limit of liability. To the extent the law allows, our total liability to
+you for all claims about the Plugin is limited to the price you paid for it.
+To the extent the law allows, we are not liable for indirect losses, such as
+lost profits, lost funding or lost data. Nothing in this Licence limits or
+excludes liability that the law does not allow to be limited or excluded,
+including liability for intentional or gross fault and for bodily or moral
+injury.
+
+----------------------------------------------------------------------------
+9. TERMINATION
+----------------------------------------------------------------------------
+If you materially breach this Licence, we may end it by notice to your Order
+Email. If the breach can be fixed, we will first give you 15 days to fix it. A
+breach of section 3(a) or 3(b) (distribution) can't be fixed and ends the
+Licence on notice. When it ends, you must stop using the Plugin and delete all
+copies. Sections 4, 7, 8 and 11 continue after it ends.
+
+----------------------------------------------------------------------------
+10. INDEPENDENCE FROM ANTHROPIC
+----------------------------------------------------------------------------
+We are independent. We are not affiliated with, endorsed by or sponsored by
+Anthropic. "Claude" is a trademark of Anthropic. The Plugin works inside your
+own Claude account. Your use of Claude is governed by Anthropic's own terms
+and privacy policy, not by this Licence. The Claude features the Plugin needs
+are decided by Anthropic and may change.
+
+----------------------------------------------------------------------------
+11. GOVERNING LAW
+----------------------------------------------------------------------------
+This Licence is governed by the laws of the Province of Québec and the federal
+laws of Canada that apply there. The United Nations Convention on Contracts
+for the International Sale of Goods does not apply.
+
+If you are a consumer, this choice does not take away the protection of the
+mandatory consumer laws of the place where you live. You may bring a claim in
+any court that has jurisdiction under those laws, including the courts where
+you live. Nothing in this Licence requires you to use arbitration or to give
+up a class action.
+
+If you are not a consumer, the courts of the judicial district of Montréal,
+Québec, have exclusive jurisdiction.
+
+----------------------------------------------------------------------------
+12. THIRD-PARTY NOTICES
+----------------------------------------------------------------------------
+The Plugin names and applies third-party frameworks and marks. Credits,
+licences and trademark notices are in NOTICES.md, which forms part of this
+Licence.
+
+----------------------------------------------------------------------------
+13. WHOLE AGREEMENT
+----------------------------------------------------------------------------
+This Licence, the Product Terms and NOTICES.md are the whole agreement between
+you and us about the Plugin. The Reseller's Buyer Terms govern payment, taxes
+and refunds. This doesn't limit anything we state on our product page about
+what the Plugin does. If a part of this Licence is invalid, the rest still
+applies.
+
+----------------------------------------------------------------------------
+14. TRANSFER
+----------------------------------------------------------------------------
+We may transfer this Licence to a company we control or to a buyer of the
+Plugin business, provided your rights are not reduced. You may not transfer
+your licence, except for the one change of Named User allowed in the
+definitions.
+
+CONTACT
+[Seller legal name] - [address] - [support email]

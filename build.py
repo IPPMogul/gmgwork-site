@@ -2,7 +2,7 @@
 """Build gmgwork.org static site from project markdown (EN + FR)."""
 import re, subprocess, pathlib, html
 
-P = pathlib.Path('/mnt/project')
+P = pathlib.Path('/home/claude/gmgwork-site/src')
 OUT = pathlib.Path('/home/claude/site')
 SITE = 'https://gmgwork.org'
 BUY = 'https://creem.io/test/product/prod_6ZwVq1Vs3454xwJMrhOaDe'  # TEST link: swap for live product URL at launch
@@ -30,14 +30,14 @@ COMMON = {  # EN placeholder -> value ; FR placeholder -> value
         '[Product Terms URL]': U['terms'][0], '[Privacy Policy URL]': U['privacy'][0],
         '[Licence URL]': U['license'][0], '[Free Edition download URL]': SITE + '/#free',
         '[Past versions URL]': SITE + '/legal/versions.html', '[Reseller name]': 'Creem',
-        '[Website host]': 'GitHub, Inc. (GitHub Pages)', '[Website host location]': 'United States', '[Seller legal name]': 'Youssoupha Gueye', '[address]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[Founder full name]': 'Youssoupha Gueye', '[Reseller buyer terms URL]': 'https://www.creem.io/buyer-terms', '[Reseller location]': 'Estonia (European Union)', '[Business email provider]': 'Zoho Corporation (Zoho Mail)', '[Business email provider location]': 'United States'},
+        '[Website host]': 'GitHub, Inc. (GitHub Pages)', '[Website host location]': 'United States', '[Seller legal name]': 'Youssoupha Gueye', '[address]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[Founder full name]': 'Youssoupha Gueye', '[Reseller buyer terms URL]': 'https://www.creem.io/buyer-terms', '[Reseller location]': 'Estonia (European Union)', '[Business email provider]': 'Zoho Corporation (Zoho Mail)', '[Business email provider location]': 'United States', '[Email service provider]': 'Zoho Corporation (Zoho Mail)', '[Email service provider location]': 'United States'},
  'fr': {'[courriel du soutien]': SUPPORT, '[courriel relatif à la confidentialité]': SUPPORT,
         '[URL du site Web]': SITE + '/fr/', '[URL des Conditions du produit]': U['terms'][1],
         '[URL de la Politique de confidentialité]': U['privacy'][1], '[URL de la licence]': U['license'][1],
         "[URL de téléchargement de l'Édition gratuite]": SITE + '/fr/#gratuit',
         '[URL des versions antérieures]': SITE + '/fr/legal/versions.html', '[nom du revendeur]': 'Creem',
         "[hébergeur du site Web]": 'GitHub, Inc. (GitHub Pages)',
-        "[emplacement de l'hébergeur du site Web]": 'États-Unis', '[nom légal du vendeur]': 'Youssoupha Gueye', '[adresse]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[nom complet du fondateur]': 'Youssoupha Gueye', "[URL des conditions d'achat du revendeur]": 'https://www.creem.io/buyer-terms', '[emplacement du revendeur]': 'Estonie (Union européenne)', "[fournisseur de courriel d'entreprise]": 'Zoho Corporation (Zoho Mail)', "[emplacement du fournisseur de courriel d'entreprise]": 'États-Unis'},
+        "[emplacement de l'hébergeur du site Web]": 'États-Unis', '[nom légal du vendeur]': 'Youssoupha Gueye', '[adresse]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[nom complet du fondateur]': 'Youssoupha Gueye', "[URL des conditions d'achat du revendeur]": 'https://www.creem.io/buyer-terms', '[emplacement du revendeur]': 'Estonie (Union européenne)', "[fournisseur de courriel d'entreprise]": 'Zoho Corporation (Zoho Mail)', "[emplacement du fournisseur de courriel d'entreprise]": 'États-Unis', '[fournisseur de services de courriel]': 'Zoho Corporation (Zoho Mail)', '[emplacement du fournisseur de services de courriel]': 'États-Unis'},
 }
 NB = ' '
 PRE = [  # applied before placeholder fill
@@ -45,8 +45,8 @@ PRE = [  # applied before placeholder fill
  (r", \[NEQ, if registered\]", ''),
  (r" ?Numéro d'entreprise du Québec \(NEQ\)\s*:\s*\[NEQ, s'il y a immatriculation\]\.", ''),
  (r", \[NEQ, s'il y a immatriculation\]", ''),
- (r'(within 2 business days) \[default — change if needed\]', r'\1'),
- (r'(dans un délai de 2\s+jours ouvrables) \[par défaut — à modifier au besoin\]', r'\1'),
+ (r'\s?\[default — change if needed\]', ''),
+ (r'\s?\[par défaut — à modifier au besoin\]', ''),
 ]
 
 def fill(text, lang, key=None):

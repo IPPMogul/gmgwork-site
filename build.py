@@ -123,7 +123,7 @@ write('fr/legal/versions.html', page('fr', 'Versions antérieures · Plugin Entr
 GAL = {
  'en': [('chart-1-en.jpg', "Porter's five forces"), ('chart-2-en.jpg', 'Unit economics'),
         ('chart-3-en.jpg', 'Market size (TAM, SAM, SOM)'), ('chart-4-en.jpg', 'Ecosystem pillars'),
-        ('chart-5-en.jpg', 'Cash runway with a fundraise'), ('chart-6-en.jpg', 'Hard investor questions')],
+        ('chart-5-en.jpg', 'Cash runway with a fundraise')],
  'fr': [('chart-1-fr.jpg', 'Les cinq forces de Porter'), ('chart-2-fr.jpg', 'Analyse PEST'),
         ('chart-3-fr.jpg', 'Business Model Canvas'), ('chart-4-fr.jpg', 'Économie unitaire'),
         ('chart-5-fr.jpg', 'Piste de trésorerie')],
@@ -133,7 +133,7 @@ PLAN = [('plan-1-01.jpg', 'Cover'), ('plan-5-05.jpg', 'Contents'), ('plan-8-08.j
 def gallery(lang):
     figs = ''.join(f'<figure><a href="/img/{f}"><img src="/img/{f}" alt="{a}" loading="lazy"></a><figcaption>{a}</figcaption></figure>' for f, a in GAL[lang])
     more = 'And many more tested and proven frameworks.' if lang == 'en' else "Et bien d'autres cadres d'analyse éprouvés."
-    out = f'<div class="gallery">{figs}</div><p class="more">{more}</p>'
+    out = f'<div class="gallery">{figs}<figure class="morecard"><p>{more}</p></figure></div>'
     if lang == 'en':
         pages = ''.join(f'<figure><img src="/img/{f}" alt="Sample plan: {a}" loading="lazy"><figcaption>{a}</figcaption></figure>' for f, a in PLAN)
         out += ('<h3>A sample full business plan</h3><p class="small">ThermoPass is a fictional test venture (heat-pump retrofits). '

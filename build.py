@@ -100,7 +100,7 @@ def page(lang, title, body, other_url, desc=''):
 <link rel="stylesheet" href="/assets/style.css?v={VER}">
 <script src="/assets/consent.js?v={VER}" defer></script></head>
 <body><header class="top"><a class="brand" href="{t['home']}">Useful Agents <span class="by">{'for Founders' if lang=='en' else 'pour les fondateurs'}</span></a>
-<nav><a href="{'/faq.html' if lang=='en' else '/fr/faq.html'}">FAQ</a> · <a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
+<nav><a href="{'/faq.html' if lang=='en' else '/fr/faq.html'}">FAQ</a><a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''
 
 def write(rel, s):
@@ -206,7 +206,8 @@ def sales(lang):
     body = hero + pair + rest + more + c['aff'] + cta
     fq = f'<article class="legal">{h(c["faq"])}<p><a class="btn" href="{BUY}">{c["paid_btn"]}</a></p><p class="small">{c["creem"]}</p></article>'
     write(faqp.lstrip('/'), page(lang, ('FAQ' if lang == 'en' else 'Foire aux questions') + ' · ' + ('Useful Agents for Founders' if lang == 'en' else 'Useful Agents pour les fondateurs'), fq, '/fr/faq.html' if lang == 'en' else '/faq.html'))
-    write('index.html' if lang == 'en' else 'fr/index.html', page(lang, c['title'], body, '/fr/' if lang == 'en' else '/', c['desc']))
+    # Homepages are hand-built since the Nov 28, 2026 redesign; do not regenerate them.
+    # write('index.html' if lang == 'en' else 'fr/index.html', page(lang, c['title'], body, '/fr/' if lang == 'en' else '/', c['desc']))
 
 sales('en'); sales('fr')
 (OUT / 'CNAME').write_text('usefulagents.net\n')

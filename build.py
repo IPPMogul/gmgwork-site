@@ -97,6 +97,7 @@ def page(lang, title, body, other_url, desc=''):
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css?v={VER}">
 <script src="/assets/consent.js?v={VER}" defer></script></head>
 <body><header class="top"><a class="brand" href="{t['home']}">Useful Agents <span class="by">{'for Founders' if lang=='en' else 'pour les fondateurs'}</span></a>

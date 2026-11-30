@@ -99,7 +99,7 @@ def page(lang, title, body, other_url, desc=''):
 <link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css?v=proof3">
-<script src="/assets/consent.js?v=proof3" defer></script><script>(function(){{try{{var k='ua-lang',s=localStorage;document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[lang]');if(a)s.setItem(k,a.getAttribute('lang'))}});var p=location.pathname;if((p=='/'||p=='/index.html')&&!s.getItem(k)){{var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(/^fr\b/i.test(l))location.replace('/fr/'+location.search+location.hash)}}}}catch(e){{}}}})();</script></head>
+<script src="/assets/consent.js?v=proof3" defer></script><script>(function(){{try{{var k='ua-lang',s=localStorage;document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[lang]');if(a)s.setItem(k,a.getAttribute('lang'))}});var p=location.pathname,m={{'/':'/fr/','/index.html':'/fr/','/founders/':'/fr/fondateurs/','/founders/index.html':'/fr/fondateurs/'}};if(m[p]&&!s.getItem(k)){{var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(/^fr\b/i.test(l))location.replace(m[p]+location.search+location.hash)}}}}catch(e){{}}}})();</script></head>
 <body><header class="top"><a class="brand" href="{t['home']}">Useful Agents <span class="by">{'for Founders' if lang=='en' else 'pour les fondateurs'}</span></a>
 <nav><a href="{'/faq.html' if lang=='en' else '/fr/faq.html'}">FAQ</a><a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''

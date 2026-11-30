@@ -72,9 +72,9 @@ def md(text):
 
 T = {
  'en': dict(lang='en', home='/', other_home='/fr/', other='Français', buy='Get Useful Agents for Founders: $49',
-            free='Try the free edition', contact='Contact', foot_note='Claude is a trademark of Anthropic. This plugin is independent and not made by Anthropic.'),
+            free='Try the free edition', contact='Contact', foot_note=''),
  'fr': dict(lang='fr-CA', home='/fr/', other_home='/', other='English', buy=f'Obtenir Useful Agents pour les fondateurs{NB}: 49{NB}$ US',
-            free="Essayer l'édition gratuite", contact='Nous joindre', foot_note="Claude est une marque de commerce d'Anthropic. Ce plugin est indépendant et n'est pas conçu par Anthropic."),
+            free="Essayer l'édition gratuite", contact='Nous joindre', foot_note=''),
 }
 
 def footer(lang):
@@ -84,7 +84,7 @@ def footer(lang):
     return (f'<footer><p>{links} · <a href="mailto:{SUPPORT}">{t["contact"]}</a> · '
             f'<a href="#" onclick="gmgCookieSettings(event)">{"Cookie settings" if lang=="en" else "Paramètres des témoins"}</a> · '
             f'<a href="{t["other_home"]}" lang="{"fr" if lang=="en" else "en"}">{t["other"]}</a></p>'
-            f'<p>© 2026 {seller}</p><p class="small">{t["foot_note"]}</p></footer>')
+            f'<p>© 2026 {seller}</p>{('<p class="small">'+t["foot_note"]+'</p>') if t["foot_note"] else ''}</footer>')
 
 import hashlib
 VER = hashlib.md5((OUT/'assets/style.css').read_bytes()+(OUT/'assets/consent.js').read_bytes()).hexdigest()[:8]

@@ -52,7 +52,7 @@ The Plugin is not affiliated with or endorsed by any of these authors or organis
 
 Names used in the Plugin and its documents may be trademarks of their owners. We use them only to identify the framework, product or service. Use does not imply endorsement.
 
-- **Claude** is a trademark of Anthropic. The Plugin is not affiliated with, endorsed by or sponsored by Anthropic.
+- **Claude** is a trademark of Anthropic; **ChatGPT** is a trademark of OpenAI. The Plugin is not affiliated with, endorsed by or sponsored by Anthropic or OpenAI. These names are used only to say which apps the Plugin works with.
 - **Stage-Gate®** is a registered trademark of its owner.
 - **Strategyzer** and **Business Model Canvas** may be trademarks of their owner.
 - **Blue Ocean Strategy** may be a trademark of its owners. The Plugin uses the descriptive term "blue ocean".
@@ -71,7 +71,7 @@ Names used in the Plugin and its documents may be trademarks of their owners. We
 
 ## 5. Dependencies (installed in your environment, not bundled)
 
-The Plugin's scripts use these libraries if they are available in your Claude environment. They are not part of the Plugin and are governed by their own licences:
+The Plugin's scripts use these libraries if they are available in the environment of the AI app you use (such as Claude or ChatGPT). They are not part of the Plugin and are governed by their own licences:
 
 | Library | Used for |
 |---|---|

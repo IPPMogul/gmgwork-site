@@ -52,7 +52,7 @@ Le Plugin n'est affilié à aucun de ces auteurs ou organismes, ni approuvé par
 
 Les noms utilisés dans le Plugin et ses documents peuvent être des marques de commerce de leurs titulaires. Nous les utilisons uniquement pour désigner le cadre d'analyse, le produit ou le service concerné. Cette utilisation n'implique aucune approbation.
 
-- **Claude** est une marque de commerce d'Anthropic. Le Plugin n'est ni affilié à Anthropic, ni approuvé, ni commandité par elle.
+- **Claude** est une marque de commerce d'Anthropic ; **ChatGPT** est une marque de commerce d'OpenAI. Le Plugin n'est ni affilié à Anthropic ou à OpenAI, ni approuvé, ni commandité par elles. Ces noms servent uniquement à indiquer les applications avec lesquelles le Plugin fonctionne.
 - **Stage-Gate®** est une marque déposée de son titulaire.
 - **Strategyzer** et **Business Model Canvas** peuvent être des marques de commerce de leur titulaire.
 - **Blue Ocean Strategy** peut être une marque de commerce de ses titulaires. Le Plugin utilise l'expression descriptive « océan bleu » (« blue ocean » dans l'édition anglaise).
@@ -71,7 +71,7 @@ Les noms utilisés dans le Plugin et ses documents peuvent être des marques de 
 
 ## 5. Dépendances (installées dans votre environnement, non incluses)
 
-Les scripts du Plugin utilisent les bibliothèques suivantes si elles sont disponibles dans votre environnement Claude. Elles ne font pas partie du Plugin et sont régies par leurs propres licences :
+Les scripts du Plugin utilisent les bibliothèques suivantes si elles sont disponibles dans l'environnement de l'application d'IA que vous utilisez (comme Claude ou ChatGPT). Elles ne font pas partie du Plugin et sont régies par leurs propres licences :
 
 | Bibliothèque | Sert à |
 |---|---|

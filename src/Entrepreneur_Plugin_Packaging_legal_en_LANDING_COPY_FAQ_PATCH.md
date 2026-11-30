@@ -20,9 +20,9 @@
 
 > **Who sells it?** The plugin is made by [Seller legal name] in Montréal. Checkout, payment and sales tax are handled by [Lemon Squeezy / replacement reseller], our authorised reseller.
 
-> **What happens to my data?** The plugin sends nothing to us. It runs inside your own Claude account. We only get your order details (name, email, country) to send your download and updates. We email you news only if you tick the box. [Privacy Policy](PRIVACY_POLICY).
+> **What happens to my data?** The plugin sends nothing to us. It runs inside your own Claude or ChatGPT account. We only get your order details (name, email, country) to send your download and updates. We email you news only if you tick the box. [Privacy Policy](PRIVACY_POLICY).
 
-> **Is it made by Anthropic?** No. It's an independent plugin for Claude. Claude is a trademark of Anthropic.
+> **Is it made by Anthropic or OpenAI?** No. It's an independent plugin for Claude and ChatGPT. Claude is a trademark of Anthropic; ChatGPT is a trademark of OpenAI.
 
 ## Footer (add)
 

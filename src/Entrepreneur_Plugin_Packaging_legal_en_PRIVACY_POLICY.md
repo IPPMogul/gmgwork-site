@@ -20,7 +20,7 @@ Contact this person for any question, request or complaint about your personal i
 
 ## 3. The short version
 
-- The Plugin itself sends **no data** to us. It runs inside your own Claude account. What you type into Claude, and your Outputs (the documents, analyses, plans, tables and charts you produce with the Plugin), are handled by Anthropic under its own terms and privacy policy. We never see them.
+- The Plugin itself sends **no data** to us. It runs inside your own account with the AI app you use (such as Claude or ChatGPT). What you type into that app, and your Outputs (the documents, analyses, plans, tables and charts you produce with the Plugin), are handled by its provider (Anthropic for Claude, OpenAI for ChatGPT) under its own terms and privacy policy. We never see them.
 - We receive your order details from the Reseller (the company that sells the Plugin at checkout: [Reseller name]). We never receive your full card number.
 - We send you marketing emails only if you opt in. You can unsubscribe at any time.
 - We do not sell your personal information.

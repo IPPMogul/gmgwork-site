@@ -25,16 +25,16 @@ If these Product Terms and the Reseller's Buyer Terms conflict on payment, taxes
 
 ## 3. The product
 
-The Plugin is a downloadable add-on for Anthropic's Claude. It contains instruction files and Python scripts. It has 11 skills for founders, including a full business plan in Word with charts. It comes in two editions, English and French, with the same content. Your purchase includes both.
+The Plugin is a downloadable add-on for compatible AI apps: Claude (by Anthropic) and ChatGPT (by OpenAI). It contains instruction files and Python scripts. It has 11 skills for founders, including a full business plan in Word with charts. It comes in two editions, English and French, with the same content. Your purchase includes both, each packaged for Claude and for ChatGPT.
 
 **Price:** USD 49, one-time, plus any taxes the Reseller calculates at checkout. No subscription. Prices may change for future orders. They never change for a completed order.
 
 **What you need (not included):**
-- a Claude account on a plan that supports plugins;
-- code execution and file creation turned on in Claude (used for charts and Word documents);
-- for some features, Python libraries available in your Claude environment (see NOTICES.md).
+- an account with a compatible AI app (Claude or ChatGPT) on a plan that supports plugins or skills;
+- code execution and file creation turned on in that app (used for charts and Word documents);
+- for some features, Python libraries available in that app's environment (see NOTICES.md).
 
-The Plugin does not include a Claude subscription. If you are on an organisation plan, your admin may block uploaded plugins. Check this before you buy. The Free Edition lets you test the Plugin in your own setup first.
+The Plugin does not include a subscription to any AI app. If you are on an organisation plan, your admin may block uploaded plugins. Check this before you buy. The Free Edition lets you test the Plugin in your own setup first.
 
 ## 4. Licence
 
@@ -67,15 +67,15 @@ The Reseller handles refund requests under its Buyer Terms and may grant a refun
 
 ## 8. Outputs and your responsibility
 
-The Plugin produces analyses, plans and charts using Claude. Outputs can contain errors, out-of-date facts or assumptions. The Plugin labels assumptions and unchecked facts where it can tell. Outputs are educational. They are not legal, tax, accounting, financial or investment advice.
+The Plugin produces analyses, plans and charts using the AI app you run it in. Outputs can contain errors, out-of-date facts or assumptions. The Plugin labels assumptions and unchecked facts where it can tell. Outputs are educational. They are not legal, tax, accounting, financial or investment advice.
 
 You are responsible for checking Outputs before you rely on them or share them with investors, lenders or authorities. Your Outputs belong to you.
 
 ## 9. Dependency on Anthropic
 
-The Plugin runs inside your own Claude account. Anthropic decides which Claude features exist, which plans include them and how they work. Anthropic may change or remove features the Plugin needs, such as plugins, code execution or file creation. If that happens, we will try to adapt the Plugin in an update, but we cannot promise that we can. If a change by Anthropic stops the Plugin from working substantially as described, you keep every remedy that the consumer law of your place of residence gives you.
+The Plugin runs inside your own account with the AI app you choose. Each provider (Anthropic for Claude, OpenAI for ChatGPT) decides which features exist, which plans include them and how they work, and may change or remove features the Plugin needs, such as plugins, skills, code execution or file creation. If that happens, we will try to adapt the Plugin in an update, but we cannot promise that we can. If a provider's change stops the Plugin from working substantially as described, you keep every remedy that the consumer law of your place of residence gives you.
 
-We are not affiliated with, endorsed by or sponsored by Anthropic. "Claude" is a trademark of Anthropic. Your use of Claude is governed by Anthropic's terms and privacy policy.
+We are not affiliated with, endorsed by or sponsored by Anthropic or OpenAI. "Claude" is a trademark of Anthropic; "ChatGPT" is a trademark of OpenAI. Your use of each app is governed by its provider's terms and privacy policy.
 
 ## 10. Liability
 
@@ -87,11 +87,11 @@ To the extent the law allows, our total liability for all claims about the Plugi
 
 - Contact: [support email]
 - We answer within 2 business days [default — change if needed], in English or French.
-- Support covers installing the Plugin and files that don't work as described. It does not cover Claude account or billing issues (contact Anthropic) or payment issues (contact the Reseller).
+- Support covers installing the Plugin and files that don't work as described. It does not cover account or billing issues with your AI app (contact its provider) or payment issues (contact the Reseller).
 
 ## 12. Privacy
 
-We explain how we handle personal information in our Privacy Policy: [Privacy Policy URL]. The Plugin itself sends no data to us. It runs inside your Claude account under Anthropic's terms.
+We explain how we handle personal information in our Privacy Policy: [Privacy Policy URL]. The Plugin itself sends no data to us. It runs inside your own account with your AI app, under its provider's terms.
 
 ## 13. Language
 

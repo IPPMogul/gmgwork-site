@@ -7,14 +7,14 @@ Les crochets indiquent des éléments à remplir (voir PLACEHOLDERS.md). Les lig
 
 ## Bandeau d'accueil
 
-**Titre :** Faites de Claude votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.
+**Titre :** Faites de Claude ou de ChatGPT votre coach en démarrage d'entreprise et votre rédacteur de plan d'affaires.
 
 **Sous-titre :** 11 compétences pour les fondateurs. Évaluez la taille de votre marché, mettez votre modèle d'affaires à l'épreuve, planifiez votre piste de trésorerie, préparez votre pitch. Puis obtenez un plan d'affaires complet, prêt pour les investisseurs, dans Word et avec des graphiques professionnels.
 
 **Bouton principal :** Obtenir le Plugin Useful Agents pour les fondateurs : 49 $ US, paiement unique
 **Lien secondaire :** Essayez d'abord l'édition gratuite (analyse d'opportunité)
 
-*Un seul paiement. Aucun abonnement. Offert en français et en anglais. Fonctionne dans le Claude que vous utilisez déjà.*
+*Un seul paiement. Aucun abonnement. Offert en français et en anglais. Fonctionne dans le Claude ou le ChatGPT que vous utilisez déjà.*
 
 **Formulaire de l'édition gratuite** (s'il demande une adresse courriel ; case d'adhésion tirée de CONSENTEMENT_COURRIEL.md, section 2, décochée par défaut ; le téléchargement fonctionne dans les deux cas) :
 > Courriel : ________
@@ -52,7 +52,7 @@ Les logiciels de plan d'affaires vous font remplir des gabarits. Les robots conv
 | Pitch | Votre présentation, votre pitch éclair et vos réponses aux questions difficiles |
 | **Plan d'affaires complet** | Un plan d'affaires complet dans Word : sommaire exécutif, 15 sections, une trentaine de graphiques, une vraie table des matières |
 
-Inutile de nommer une compétence. Décrivez votre problème et Claude choisit la bonne.
+Inutile de nommer une compétence. Décrivez votre problème et la bonne est choisie pour vous.
 
 ## Voyez de vrais résultats
 
@@ -68,13 +68,13 @@ Note de mise en page : aperçu de 4 images de pages d'un plan type (couverture,
 
 ## Comment ça marche
 
-1. Achetez et téléchargez le fichier `.plugin`.
-2. Dans Claude, ouvrez **Personnaliser (Customize) → Plugins → Ajouter (Add) → Téléverser un plugin (Upload plugin)**.
+1. Téléchargez le plugin : le fichier `.plugin` pour Claude, ou le fichier `.zip` pour ChatGPT.
+2. **Claude :** ouvrez **Personnaliser (Customize) → Plugins → Ajouter (Add) → Téléverser un plugin (Upload plugin)** et choisissez le fichier `.plugin`. **ChatGPT (application de bureau) :** décompressez le fichier, ouvrez **Plugins**, ajoutez un plugin à partir d'un dossier local et choisissez le dossier décompressé, puis installez-le.
 3. Posez une question sur votre projet dans une nouvelle conversation.
 
 ## Foire aux questions
 
-**De quoi ai-je besoin ?** D'un forfait Claude qui prend en charge les plugins, avec l'exécution de code et la création de fichiers activées (elles servent aux graphiques et aux documents Word). Le plugin fonctionne dans les conversations sur le Web, dans l'application Claude Desktop et dans Cowork.
+**De quoi ai-je besoin ?** De Claude ou de ChatGPT avec un forfait qui prend en charge les plugins, avec l'exécution de code et la création de fichiers activées (elles servent aux graphiques et aux documents Word). Dans Claude, le plugin fonctionne dans les conversations sur le Web, dans l'application Claude Desktop et dans Cowork. Dans ChatGPT, il fonctionne dans l'application de bureau. Des versions pour Gemini sont en cours d'essai.
 
 **Est-ce un abonnement ?** Non. 49 $ US une seule fois, et toutes les nouvelles versions publiées dans les 12 mois suivant votre achat sont gratuites.
 
@@ -82,7 +82,7 @@ Note de mise en page : aperçu de 4 images de pages d'un plan type (couverture,
 
 **Est-il offert en français ?** Oui. Le plugin existe en deux éditions, française et anglaise, avec les mêmes 11 compétences et le même plan d'affaires complet. Un seul achat donne accès aux deux.
 
-**Fait-il des recherches sur le Web ?** Lorsque la recherche Web est activée dans Claude, il vérifie des faits comme la réglementation, les concurrents et les données de marché. Quand il ne peut pas vérifier quelque chose, il le dit.
+**Fait-il des recherches sur le Web ?** Lorsque la recherche Web est activée dans votre application d'IA, il vérifie des faits comme la réglementation, les concurrents et les données de marché. Quand il ne peut pas vérifier quelque chose, il le dit.
 
 **Peut-il inventer des chiffres ?** Il a pour consigne de ne jamais inventer de statistiques, de citations, de résultats commerciaux ni de personnes, et de signaler chaque hypothèse. Vérifiez toujours les chiffres avant d'envoyer un plan à un investisseur.
 
@@ -92,9 +92,9 @@ Note de mise en page : aperçu de 4 images de pages d'un plan type (couverture,
 
 **Qui le vend ?** Le plugin est conçu à Montréal par [nom légal du vendeur]. Le paiement, l'encaissement et les taxes de vente sont gérés par [nom du revendeur], notre revendeur autorisé.
 
-**Qu'advient-il de mes données ?** Le plugin ne nous transmet rien. Il fonctionne dans votre propre compte Claude. Nous recevons seulement les détails de votre commande (nom, adresse courriel, pays) pour vous envoyer votre téléchargement et vos mises à jour. Nous vous envoyons des nouvelles par courriel seulement si vous cochez la case prévue à cet effet. Politique de confidentialité : [URL de la Politique de confidentialité].
+**Qu'advient-il de mes données ?** Le plugin ne nous transmet rien. Il fonctionne dans votre propre compte Claude ou ChatGPT. Nous recevons seulement les détails de votre commande (nom, adresse courriel, pays) pour vous envoyer votre téléchargement et vos mises à jour. Nous vous envoyons des nouvelles par courriel seulement si vous cochez la case prévue à cet effet. Politique de confidentialité : [URL de la Politique de confidentialité].
 
-**Est-il conçu par Anthropic ?** Non. C'est un plugin indépendant pour Claude. Claude est une marque de commerce d'Anthropic.
+**Est-il conçu par Anthropic ou OpenAI ?** Non. C'est un plugin indépendant pour Claude et ChatGPT. Claude est une marque de commerce d'Anthropic ; ChatGPT est une marque de commerce d'OpenAI.
 
 ## Appel à l'action final
 

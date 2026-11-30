@@ -1,4 +1,4 @@
-PLUGIN ENTREPRENEUR - LICENCE D'UTILISATEUR UNIQUE
+USEFUL AGENTS POUR LES FONDATEURS - LICENCE D'UTILISATEUR UNIQUE
 Version 1
 
 Copyright (c) 2026 [nom légal du vendeur]. Tous droits réservés.
@@ -58,8 +58,8 @@ n'êtes pas d'accord, ne finalisez pas votre commande.
 ----------------------------------------------------------------------------
 Une fois votre commande payée, nous accordons à l'Utilisateur désigné une
 licence non exclusive, incessible et perpétuelle lui permettant d'installer et
-d'utiliser le Plugin dans ses propres comptes Claude et sur ses propres
-appareils, pour un usage personnel ou pour un usage interne d'entreprise. Vous
+d'utiliser le Plugin dans ses propres comptes d'applications d'IA
+compatibles (comme Claude ou ChatGPT) et sur ses propres appareils, pour un usage personnel ou pour un usage interne d'entreprise. Vous
 pouvez l'utiliser pour autant de projets d'entreprise que vous le souhaitez.
 
 ----------------------------------------------------------------------------
@@ -82,8 +82,8 @@ Il vous est interdit :
 (e) d'utiliser les fichiers du Plugin pour entraîner, affiner (fine-tuning) ou
     évaluer un modèle d'intelligence artificielle ou d'apprentissage
     automatique, ou de les inclure dans un jeu de données.
-    L'utilisation normale du Plugin dans Claude, telle que la décrit le guide
-    d'installation, est permise et ne constitue pas de l'« entraînement » au
+    L'utilisation normale du Plugin dans une application d'IA compatible,
+    telle que la décrit le guide d'installation, est permise et ne constitue pas de l'« entraînement » au
     sens du présent paragraphe.
 
 Ces restrictions s'appliquent uniquement aux fichiers du Plugin. Elles ne
@@ -170,15 +170,17 @@ d'utiliser le Plugin et supprimer toutes les copies. Les sections 4, 7, 8 et
 11 continuent de s'appliquer après sa fin.
 
 ----------------------------------------------------------------------------
-10. INDÉPENDANCE PAR RAPPORT À ANTHROPIC
+10. INDÉPENDANCE PAR RAPPORT AUX FOURNISSEURS D'IA
 ----------------------------------------------------------------------------
-Nous sommes indépendants. Nous ne sommes ni affiliés à Anthropic, ni
-approuvés, ni commandités par elle. « Claude » est une marque de commerce
-d'Anthropic. Le Plugin fonctionne dans votre propre compte Claude. Votre
-utilisation de Claude est régie par les conditions et la politique de
-confidentialité d'Anthropic, et non par la présente licence. Les
-fonctionnalités de Claude dont le Plugin a besoin sont déterminées par
-Anthropic et peuvent changer.
+Nous sommes indépendants. Nous ne sommes ni affiliés à Anthropic ou à
+OpenAI, ni approuvés, ni commandités par elles. « Claude » est une marque de
+commerce d'Anthropic ; « ChatGPT » est une marque de commerce d'OpenAI. Le
+Plugin fonctionne dans votre propre compte de l'application d'IA de votre
+choix. Votre utilisation de cette application est régie par les conditions
+et la politique de confidentialité de son fournisseur, et non par la
+présente licence. Les fonctionnalités dont le Plugin a besoin (comme les
+compétences et l'exécution de code) sont déterminées par chaque fournisseur,
+peuvent varier d'une application à l'autre et peuvent changer.
 
 ----------------------------------------------------------------------------
 11. DROIT APPLICABLE

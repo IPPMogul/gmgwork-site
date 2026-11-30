@@ -25,16 +25,16 @@ En cas de conflit entre les présentes Conditions du produit et les conditions a
 
 ## 3. Le produit
 
-Le Plugin est un module d'extension téléchargeable pour Claude, d'Anthropic. Il contient des fichiers d'instructions et des scripts Python. Il comprend 11 compétences destinées aux fondateurs, dont un plan d'affaires complet dans Word avec graphiques. Il est offert en deux éditions, l'une en anglais et l'autre en français, au contenu identique. Votre achat comprend les deux.
+Le Plugin est un module d'extension téléchargeable pour des applications d'IA compatibles : Claude (d'Anthropic) et ChatGPT (d'OpenAI). Il contient des fichiers d'instructions et des scripts Python. Il comprend 11 compétences destinées aux fondateurs, dont un plan d'affaires complet dans Word avec graphiques. Il est offert en deux éditions, l'une en anglais et l'autre en français, au contenu identique. Votre achat comprend les deux, chacune préparée pour Claude et pour ChatGPT.
 
 **Prix :** 49 $ US, en un seul paiement, plus les taxes calculées par le Revendeur au moment du paiement. Aucun abonnement. Les prix peuvent changer pour les commandes futures. Ils ne changent jamais pour une commande déjà conclue.
 
 **Ce dont vous avez besoin (non inclus) :**
-- un compte Claude dont le forfait prend en charge les plugins ;
-- l'exécution de code et la création de fichiers activées dans Claude (elles servent aux graphiques et aux documents Word) ;
-- pour certaines fonctionnalités, des bibliothèques Python disponibles dans votre environnement Claude (voir AVIS_DE_TIERS.md).
+- un compte dans une application d'IA compatible (Claude ou ChatGPT) dont le forfait prend en charge les plugins ou les compétences ;
+- l'exécution de code et la création de fichiers activées dans cette application (elles servent aux graphiques et aux documents Word) ;
+- pour certaines fonctionnalités, des bibliothèques Python disponibles dans l'environnement de cette application (voir AVIS_DE_TIERS.md).
 
-Le Plugin n'inclut pas d'abonnement à Claude. Si vous utilisez un forfait d'organisation, votre administrateur peut bloquer les plugins téléversés. Vérifiez-le avant d'acheter. L'Édition gratuite vous permet d'abord de mettre le Plugin à l'essai dans votre propre configuration.
+Le Plugin n'inclut d'abonnement à aucune application d'IA. Si vous utilisez un forfait d'organisation, votre administrateur peut bloquer les plugins téléversés. Vérifiez-le avant d'acheter. L'Édition gratuite vous permet d'abord de mettre le Plugin à l'essai dans votre propre configuration.
 
 ## 4. Licence
 
@@ -67,15 +67,15 @@ Le Revendeur traite les demandes de remboursement conformément à ses condition
 
 ## 8. Résultats et votre responsabilité
 
-Le Plugin produit des analyses, des plans et des graphiques à l'aide de Claude. Les Résultats peuvent contenir des erreurs, des faits périmés ou des hypothèses. Le Plugin signale les hypothèses et les faits non vérifiés lorsqu'il est en mesure de les repérer. Les Résultats ont une visée éducative. Ils ne constituent pas un avis juridique, fiscal, comptable, financier ou en matière de placement.
+Le Plugin produit des analyses, des plans et des graphiques à l'aide de l'application d'IA dans laquelle vous l'utilisez. Les Résultats peuvent contenir des erreurs, des faits périmés ou des hypothèses. Le Plugin signale les hypothèses et les faits non vérifiés lorsqu'il est en mesure de les repérer. Les Résultats ont une visée éducative. Ils ne constituent pas un avis juridique, fiscal, comptable, financier ou en matière de placement.
 
 Il vous incombe de vérifier les Résultats avant de vous y fier ou de les communiquer à des investisseurs, à des prêteurs ou à des autorités. Vos Résultats vous appartiennent.
 
 ## 9. Dépendance envers Anthropic
 
-Le Plugin fonctionne dans votre propre compte Claude. Anthropic décide quelles fonctionnalités de Claude existent, quels forfaits les incluent et comment elles fonctionnent. Anthropic peut modifier ou retirer des fonctionnalités dont le Plugin a besoin, comme les plugins, l'exécution de code ou la création de fichiers. Le cas échéant, nous tenterons d'adapter le Plugin dans une mise à jour, mais nous ne pouvons pas promettre d'y parvenir. Si un changement apporté par Anthropic empêche le Plugin de fonctionner pour l'essentiel comme décrit, vous conservez tous les recours que vous accordent les lois sur la protection du consommateur de votre lieu de résidence.
+Le Plugin fonctionne dans votre propre compte de l'application d'IA de votre choix. Chaque fournisseur (Anthropic pour Claude, OpenAI pour ChatGPT) décide quelles fonctionnalités existent, quels forfaits les incluent et comment elles fonctionnent, et peut modifier ou retirer des fonctionnalités dont le Plugin a besoin, comme les plugins, les compétences, l'exécution de code ou la création de fichiers. Le cas échéant, nous tenterons d'adapter le Plugin dans une mise à jour, mais nous ne pouvons pas promettre d'y parvenir. Si un changement apporté par un fournisseur empêche le Plugin de fonctionner pour l'essentiel comme décrit, vous conservez tous les recours que vous accordent les lois sur la protection du consommateur de votre lieu de résidence.
 
-Nous ne sommes ni affiliés à Anthropic, ni approuvés, ni commandités par elle. « Claude » est une marque de commerce d'Anthropic. Votre utilisation de Claude est régie par les conditions et la politique de confidentialité d'Anthropic.
+Nous ne sommes ni affiliés à Anthropic ou à OpenAI, ni approuvés, ni commandités par elles. « Claude » est une marque de commerce d'Anthropic ; « ChatGPT » est une marque de commerce d'OpenAI. Votre utilisation de chaque application est régie par les conditions et la politique de confidentialité de son fournisseur.
 
 ## 10. Responsabilité
 
@@ -87,11 +87,11 @@ Dans la mesure permise par la loi, notre responsabilité totale pour l'ensemble 
 
 - Pour nous joindre : [courriel du soutien]
 - Nous répondons dans un délai de 2 jours ouvrables [par défaut — à modifier au besoin], en français ou en anglais.
-- Le soutien couvre l'installation du Plugin et les fichiers qui ne fonctionnent pas comme décrit. Il ne couvre pas les questions de compte ou de facturation Claude (communiquez avec Anthropic) ni les questions de paiement (communiquez avec le Revendeur).
+- Le soutien couvre l'installation du Plugin et les fichiers qui ne fonctionnent pas comme décrit. Il ne couvre pas les questions de compte ou de facturation de votre application d'IA (communiquez avec son fournisseur) ni les questions de paiement (communiquez avec le Revendeur).
 
 ## 12. Confidentialité
 
-Nous expliquons comment nous traitons les renseignements personnels dans notre Politique de confidentialité : [URL de la Politique de confidentialité]. Le Plugin lui-même ne nous transmet aucune donnée. Il fonctionne dans votre compte Claude, sous les conditions d'Anthropic.
+Nous expliquons comment nous traitons les renseignements personnels dans notre Politique de confidentialité : [URL de la Politique de confidentialité]. Le Plugin lui-même ne nous transmet aucune donnée. Il fonctionne dans votre propre compte de votre application d'IA, sous les conditions de son fournisseur.
 
 ## 13. Langue
 

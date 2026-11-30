@@ -1,4 +1,4 @@
-PLUGIN ENTREPRENEUR, ÉDITION GRATUITE - LICENCE
+USEFUL AGENTS POUR LES FONDATEURS, ÉDITION GRATUITE - LICENCE
 Version 1.x
 
 Copyright (c) 2026 [nom légal du vendeur]. Tous droits réservés.
@@ -19,7 +19,8 @@ seulement), avec chacun des fichiers qu'elle contient et chaque mise à jour
 
 2. CONCESSION DE LICENCE. L'Édition gratuite est gratuite. Nous vous
    accordons une licence non exclusive et incessible vous permettant de
-   l'installer et de l'utiliser dans vos propres comptes Claude, pour un usage
+   l'installer et de l'utiliser dans vos propres comptes d'applications d'IA
+   compatibles (comme Claude ou ChatGPT), pour un usage
    personnel ou pour un usage interne d'entreprise.
 
 3. PARTAGE. Vous pouvez parler de l'Édition gratuite à qui vous voulez et
@@ -32,7 +33,7 @@ seulement), avec chacun des fichiers qu'elle contient et chaque mise à jour
    partie de ses fichiers, pour concevoir ou améliorer un produit concurrent,
    ou pour entraîner, affiner (fine-tuning) ou évaluer un modèle
    d'intelligence artificielle ou d'apprentissage automatique. Son
-   utilisation normale dans Claude est permise.
+   utilisation normale dans une application d'IA compatible est permise.
 
 5. VOS RÉSULTATS. Vos Résultats vous appartiennent.
 
@@ -57,9 +58,11 @@ seulement), avec chacun des fichiers qu'elle contient et chaque mise à jour
 8. FIN DE LA LICENCE. La présente licence prend fin automatiquement si vous y
    contrevenez. Supprimez alors toutes les copies.
 
-9. INDÉPENDANCE. Nous ne sommes ni affiliés à Anthropic, ni approuvés, ni
-   commandités par elle. « Claude » est une marque de commerce d'Anthropic.
-   Votre utilisation de Claude est régie par les conditions d'Anthropic.
+9. INDÉPENDANCE. Nous ne sommes ni affiliés à Anthropic ou à OpenAI, ni
+   approuvés, ni commandités par elles. « Claude » est une marque de commerce
+   d'Anthropic ; « ChatGPT » est une marque de commerce d'OpenAI. Votre
+   utilisation de chaque application est régie par les conditions de son
+   fournisseur.
 
 10. DROIT APPLICABLE. La présente licence est régie par les lois de la
     province de Québec et par les lois fédérales du Canada qui s'y

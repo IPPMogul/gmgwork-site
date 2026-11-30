@@ -7,14 +7,14 @@ Square brackets are placeholders (see PLACEHOLDERS.md). Lines starting with "Lay
 
 ## Hero
 
-**Headline:** Turn Claude into your startup coach and business-plan writer.
+**Headline:** Turn Claude or ChatGPT into your startup coach and business-plan writer.
 
 **Subhead:** 11 skills for founders. Size your market, stress-test your business model, plan your runway, prepare your pitch. Then get a full, investor-ready business plan in Word, with professional charts.
 
 **Primary button:** Get the Useful Agents for Founders: $49, one-time
 **Secondary link:** Try the free edition first (opportunity analysis)
 
-*One payment. No subscription. In English or French. Works inside the Claude you already use.*
+*One payment. No subscription. In English or French. Works inside the Claude or ChatGPT you already use.*
 
 **Free edition form** (if it asks for an email; opt-in box from EMAIL_CONSENT.md section 2, unchecked by default, download works either way):
 > Email: ________
@@ -52,7 +52,7 @@ Business-plan software asks you to fill in templates. General AI chat gives you 
 | Pitching | Your deck, your elevator pitch, and answers to the hard questions |
 | **Full business plan** | A complete Word business plan: executive summary, 15 sections, about 30 charts, a real table of contents |
 
-You don't need to name a skill. Describe your problem and Claude picks the right one.
+You don't need to name a skill. Describe your problem and the right one is picked for you.
 
 ## See real output
 
@@ -68,13 +68,13 @@ Layout note: preview of 4 page images from a sample plan (cover, contents, one a
 
 ## How it works
 
-1. Buy and download the `.plugin` file.
-2. In Claude, open **Customize → Plugins → Add → Upload plugin**.
+1. Download the plugin: the `.plugin` file for Claude, or the `.zip` file for ChatGPT.
+2. **Claude:** open **Customize → Plugins → Add → Upload plugin** and select the `.plugin` file. **ChatGPT (desktop app):** unzip the file, open **Plugins**, add a plugin from a local folder and select the unzipped folder, then install it.
 3. Ask a question about your venture in a new chat.
 
 ## FAQ
 
-**What do I need?** A Claude plan that supports plugins, with code execution and file creation turned on (used for charts and Word documents). It works in chat on the web, in Claude Desktop and in Cowork.
+**What do I need?** Claude or ChatGPT on a plan that supports plugins, with code execution and file creation turned on (used for charts and Word documents). In Claude it works in chat on the web, in Claude Desktop and in Cowork. In ChatGPT it works in the desktop app. Versions for Gemini are in testing.
 
 **Is it a subscription?** No. $49 once, and every new version released in the 12 months after your purchase is free.
 
@@ -82,7 +82,7 @@ Layout note: preview of 4 page images from a sample plan (cover, contents, one a
 
 **Is it available in French?** Yes. The plugin comes in two editions, English and French, with the same 11 skills and the same full business plan. One purchase includes both.
 
-**Does it look things up on the web?** When web search is on in Claude, it checks facts such as regulations, competitors and market counts. When it can't check something, it says so.
+**Does it look things up on the web?** When web search is on in your AI app, it checks facts such as regulations, competitors and market counts. When it can't check something, it says so.
 
 **Can it invent numbers?** It is instructed never to invent statistics, quotes, traction or people, and to label every assumption. Always check the figures before you send a plan to an investor.
 
@@ -92,9 +92,9 @@ Layout note: preview of 4 page images from a sample plan (cover, contents, one a
 
 **Who sells it?** The plugin is made by [Seller legal name] in Montréal. Checkout, payment and sales tax are handled by [Reseller name], our authorised reseller.
 
-**What happens to my data?** The plugin sends nothing to us. It runs inside your own Claude account. We only get your order details (name, email, country) to send your download and updates. We email you news only if you tick the box. Privacy Policy: [Privacy Policy URL].
+**What happens to my data?** The plugin sends nothing to us. It runs inside your own Claude or ChatGPT account. We only get your order details (name, email, country) to send your download and updates. We email you news only if you tick the box. Privacy Policy: [Privacy Policy URL].
 
-**Is it made by Anthropic?** No. It's an independent plugin for Claude. Claude is a trademark of Anthropic.
+**Is it made by Anthropic or OpenAI?** No. It's an independent plugin for Claude and ChatGPT. Claude is a trademark of Anthropic; ChatGPT is a trademark of OpenAI.
 
 ## Final call to action
 

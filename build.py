@@ -30,14 +30,14 @@ COMMON = {  # EN placeholder -> value ; FR placeholder -> value
         '[Product Terms URL]': U['terms'][0], '[Privacy Policy URL]': U['privacy'][0],
         '[Licence URL]': U['license'][0], '[Free Edition download URL]': SITE + '/#free',
         '[Past versions URL]': SITE + '/legal/versions.html', '[Reseller name]': 'Creem',
-        '[Website host]': 'GitHub, Inc. (GitHub Pages)', '[Website host location]': 'United States', '[Seller legal name]': 'Youssoupha Gueye', '[address]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[Founder full name]': 'Youssoupha Gueye', '[effective date]': 'November 27, 2026', '[Reseller buyer terms URL]': 'https://www.creem.io/buyer-terms', '[Reseller location]': 'Estonia (European Union)', '[Business email provider]': 'Zoho Corporation (Zoho Mail)', '[Business email provider location]': 'United States', '[Email service provider]': 'Zoho Corporation (Zoho Mail)', '[Email service provider location]': 'United States'},
+        '[Website host]': 'GitHub, Inc. (GitHub Pages)', '[Website host location]': 'United States', '[Seller legal name]': 'Youssoupha Gueye', '[address]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[Founder full name]': 'Youssoupha Gueye', '[effective date]': 'November 29, 2026', '[Reseller buyer terms URL]': 'https://www.creem.io/buyer-terms', '[Reseller location]': 'Estonia (European Union)', '[Business email provider]': 'Zoho Corporation (Zoho Mail)', '[Business email provider location]': 'United States', '[Email service provider]': 'Zoho Corporation (Zoho Mail)', '[Email service provider location]': 'United States'},
  'fr': {'[courriel du soutien]': SUPPORT, '[courriel relatif à la confidentialité]': SUPPORT,
         '[URL du site Web]': SITE + '/fr/', '[URL des Conditions du produit]': U['terms'][1],
         '[URL de la Politique de confidentialité]': U['privacy'][1], '[URL de la licence]': U['license'][1],
         "[URL de téléchargement de l'Édition gratuite]": SITE + '/fr/#gratuit',
         '[URL des versions antérieures]': SITE + '/fr/legal/versions.html', '[nom du revendeur]': 'Creem',
         "[hébergeur du site Web]": 'GitHub, Inc. (GitHub Pages)',
-        "[emplacement de l'hébergeur du site Web]": 'États-Unis', '[nom légal du vendeur]': 'Youssoupha Gueye', '[adresse]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[nom complet du fondateur]': 'Youssoupha Gueye', "[date d'entrée en vigueur]": '27 novembre 2026', "[URL des conditions d'achat du revendeur]": 'https://www.creem.io/buyer-terms', '[emplacement du revendeur]': 'Estonie (Union européenne)', "[fournisseur de courriel d'entreprise]": 'Zoho Corporation (Zoho Mail)', "[emplacement du fournisseur de courriel d'entreprise]": 'États-Unis', '[fournisseur de services de courriel]': 'Zoho Corporation (Zoho Mail)', '[emplacement du fournisseur de services de courriel]': 'États-Unis'},
+        "[emplacement de l'hébergeur du site Web]": 'États-Unis', '[nom légal du vendeur]': 'Youssoupha Gueye', '[adresse]': '4-7305 Rue de Chambéry, Brossard, QC, Canada', '[nom complet du fondateur]': 'Youssoupha Gueye', "[date d'entrée en vigueur]": '29 novembre 2026', "[URL des conditions d'achat du revendeur]": 'https://www.creem.io/buyer-terms', '[emplacement du revendeur]': 'Estonie (Union européenne)', "[fournisseur de courriel d'entreprise]": 'Zoho Corporation (Zoho Mail)', "[emplacement du fournisseur de courriel d'entreprise]": 'États-Unis', '[fournisseur de services de courriel]': 'Zoho Corporation (Zoho Mail)', '[emplacement du fournisseur de services de courriel]': 'États-Unis'},
 }
 NB = ' '
 PRE = [  # applied before placeholder fill
@@ -98,8 +98,8 @@ def page(lang, title, body, other_url, desc=''):
 <meta name="description" content="{html.escape(desc)}">
 <link rel="alternate" hreflang="{'fr' if lang=='en' else 'en'}" href="{other_url}">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v={VER}">
-<script src="/assets/consent.js?v={VER}" defer></script></head>
+<link rel="stylesheet" href="/assets/style.css?v=proof3">
+<script src="/assets/consent.js?v=proof3" defer></script></head>
 <body><header class="top"><a class="brand" href="{t['home']}">Useful Agents <span class="by">{'for Founders' if lang=='en' else 'pour les fondateurs'}</span></a>
 <nav><a href="{'/faq.html' if lang=='en' else '/fr/faq.html'}">FAQ</a><a href="{other_url}" lang="{'fr' if lang=='en' else 'en'}">{t['other']}</a></nav></header>
 <main>{body}</main>{footer(lang)}</body></html>'''
@@ -118,9 +118,9 @@ for key, es, ep, et, fs, fp, ft in DOCS:
         write(path, page(lang, f'{title} · {"Useful Agents for Founders" if lang == "en" else "Useful Agents pour les fondateurs"}', f'<article class="legal">{body}</article>', other))
 
 write('legal/versions.html', page('en', 'Past versions · Useful Agents for Founders',
-      '<article class="legal"><h1>Past versions of our terms</h1><p>No past versions yet. The current versions are linked at the bottom of this page.</p></article>', '/fr/legal/versions.html'))
+      '<article class="legal"><h1>Past versions of our terms</h1><p>The current versions are linked at the bottom of this page. Earlier versions:</p><h2>In force from November 27 to November 28, 2026</h2><ul><li><a href="/legal/2026-11-27/terms.html">Product Terms</a></li><li><a href="/legal/2026-11-27/license.html">Licence</a></li><li><a href="/legal/2026-11-27/free-edition-license.html">Free Edition Licence</a></li><li><a href="/legal/2026-11-27/privacy.html">Privacy Policy</a></li><li><a href="/legal/2026-11-27/notices.html">Notices</a></li></ul></article>', '/fr/legal/versions.html'))
 write('fr/legal/versions.html', page('fr', 'Versions antérieures · Useful Agents pour les fondateurs',
-      "<article class=\"legal\"><h1>Versions antérieures de nos conditions</h1><p>Aucune version antérieure pour l'instant. Les versions en vigueur sont accessibles au bas de cette page.</p></article>", '/legal/versions.html'))
+      "<article class=\"legal\"><h1>Versions antérieures de nos conditions</h1><p>Les versions en vigueur sont accessibles au bas de cette page. Versions antérieures :</p><h2>En vigueur du 27 au 28 novembre 2026</h2><ul><li><a href=\"/fr/legal/2026-11-27/conditions.html\">Conditions du produit</a></li><li><a href=\"/fr/legal/2026-11-27/licence.html\">Licence</a></li><li><a href=\"/fr/legal/2026-11-27/licence-edition-gratuite.html\">Licence de l'édition gratuite</a></li><li><a href=\"/fr/legal/2026-11-27/confidentialite.html\">Politique de confidentialité</a></li><li><a href=\"/fr/legal/2026-11-27/avis-de-tiers.html\">Avis de tiers</a></li></ul></article>", '/legal/versions.html'))
 
 # ---------- sales pages ----------
 GAL = {

@@ -20,7 +20,7 @@ Communiquez avec cette personne pour toute question, demande ou plainte concerna
 
 ## 3. En bref
 
-- Le Plugin lui-même ne nous transmet **aucune donnée**. Il fonctionne dans votre propre compte Claude. Ce que vous tapez dans Claude, ainsi que vos Résultats (les documents, analyses, plans, tableaux et graphiques que vous produisez avec le Plugin), sont traités par Anthropic selon ses propres conditions et sa propre politique de confidentialité. Nous n'y avons jamais accès.
+- Le Plugin lui-même ne nous transmet **aucune donnée**. Il fonctionne dans votre propre compte de l'application d'IA que vous utilisez (comme Claude ou ChatGPT). Ce que vous tapez dans cette application, ainsi que vos Résultats (les documents, analyses, plans, tableaux et graphiques que vous produisez avec le Plugin), sont traités par son fournisseur (Anthropic pour Claude, OpenAI pour ChatGPT) selon ses propres conditions et sa propre politique de confidentialité. Nous n'y avons jamais accès.
 - Nous recevons les détails de votre commande du Revendeur (l'entreprise qui vend le Plugin au moment du paiement : [nom du revendeur]). Nous ne recevons jamais votre numéro de carte complet.
 - Nous vous envoyons des courriels de marketing seulement si vous y consentez. Vous pouvez vous désabonner en tout temps.
 - Nous ne vendons pas vos renseignements personnels.

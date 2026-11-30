@@ -6,51 +6,59 @@
 <link rel="alternate" hreflang="fr" href="/fr/demarrer.html">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css?v=proof3">
-<script src="/assets/consent.js?v=proof3" defer></script><script>(function(){try{var k='ua-lang',s=localStorage;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[lang]');if(a)s.setItem(k,a.getAttribute('lang'))});var p=location.pathname;if((p=='/'||p=='/index.html')&&!s.getItem(k)){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(/^fr\b/i.test(l))location.replace('/fr/'+location.search+location.hash)}}catch(e){}})();</script></head>
+<script src="/assets/consent.js?v=proof3" defer></script><script>(function(){try{var k='ua-lang',s=localStorage;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[lang]');if(a)s.setItem(k,a.getAttribute('lang'))});var p=location.pathname;if((p=='/'||p=='/index.html')&&!s.getItem(k)){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(/^fr\b/i.test(l))location.replace('/fr/'+location.search+location.hash)}}catch(e){}})();</script><style>
+.qs-hero{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding:56px 0 72px}
+.qs-hero .copy{flex:1 1 440px;min-width:0}
+.qs-hero h1{font-size:clamp(2.3rem,4.4vw,3.4rem);line-height:1.04;letter-spacing:-.03em;margin:0 0 20px}
+.qs-hero .sub{font-size:1.15rem;color:var(--ink2);margin:0 0 14px;max-width:520px}
+.qs-hero .demo{flex:1 1 420px}
+.demo .ai small{display:block;font-family:var(--sans);font-size:.82rem;color:var(--muted);margin-top:4px}
+.skills-got{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px!important}
+.qs-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;align-items:start}
+.qs-index{position:sticky;top:24px;list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.qs-index a{display:block;padding:8px 0 8px 16px;margin-left:-2px;border-left:2px solid transparent;color:var(--ink2);text-decoration:none;font-weight:500;font-size:.95rem}
+.qs-index a:hover{color:var(--ink);border-left-color:var(--ink)}
+.convo{padding:0 0 64px;scroll-margin-top:24px}
+.convo+.convo{border-top:1px solid var(--line);padding-top:48px}
+.convo h3{font-size:1.5rem;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.convo h3 .pill{font-family:var(--sans);letter-spacing:0;font-size:.78rem}
+.ask{display:flex;justify-content:flex-end;gap:10px;align-items:flex-start;margin:0 0 22px}
+.ask p{margin:0;max-width:600px;background:#ECEAE3;border-radius:18px 18px 4px 18px;padding:14px 18px}
+.copy-btn{flex:none;border:1px solid var(--line);background:#fff;color:var(--ink2);font:500 .82rem var(--sans);border-radius:999px;padding:7px 12px;cursor:pointer;min-height:34px}
+.copy-btn:hover{border-color:var(--ink);color:var(--ink)}
+.copy-btn[data-done]{background:var(--accent);border-color:var(--accent);color:#fff}
+.back{list-style:none;margin:0;padding:0;max-width:680px;counter-reset:b;font-family:Georgia,serif;font-size:1.04rem;color:#26241F}
+.back li{counter-increment:b;position:relative;padding:0 0 14px 44px}
+.back li::before{content:counter(b);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--accent-bg);color:var(--accent);font:700 .85rem/28px var(--head);text-align:center}
+.back li:not(:last-child)::after{content:"";position:absolute;left:13px;top:32px;bottom:2px;width:2px;background:var(--accent-bg)}
+.back b{font-family:var(--sans);font-size:.92rem;color:var(--ink);display:block}
+.traits{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;list-style:none;margin:0;padding:0}
+.traits li{border-top:2px solid var(--ink);padding-top:16px;color:var(--ink2)}
+.traits strong{display:block;font-family:var(--head);font-size:1.15rem;color:var(--ink);margin-bottom:4px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.two>div{background:var(--soft);border-radius:24px;padding:32px}
+.two h2{font-size:1.5rem;margin:0 0 14px}
+.two ul{margin:0;padding-left:20px;color:var(--ink2)}.two li{margin:8px 0}
+.fix dt{font-weight:600;color:var(--ink);margin-top:14px}.fix dt:first-child{margin-top:0}
+.fix dd{margin:2px 0 0;color:var(--ink2)}
+.qs-end{margin:96px 0 0;background:var(--ink);color:#fff;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.qs-end h2{margin:0;font-size:1.8rem;max-width:520px}.qs-end p{margin:6px 0 0;color:#D5D8DE}
+@media (max-width:860px){.qs-layout{grid-template-columns:1fr;gap:24px}.qs-index{position:static;display:flex;flex-wrap:wrap;gap:8px;border:0}.qs-index a{border:0;margin:0;background:var(--chip);border-radius:999px;padding:7px 14px;font-size:.88rem}.qs-end{padding:32px}}
+@media (max-width:520px){.skills-got{grid-template-columns:1fr}.ask{flex-direction:column;align-items:flex-end}}
+</style></head>
 <body><header class="top"><a class="brand" href="/">Useful Agents <span class="by">for Founders</span></a>
 <nav><a href="/faq.html">FAQ</a><a href="/fr/demarrer.html" lang="fr">Français</a></nav></header>
-<main><article class="legal"><h2>Your first questions</h2>
-<p>Open a new chat and write the way you would brief an advisor: what the venture is, where it operates, who it serves and any numbers you have. You don't need to name a skill. The plugin picks the right one.</p>
-
-<h3>1. Check that it's installed</h3>
-<p><em>“What can the Useful Agents for Founders plugin do?”</em></p>
-<p><strong>What you should see:</strong> a list of its skills (11 in the full edition, 1 in the free edition). If the reply is general and names none of them, the plugin isn't loaded: start a new chat and check that the plugin is turned on in your app's plugin settings.</p>
-
-<h3>2. Five questions to start with</h3>
-<p><strong>Is my idea worth pursuing?</strong> <span class="small">(also in the free edition)</span><br><em>“I want to start a clothing rental service for parents of toddlers. Is this a real opportunity?”</em></p>
-<p><strong>What to expect:</strong> two to four short questions first (where you'd launch, who the customer is, how far along you are), each with a default it will use if you skip it. Then: what drives the opportunity, the riskiest assumption, how attractive the industry is and whether the timing is right, ending with a go / don't-go verdict.</p>
-
-<p><strong>How long will my money last?</strong><br><em>“We have $180,000 in the bank, spend $22,000 a month and bring in $6,000 a month. When should we start raising?”</em></p>
-<p><strong>What to expect:</strong> your runway based on what you actually lose each month (spending minus revenue), the month to start raising given that a raise takes months, and a safety buffer. Ask for a cash-flow forecast and it can build one.</p>
-
-<p><strong>How do I reach customers?</strong><br><em>“How should I sell my invoice automation tool?”</em></p>
-<p><strong>What to expect:</strong> questions about your target customer, region, stage and budget first, because the answer changes with each. Then a market size, a first segment to win, pricing and channels.</p>
-
-<p><strong>Help me pitch.</strong><br><em>“Help me prepare a 10-minute pitch to a seed investor for my business: [a few lines about it].”</em></p>
-<p><strong>What to expect:</strong> a slide order with the reason for each slide, an elevator pitch, and answers to the hard questions investors are likely to ask.</p>
-
-<p><strong>Write the full business plan.</strong><br><em>“Write a full business plan with charts for my battery-sharing service for food trucks.”</em></p>
-<p><strong>What to expect:</strong> up to five questions first, since a long plan is costly to redo: country and currency, first customer, stage and evidence, team, and how much you're raising and from whom. Answer what you can. Anything you skip is filled with a stated default and marked “(assumption)” in the plan. Then a Word document: executive summary, 15 sections, about 30 charts and a table of contents. It takes much longer than a chat answer, so leave the chat open until the file appears.</p>
-
-<h3>3. What every answer does</h3>
-<ul>
-<li><strong>Asks before it assumes</strong> when the answer depends on it. A quick question gets a direct answer, with its assumptions listed at the top.</li>
-<li><strong>Ends with a verdict</strong> and the one factor it depends on.</li>
-<li><strong>Says what it couldn't check.</strong> With web search on in your app, it checks regulations, competitors and market counts.</li>
-<li><strong>Stays in the chat</strong> unless a chart or a file helps, or you ask for one.</li>
-</ul>
-
-<h3>4. Tips</h3>
-<ul>
-<li>Give real numbers when you have them. They replace the defaults.</li>
-<li>Keep one venture per chat.</li>
-<li>Push back. “That price looks low, redo it at $39 a month” works.</li>
-<li>Check the figures before you send a plan to an investor or a bank.</li>
-</ul>
-
-<h3>If something looks wrong</h3>
-<ul>
-<li><strong>No chart or Word file appears:</strong> turn on code execution and file creation in your app's settings.</li>
-<li><strong>The answer feels generic:</strong> start a new chat and check that the plugin is turned on.</li>
-<li><strong>Still stuck:</strong> write to <a href="mailto:support@usefulagents.net">support@usefulagents.net</a>.</li>
-</ul></article></main><footer><p><a href="/legal/terms.html">Product Terms</a> · <a href="/legal/license.html">Licence</a> · <a href="/legal/free-edition-license.html">Free Edition Licence</a> · <a href="/legal/privacy.html">Privacy Policy</a> · <a href="/legal/notices.html">Notices</a> · <a href="mailto:support@usefulagents.net">Contact</a> · <a href="#" onclick="gmgCookieSettings(event)">Cookie settings</a> · <a href="/fr/demarrer.html" lang="fr">Français</a></p><p>© 2026 Useful Agents · a brand of Youssoupha Gueye · 4-7305 Rue de Chambéry, Brossard, QC, Canada</p><p class="small">Claude is a trademark of Anthropic. This plugin is independent and not made by Anthropic.</p></footer></body></html>
+<main><div><section class="qs-hero"><div class="copy"><h1>Your first questions</h1><p class="sub">Open a new chat and brief it the way you would brief an advisor: what the venture is, where it operates, who it serves and any numbers you have.</p><p class="sub">You don&#x27;t need to name a skill. The plugin picks the right one.</p></div>
+<div class="demo" aria-label="Installation check"><div class="ask"><p>“What can the Useful Agents for Founders plugin do?”</p><button class="copy-btn" type="button" data-ok="Copied">Copy</button></div>
+<div class="ai">It should answer with its skills:<small>11 in the full edition, 1 in the free edition. If it names none of them, see “If something looks wrong” below.</small></div><ul class="skills-got"><li>Is the opportunity real?</li><li>How you make money</li><li>Reaching your first customers</li><li>Building the right product</li><li>Protecting what you build</li><li>Partners who can help</li><li>How long the cash lasts</li><li>Launching the company</li><li>Team and operations</li><li>The pitch</li><li>The full business plan</li></ul></div></section><section class="sec" style="padding-top:24px"><h2>Five questions to start with</h2><p class="lede">Copy one, swap in your own venture, and watch for the steps below.</p>
+<div class="qs-layout"><aside aria-label="On this page"><ul class="qs-index"><li><a href="#idea">Is my idea worth pursuing?</a></li><li><a href="#cash">How long will my money last?</a></li><li><a href="#customers">How do I reach customers?</a></li><li><a href="#pitch">Help me pitch.</a></li><li><a href="#plan">Write the full business plan.</a></li></ul></aside><div><article class="convo" id="idea"><h3>Is my idea worth pursuing?<span class="pill">Also in the free edition</span></h3>
+<div class="ask"><p>“I want to start a clothing rental service for parents of toddlers. Is this a real opportunity?”</p><button class="copy-btn" type="button" data-ok="Copied">Copy</button></div>
+<ol class="back"><li><b>It asks first</b>Two to four short questions: where you’d launch, who the customer is, how far along you are. Each has a default it uses if you skip it.</li><li><b>Then it answers</b>What drives the opportunity, the riskiest assumption, how attractive the industry is and whether the timing is right.</li><li><b>It ends with</b>A go / don’t-go verdict and the one factor it depends on.</li></ol></article><article class="convo" id="cash"><h3>How long will my money last?</h3>
+<div class="ask"><p>“We have $180,000 in the bank, spend $22,000 a month and bring in $6,000 a month. When should we start raising?”</p><button class="copy-btn" type="button" data-ok="Copied">Copy</button></div>
+<ol class="back"><li><b>It works out</b>Your runway on what you actually lose each month: spending minus revenue.</li><li><b>Then it tells you</b>The month to start raising, since a raise takes months, with a safety buffer.</li><li><b>Ask for more</b>A cash-flow forecast, if you want one.</li></ol></article><article class="convo" id="customers"><h3>How do I reach customers?</h3>
+<div class="ask"><p>“How should I sell my invoice automation tool?”</p><button class="copy-btn" type="button" data-ok="Copied">Copy</button></div>
+<ol class="back"><li><b>It asks first</b>Who the customer is, which region, what stage and what budget, because each changes the answer.</li><li><b>Then it answers</b>The market size, a first segment to win, pricing and channels.</li></ol></article><article class="convo" id="pitch"><h3>Help me pitch.</h3>
+<div class="ask"><p>“Help me prepare a 10-minute pitch to a seed investor for my business: [a few lines about it].”</p><button class="copy-btn" type="button" data-ok="Copied">Copy</button></div>
+<ol class="back"><li><b>You get</b>A slide order with the reason for each slide.</li><li><b>Plus</b>An elevator pitch and answers to the hard questions investors are likely to ask.</li></ol></article><article class="convo" id="plan"><h3>Write the full business plan.</h3>
+<div class="ask"><p>“Write a full business plan with charts for my battery-sharing service for food trucks.”</p><button class="copy-btn" type="button" data-ok="Copied">Copy</button></div>
+<ol class="back"><li><b>It asks first</b>Up to five questions, since a long plan is costly to redo: country and currency, first customer, stage and evidence, team, and how much you’re raising and from whom.</li><li><b>You answer what you can</b>Anything you skip gets a stated default, marked “(assumption)” in the plan.</li><li><b>Then it writes</b>A Word document: executive summary, 15 sections, about 30 charts and a table of contents. It takes much longer than a chat answer, so leave the chat open until the file appears.</li></ol></article></div></div></section><section class="sec" style="padding-top:40px"><h2>What every answer does</h2><ul class="traits"><li><strong>Asks before it assumes</strong>When the answer depends on it. A quick question gets a direct answer, with its assumptions at the top.</li><li><strong>Ends with a verdict</strong>And the one factor it depends on.</li><li><strong>Says what it couldn’t check</strong>With web search on in your app, it checks regulations, competitors and market counts.</li><li><strong>Stays in the chat</strong>Unless a chart or a file helps, or you ask for one.</li></ul></section><section class="sec" style="padding-top:96px"><div class="two"><div><h2>Tips</h2><ul><li>Give real numbers when you have them. They replace the defaults.</li><li>Keep one venture per chat.</li><li>Push back. “That price looks low, redo it at $39 a month” works.</li><li>Check the figures before you send a plan to an investor or a bank.</li></ul></div><div id="fix"><h2>If something looks wrong</h2><dl class="fix"><dt>No chart or Word file appears</dt><dd>Turn on code execution and file creation in your app’s settings.</dd><dt>The answer feels generic</dt><dd>Start a new chat and check that the plugin is turned on in your app’s plugin settings.</dd><dt>Still stuck</dt><dd>Write to <a href="mailto:support@usefulagents.net">support@usefulagents.net</a>.</dd></dl></div></div></section><section class="qs-end"><div><h2>Don&#x27;t have it yet?</h2><p>All 11 skills for US$49, once. Or start with the free edition.</p></div><div class="actions"><a class="btn" href="https://www.creem.io/product/prod_1YsTl9XaEpvvkQn0pmUQUA">Buy for US$49</a><a class="btn ghost" href="/#free">Get the free edition</a></div></section></div></main><footer><p><a href="/legal/terms.html">Product Terms</a> · <a href="/legal/license.html">Licence</a> · <a href="/legal/free-edition-license.html">Free Edition Licence</a> · <a href="/legal/privacy.html">Privacy Policy</a> · <a href="/legal/notices.html">Notices</a> · <a href="mailto:support@usefulagents.net">Contact</a> · <a href="#" onclick="gmgCookieSettings(event)">Cookie settings</a> · <a href="/fr/demarrer.html" lang="fr">Français</a></p><p>© 2026 Useful Agents · a brand of Youssoupha Gueye · 4-7305 Rue de Chambéry, Brossard, QC, Canada</p><p class="small">Claude is a trademark of Anthropic. This plugin is independent and not made by Anthropic.</p></footer><script>document.addEventListener('click',function(e){var b=e.target.closest('.copy-btn');if(!b)return;var t=b.parentNode.querySelector('p').innerText.replace(/^[“«]\s*|\s*[”»]$/g,'');var L=b.textContent;function ok(){b.textContent=b.dataset.ok;b.setAttribute('data-done','');setTimeout(function(){b.textContent=L;b.removeAttribute('data-done')},1600)}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){});});</script></body></html>

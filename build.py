@@ -206,7 +206,8 @@ def sales(lang):
     more = f'<p class="faqlink"><a class="link" href="{faqp}">{c["faq_more"]} →</a></p>'
     body = hero + pair + rest + more + c['aff'] + cta
     fq = f'<article class="legal">{h(c["faq"])}<p><a class="btn" href="{BUY}">{c["paid_btn"]}</a></p><p class="small">{c["creem"]}</p></article>'
-    write(faqp.lstrip('/'), page(lang, ('FAQ' if lang == 'en' else 'Foire aux questions') + ' · ' + ('Useful Agents for Founders' if lang == 'en' else 'Useful Agents pour les fondateurs'), fq, '/fr/faq.html' if lang == 'en' else '/faq.html'))
+    # FAQ pages are hand-built since the Nov 30, 2026 redesign; do not regenerate them.
+    # write(faqp.lstrip('/'), page(lang, ('FAQ' if lang == 'en' else 'Foire aux questions') + ' · ' + ('Useful Agents for Founders' if lang == 'en' else 'Useful Agents pour les fondateurs'), fq, '/fr/faq.html' if lang == 'en' else '/faq.html'))
     # Homepages are hand-built since the Nov 28, 2026 redesign; do not regenerate them.
     # write('index.html' if lang == 'en' else 'fr/index.html', page(lang, c['title'], body, '/fr/' if lang == 'en' else '/', c['desc']))
 

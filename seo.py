@@ -51,8 +51,9 @@ def lastmod(p):
     except Exception: return None
 
 def faq_ld(s):
-    qa = re.findall(r'<p><strong>(.*?)</strong>(.*?)</p>', s, re.S)
-    clean = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub('<[^>]+>', '', t))).strip()
+    # hand-built accordion (Nov 30, 2026); falls back to the old <p><strong>Q</strong> A</p> layout
+    qa = re.findall(r'<summary>(.*?)</summary><div class="a">(.*?)</div></details>', s, re.S) or re.findall(r'<p><strong>(.*?)</strong>(.*?)</p>', s, re.S)
+    clean = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub('<[^>]+>', ' ', t.replace(' →', '')))).strip()
     return {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': clean(q),
             'acceptedAnswer': {'@type': 'Answer', 'text': clean(a)}} for q, a in qa if clean(q).endswith('?')]}
 

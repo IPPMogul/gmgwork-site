@@ -31,16 +31,8 @@
 <p>Claude is strong at the parts of a business plan that take founders the longest: structuring the argument, sizing a market from public data, building a cash model that adds up, and writing clearly. With file creation turned on, it can also draw charts and hand you a Word document.</p>
 <p>It cannot know what only you know: who signs your first contract, what your supplier quoted you, how many customers already said yes. If you don't give it those facts, it will fill the gaps with reasonable-sounding defaults. That is the main way AI business plans go wrong, and most of this guide is about avoiding it.</p>
 
-<h2>Step 1: Collect what only you know</h2>
-<p>Before you open Claude, spend twenty minutes writing down plain facts. Bullet points are fine.</p>
-<ul>
-<li><strong>The venture in one sentence:</strong> what you sell, to whom, where.</li>
-<li><strong>Your first customer:</strong> a real type of buyer, ideally a named one, and who signs the cheque.</li>
-<li><strong>Prices and costs you actually have:</strong> quotes, invoices, your intended price, your own salary.</li>
-<li><strong>Evidence so far:</strong> interviews, a pilot, letters of intent, revenue, or none yet (say so).</li>
-<li><strong>Team:</strong> who does what, and what's missing.</li>
-<li><strong>The ask:</strong> how much you want to raise or borrow, and from whom (bank, angels, a government program, a grant).</li>
-</ul>
+<h2>Step 1: Write down what only you know</h2>
+<p>Before you open Claude, spend twenty minutes writing down the facts only you have: who your customer is, the prices and costs you actually know, any evidence that people want this, who is on the team, and how much money you need. Bullet points are fine, and "not known yet" is an honest answer.</p>
 <p>Anything you leave out will be assumed. That is acceptable, as long as every assumption is labelled in the plan.</p>
 
 <h2>Step 2: Set up a Project and the right settings</h2>
@@ -57,33 +49,23 @@
 Before you write, ask me what you need to know. Mark anything you assume as an assumption, and don't invent figures.</pre>
 <p>Answer its questions in one message. "Don't know yet" is a valid answer; it should become a labelled assumption.</p>
 
-<h2>Step 4: Build the plan in sections, in this order</h2>
-<p>Asking for the whole plan in one prompt produces a long, shallow document. Building it in order lets each section use the numbers from the one before. The order that works best:</p>
-<ol>
-<li><strong>Problem and customer.</strong> Who has the problem, how they solve it today, what it costs them.</li>
-<li><strong>Market size.</strong> Ask for a bottom-up estimate: number of potential customers × what each would pay per year, then narrow it to the ones you can actually reach. Insist on sources.</li>
-<li><strong>Competition.</strong> Real named competitors and substitutes, found with web search, and where you're different.</li>
-<li><strong>Business model and pricing.</strong> How you charge, your margins, and what one customer is worth.</li>
-<li><strong>Go-to-market.</strong> The first 10 customers, the channel, and what it costs to win each.</li>
-<li><strong>Financials.</strong> A monthly cash model over 36 months: revenue, costs, cash balance, the lowest point, and break-even.</li>
-<li><strong>Funding and use of funds.</strong> How much, from whom, and what it buys in milestones.</li>
-<li><strong>Risks.</strong> The three to five things that would kill the plan, and what you'll do about each.</li>
-<li><strong>Executive summary, last.</strong> It's a summary of the decisions above, so write it once they exist.</li>
-</ol>
-<figure><img src="/img/tp-market.webp" alt="Market size chart showing total, serviceable and obtainable market for a sample heat-pump service company" width="1348" height="964" loading="lazy"><figcaption>A bottom-up market size from a sample plan: each circle is built from a count of buildings times a fee, with the source and assumption stated.</figcaption></figure>
+<h2>Step 4: Build it section by section</h2>
+<p>Asking for the whole plan in one prompt produces a long, shallow document. Work through it one section at a time so each part can build on the numbers before it. Most investors and lenders expect the usual sections: the problem and customer, the market, competition, business model, go-to-market, financials, funding and risks, with the executive summary written last.</p>
+<p>For the market section, ask for a bottom-up estimate built from real counts and prices, with sources, rather than a big top-down number. Here is what that looks like in a sample plan:</p>
+<figure><img src="/img/tp-market.webp" alt="Market size chart showing total, serviceable and obtainable market for a fictional heat-pump service company" width="1348" height="964" loading="lazy"><figcaption>A bottom-up market size from a fictional sample plan: each circle is a count of buildings times a fee.</figcaption></figure>
 
 <h2>Step 5: Make the numbers hold together</h2>
 <p>The financial section is where AI drafts most often fall apart: the price in the pricing section differs from the price in the cash model, or the hiring plan doesn't match the salary line. Ask Claude to compute the model in code and show the table rather than describe numbers in prose, then check that the key figures match from section to section.</p>
 <p>Look at runway the honest way too: cash divided by <em>net</em> monthly burn (spending minus revenue actually collected). Raising money usually takes months, so you need to start well before the cash runs out.</p>
-<figure><img src="/img/tp-cash.webp" alt="36-month cash balance chart for a sample business plan, showing the lowest cash point and break-even month" width="1333" height="729" loading="lazy"><figcaption>A 36-month cash curve: the lowest point tells you how much to raise, not the total costs.</figcaption></figure>
+<figure><img src="/img/tp-cash.webp" alt="36-month cash balance chart for a sample business plan, showing the lowest cash point and break-even month" width="1333" height="729" loading="lazy"><figcaption>A 36-month cash curve from the same fictional sample plan.</figcaption></figure>
 
 <h2>Step 6: Get the charts and the Word document</h2>
 <p>Once the sections are settled, ask Claude to assemble one Word document with a table of contents, numbered sections and the charts embedded. Expect to spend time getting the charts consistent with each other and with the numbers.</p>
 
 <h2>Step 7: Stress-test it before anyone else does</h2>
-<p>Start a fresh chat in the same project and ask Claude to read the plan as a skeptical investor or loan officer: what would they reject, which numbers look too optimistic, what's missing. Then fix those points.</p>
+<p>Before you send it, ask Claude in a fresh chat to read the plan critically, the way a skeptical investor or lender would, and fix what it finds.</p>
 <p>Finally, check every figure yourself before you send the plan to a bank or an investor. Claude labels its assumptions; it's your job to confirm or replace them.</p>
 
 <h2>Where plain prompting runs out</h2>
-<p>You can do all of the above with careful prompting, and it works. It also takes hours of steering: knowing which questions matter for your venture, keeping numbers consistent across nine sections, getting thirty charts to match, laying out the Word file, and checking it all. That is the part we built the plugin to do.</p>
+<p>You can do all of the above with careful prompting, and it works. It also takes hours of steering: knowing which questions matter for your venture, keeping numbers consistent across every section, getting thirty charts to match, laying out the Word file, and checking it all. That is the part we built the plugin to do.</p>
 <div class="cta"><h2>Want the whole plan done for you?</h2><p>Useful Agents for Founders runs these methods inside Claude or ChatGPT and writes a complete business plan in Word with about 30 charts.</p><a class="btn" href="/founders/#free" data-goatcounter-click="guide-cta-free">Get the free edition</a><a class="btn ghost" href="/founders/">See the full edition</a></div></article></div></main><footer><p><a href="/legal/terms.html">Product Terms</a> · <a href="/legal/license.html">Licence</a> · <a href="/legal/free-edition-license.html">Free Edition Licence</a> · <a href="/legal/privacy.html">Privacy Policy</a> · <a href="/legal/notices.html">Notices</a> · <a href="mailto:support@usefulagents.net">Contact</a> · <a href="#" onclick="gmgCookieSettings(event)">Cookie settings</a> · <a href="/fr/" lang="fr">Français</a></p><p>© 2026 Useful Agents · a brand of Youssoupha Gueye · 4-7305 Rue de Chambéry, Brossard, QC, Canada</p></footer><script>document.addEventListener('click',function(e){document.querySelectorAll('details.menu[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key=='Escape')document.querySelectorAll('details.menu[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus()})});</script><script data-goatcounter="https://usefulagents.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

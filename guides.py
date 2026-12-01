@@ -4,6 +4,15 @@ Each article is one file: content/guides/<slug>.<lang>.html  (lang = en | fr)
 First line is a JSON header, the rest is the article body (HTML, starting at the first <h2>):
   {"title": "...", "h1": "...", "desc": "...", "date": "2026-12-01", "pair": "<slug of the other-language twin or null>", "lede": "..."}
 EN pages go to /guides/<slug>.html, FR pages to /fr/guides/<slug>.html.
+
+CONTENT RULES (from the owner; they override any task instruction that asks for more):
+Guides teach WHAT a good plan needs and WHY. They must never give away how the plugin works, so an article can't replace it.
+- Never reproduce or paraphrase the plugin's skill instructions, question lists, checklists, quality checks, scoring rubrics, report structure spec or chart specifications.
+- At most ONE short, generic starter prompt per article (2-3 lines). No prompt libraries, no step-by-step prompt chains.
+- At most ONE worked example per article. Concepts and formulas that are public knowledge are fine (e.g. TAM/SAM/SOM, runway = cash / net burn).
+- Overview articles summarise and link; they don't lay out an end-to-end workflow.
+- Every article names honestly what is hard to do by hand (judging which questions matter, keeping numbers consistent across sections, ~30 matching charts, the Word layout, the checks): that gap is what the plugin sells.
+- Public copy describes outcomes; it doesn't list the plugin's internal methods.
 """
 import json, re, html, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent

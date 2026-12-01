@@ -9,7 +9,6 @@
 
 ## Learn more
 
-- [What it's built on](https://usefulagents.net/foundations.html): the frameworks behind each skill
 - [First questions to ask](https://usefulagents.net/start.html)
 - [FAQ](https://usefulagents.net/faq.html)
 - [Product terms](https://usefulagents.net/legal/terms.html)

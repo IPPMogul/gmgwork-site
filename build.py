@@ -221,3 +221,6 @@ for key, src, lang, out in [('license','en_LICENSE.txt','en','LICENSE.txt'), ('f
                             ('notices','en_NOTICES.md','en','NOTICES.md'), ('license','fr_LICENCE.txt','fr','LICENCE.txt'),
                             ('free','fr_LICENCE_EDITION_GRATUITE.txt','fr','LICENCE_EDITION_GRATUITE.txt'), ('notices','fr_AVIS_DE_TIERS.md','fr','AVIS_DE_TIERS.md')]:
     (PKG / out).write_text(fill(L(src), lang, key))
+
+# SEO pass (canonical, hreflang, meta, JSON-LD, sitemap, robots): keep last
+import seo; seo.main()

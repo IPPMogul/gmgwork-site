@@ -1,0 +1,16 @@
+# Useful Agents
+
+> Useful Agents makes plugins for Claude and ChatGPT that apply proven professional methods to the user's own work. Available in English and French.
+
+## Products
+
+- [Useful Agents for Founders](https://usefulagents.net/founders/): 11 research-backed entrepreneurship skills (opportunity analysis, business model, go-to-market, financial planning and runway, pitching, IP, product development, venture launch, operations, ecosystem mapping) plus a complete, investor-ready business plan in Word with about 30 charts. Works with Claude and ChatGPT. Free edition (1 skill) or full edition for US$49 one-time, with 12 months of free updates.
+- [French edition / Édition française](https://usefulagents.net/fr/fondateurs/)
+
+## Learn more
+
+- [What it's built on](https://usefulagents.net/foundations.html): the frameworks behind each skill
+- [First questions to ask](https://usefulagents.net/start.html)
+- [FAQ](https://usefulagents.net/faq.html)
+- [Product terms](https://usefulagents.net/legal/terms.html)
+- Contact: support@usefulagents.net

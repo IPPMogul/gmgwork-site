@@ -1,0 +1,65 @@
+{"title": "How to Write a Business Plan with Claude (Step by Step) | Useful Agents", "h1": "How to write a business plan with Claude, step by step", "desc": "A practical, step-by-step way to write an investor-ready business plan with Claude: setup, the brief, market sizing, financials, charts, Word output and checks.", "date": "2026-11-30", "pair": null, "lede": "Claude can draft a serious business plan, not just a template with blanks. It gets there only if you set it up properly, give it what only you know, and check its numbers. Here is the method we use."}
+<h2>What Claude is good at, and what it isn't</h2>
+<p>Claude is strong at the parts of a business plan that take founders the longest: structuring the argument, sizing a market from public data, building a cash model that adds up, and writing clearly. With file creation turned on, it can also draw charts and hand you a Word document.</p>
+<p>It cannot know what only you know: who signs your first contract, what your supplier quoted you, how many customers already said yes. If you don't give it those facts, it will fill the gaps with reasonable-sounding defaults. That is the main way AI business plans go wrong, and most of this guide is about avoiding it.</p>
+
+<h2>Step 1: Collect what only you know</h2>
+<p>Before you open Claude, spend twenty minutes writing down plain facts. Bullet points are fine.</p>
+<ul>
+<li><strong>The venture in one sentence:</strong> what you sell, to whom, where.</li>
+<li><strong>Your first customer:</strong> a real type of buyer, ideally a named one, and who signs the cheque.</li>
+<li><strong>Prices and costs you actually have:</strong> quotes, invoices, your intended price, your own salary.</li>
+<li><strong>Evidence so far:</strong> interviews, a pilot, letters of intent, revenue, or none yet (say so).</li>
+<li><strong>Team:</strong> who does what, and what's missing.</li>
+<li><strong>The ask:</strong> how much you want to raise or borrow, and from whom (bank, angels, a government program, a grant).</li>
+</ul>
+<p>Anything you leave out will be assumed. That is acceptable, as long as every assumption is labelled in the plan.</p>
+
+<h2>Step 2: Set up a Project and the right settings</h2>
+<p>Create a Claude <strong>Project</strong> for the venture and upload your notes, quotes and any older plan or pitch deck into its knowledge. Every chat inside the project starts with that context, so you don't paste it again.</p>
+<p>Then check two settings:</p>
+<ul>
+<li><strong>Web search on</strong>, so Claude can check competitors, regulations and market counts instead of recalling them.</li>
+<li><strong>Code execution and file creation on</strong>, so it can compute the financial model, draw charts and write a Word file. Without it you get text only.</li>
+</ul>
+
+<h2>Step 3: Brief it like an advisor, and tell it to ask first</h2>
+<p>The single most useful instruction is to make Claude ask before it assumes. A brief like this works well:</p>
+<pre>I'm writing a business plan for [venture in one sentence], operating in [city/country], selling to [customer]. My notes and quotes are in this project.
+Before you write anything, ask me up to five questions about facts only I can know (customer, prices, evidence, team, funding). Anything I don't answer, use a sensible default and mark it "(assumption)" wherever it appears.
+Don't invent statistics, quotes or traction. When you can't verify something on the web, say so.</pre>
+<p>Answer its questions in one message. Short answers are fine; "don't know yet" is a valid answer and will turn into a labelled assumption.</p>
+
+<h2>Step 4: Build the plan in sections, in this order</h2>
+<p>Asking for the whole plan in one prompt produces a long, shallow document. Building it in order lets each section use the numbers from the one before. The order that works best:</p>
+<ol>
+<li><strong>Problem and customer.</strong> Who has the problem, how they solve it today, what it costs them.</li>
+<li><strong>Market size.</strong> Ask for a bottom-up estimate: number of potential customers × what each would pay per year, then narrow it to the ones you can actually reach. Insist on sources.</li>
+<li><strong>Competition.</strong> Real named competitors and substitutes, found with web search, and where you're different.</li>
+<li><strong>Business model and pricing.</strong> How you charge, your margins, and what one customer is worth.</li>
+<li><strong>Go-to-market.</strong> The first 10 customers, the channel, and what it costs to win each.</li>
+<li><strong>Financials.</strong> A monthly cash model over 36 months: revenue, costs, cash balance, the lowest point, and break-even.</li>
+<li><strong>Funding and use of funds.</strong> How much, from whom, and what it buys in milestones.</li>
+<li><strong>Risks.</strong> The three to five things that would kill the plan, and what you'll do about each.</li>
+<li><strong>Executive summary, last.</strong> It's a summary of the decisions above, so write it once they exist.</li>
+</ol>
+<figure><img src="/img/tp-market.webp" alt="Market size chart showing total, serviceable and obtainable market for a sample heat-pump service company" width="1348" height="964" loading="lazy"><figcaption>A bottom-up market size from a sample plan: each circle is built from a count of buildings times a fee, with the source and assumption stated.</figcaption></figure>
+
+<h2>Step 5: Make the numbers hold together</h2>
+<p>The financial section is where AI drafts most often fall apart: the price in the pricing section differs from the price in the cash model, or the hiring plan doesn't match the salary line. Two habits fix most of it:</p>
+<ul>
+<li>Ask Claude to compute the model in code and show the table, not to describe numbers in prose.</li>
+<li>Ask it to list every figure used in more than one section and confirm they match.</li>
+</ul>
+<p>Also ask for runway the honest way: cash divided by <em>net</em> monthly burn (spending minus revenue actually collected), and how many months before the cash runs out you need to start raising. Raising usually takes months, so the answer is earlier than most founders expect.</p>
+<figure><img src="/img/tp-cash.webp" alt="36-month cash balance chart for a sample business plan, showing the lowest cash point and break-even month" width="1333" height="729" loading="lazy"><figcaption>A 36-month cash curve: the lowest point tells you how much to raise, not the total costs.</figcaption></figure>
+
+<h2>Step 6: Get the charts and the Word document</h2>
+<p>Once the sections are settled, ask Claude to assemble one Word document with a table of contents, numbered sections and the charts embedded. Ask for one consistent chart style (same fonts and colours) and a clear title on each chart that states the takeaway, not just the topic.</p>
+
+<h2>Step 7: Stress-test it before anyone else does</h2>
+<p>Start a fresh chat in the same project and ask Claude to read the plan as a skeptical investor or loan officer: what would they reject, which numbers look too optimistic, what's missing. Then fix those points.</p>
+<p>Finally, check every figure yourself before you send the plan to a bank or an investor. Claude labels its assumptions; it's your job to confirm or replace them.</p>
+
+<h2>Where plain prompting runs out</h2>
+<p>You can do all of the above with careful prompts, and it works. It also takes a few hours of steering: reminding Claude to ask first, keeping numbers consistent across nine sections, getting thirty charts to match. That is the part we automated.</p>

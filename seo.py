@@ -67,15 +67,16 @@ def product_ld(lang, url, desc):
                        {'@type': 'Offer', 'name': 'Édition complète' if fr else 'Full edition', 'price': '49', 'priceCurrency': 'USD',
                         'availability': 'https://schema.org/InStock'}]}
 
-def process(path, lang, url, alt, title, desc, og, s):
+def process(path, lang, url, alt, title, desc, og, s, extra_ld=None):
     s = re.sub(r'\n?<!-- seo -->.*?<!-- /seo -->', '', s, flags=re.S)
     s = re.sub(r'\n?<(?:link rel="alternate" hreflang|link rel="canonical"|meta (?:property="og:|name="twitter:|name="description"|name="robots"))[^>]*>', '', s)
     if title: s = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}</title>', s, count=1, flags=re.S)
     t = html.unescape(re.search(r'<title>(.*?)</title>', s, re.S).group(1))
-    en, fr = (url, alt) if lang == 'en' else (alt, url)
-    tags = [f'<meta name="description" content="{esc(desc)}">', f'<link rel="canonical" href="{SITE}{url}">',
-            f'<link rel="alternate" hreflang="en" href="{SITE}{en}">', f'<link rel="alternate" hreflang="fr" href="{SITE}{fr}">',
-            f'<link rel="alternate" hreflang="x-default" href="{SITE}{en}">']
+    tags = [f'<meta name="description" content="{esc(desc)}">', f'<link rel="canonical" href="{SITE}{url}">']
+    if alt:
+        en, fr = (url, alt) if lang == 'en' else (alt, url)
+        tags += [f'<link rel="alternate" hreflang="en" href="{SITE}{en}">', f'<link rel="alternate" hreflang="fr" href="{SITE}{fr}">',
+                 f'<link rel="alternate" hreflang="x-default" href="{SITE}{en}">']
     if og:
         img = OG[og][lang]
         tags += [f'<meta property="og:type" content="website">', f'<meta property="og:site_name" content="Useful Agents">',
@@ -91,6 +92,7 @@ def process(path, lang, url, alt, title, desc, og, s):
                         'inLanguage': ['en', 'fr'], 'publisher': {'@id': SITE + '/#org'}}]
     if url in ('/founders/', '/fr/fondateurs/'): graph += [ORG, product_ld(lang, SITE + url, desc)]
     if url in ('/faq.html', '/fr/faq.html'): graph.append(faq_ld(s))
+    if extra_ld: graph.append(extra_ld)
     if graph:
         tags.append('<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('</', '<\\/') + '</script>')
     s = re.sub(r'(</title>)', r'\1\n<!-- seo -->\n' + '\n'.join(tags).replace('\\', r'\\') + '\n<!-- /seo -->', s, count=1)
@@ -105,6 +107,10 @@ def main():
         for lang, url, alt, t, d in (('en', en, fr, te, de), ('fr', fr, en, tf, df)):
             p = file_of(url); process(p, lang, url, alt, t, d, og, p.read_text(encoding='utf-8'))
         urls.append((en, fr, pr))
+    import guides
+    gp = guides.seo_pages(guides.load())
+    for lang, url, alt, desc, ld, pr in gp:
+        p = file_of(url); process(p, lang, url, alt, None, desc, 'founders', p.read_text(encoding='utf-8'), ld)
     # archived legal versions: keep reachable, keep out of search
     for p in list(ROOT.glob('legal/20*/*.html')) + list(ROOT.glob('fr/legal/20*/*.html')):
         s = p.read_text(encoding='utf-8')
@@ -119,6 +125,14 @@ def main():
                    f'  <xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/>',
                    f'  <xhtml:link rel="alternate" hreflang="fr" href="{SITE}{fr}"/>',
                    f'  <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{en}"/></url>']
+    for lang, url, alt, desc, ld, pr in gp:
+        lm = lastmod(file_of(url)) or datetime.date.today().isoformat()
+        sm.append(f'<url><loc>{SITE}{url}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority>')
+        if alt:
+            en, fr = (url, alt) if lang == 'en' else (alt, url)
+            sm += [f'  <xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/>', f'  <xhtml:link rel="alternate" hreflang="fr" href="{SITE}{fr}"/>',
+                   f'  <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{en}"/>']
+        sm[-1] += '</url>'
     (ROOT / 'sitemap.xml').write_text('\n'.join(sm + ['</urlset>', '']), encoding='utf-8')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
 

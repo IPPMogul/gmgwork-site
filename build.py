@@ -224,4 +224,5 @@ for key, src, lang, out in [('license','en_LICENSE.txt','en','LICENSE.txt'), ('f
     (PKG / out).write_text(fill(L(src), lang, key))
 
 # SEO pass (canonical, hreflang, meta, JSON-LD, sitemap, robots): keep last
+import guides; guides.build()
 import seo; seo.main()

@@ -238,3 +238,7 @@ footer a{color:var(--muted)}footer p{margin:6px 0}
 .more h3{margin-bottom:16px}
 @media (max-width:720px){.plan{margin:16px 0 32px}}
 .skill-name .free{font-family:var(--sans);font-size:.72rem;font-weight:600;background:var(--accent);color:#fff;padding:2px 8px;border-radius:999px;vertical-align:2px;margin-left:4px}
+.compare .plain img{width:100%;height:auto}
+.compare .plain .you-turn{margin:18px 0 18px 12%;padding:10px 14px;border-radius:14px 14px 4px 14px;background:#eef0fb;color:#1b1c22}
+.compare .plain .you-turn>b{display:block;margin-bottom:6px}
+.compare .plain .you-turn>b span{font-weight:400;opacity:.7}

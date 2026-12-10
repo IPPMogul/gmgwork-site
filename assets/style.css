@@ -237,3 +237,4 @@ footer a{color:var(--muted)}footer p{margin:6px 0}
 .plan .plan-lead{max-width:640px;margin:-18px auto 12px;font-size:1.1rem;color:var(--ink2)}
 .more h3{margin-bottom:16px}
 @media (max-width:720px){.plan{margin:16px 0 32px}}
+.skill-name .free{font-family:var(--sans);font-size:.72rem;font-weight:600;background:var(--accent);color:#fff;padding:2px 8px;border-radius:999px;vertical-align:2px;margin-left:4px}

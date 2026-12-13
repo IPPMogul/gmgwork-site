@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v=proof3">
+<script src="/assets/consent.js?v=proof3" defer></script><script>(function(){try{var k='ua-lang',s=localStorage;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[lang]');if(a)s.setItem(k,a.getAttribute('lang'))});var p=location.pathname,m={'/':'/fr/','/index.html':'/fr/','/founders/':'/fr/fondateurs/','/founders/index.html':'/fr/fondateurs/'};if(m[p]&&!s.getItem(k)){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';if(/^fr\b/i.test(l))location.replace(m[p]+location.search+location.hash)}}catch(e){}})();</script><style id="menu-css">details.menu{position:relative;border:0;padding:0}.menu summary{font-weight:inherit}.menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;color:var(--ink2);padding:6px 0}.menu summary::-webkit-details-marker{display:none}.menu summary:hover{color:var(--accent)}.menu summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}.menu[open] summary::after{transform:translateY(2px) rotate(-135deg)}.menu-panel{position:absolute;right:0;top:calc(100% + 10px);z-index:20;width:min(340px,86vw);background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 12px 32px rgba(15,17,21,.12)}.menu-panel a{display:block;padding:12px 14px;border-radius:10px;color:var(--ink);text-decoration:none}.menu-panel a:hover,.menu-panel a:focus-visible{background:var(--soft);color:var(--ink)}.menu-panel b{display:block;font-family:var(--head)}.menu-panel span{display:block;font-size:.85rem;color:var(--muted);font-weight:400}.menu-panel .all{border-top:1px solid var(--line);margin-top:6px;padding-top:12px;font-size:.88rem;color:var(--accent)}@media (prefers-reduced-motion:reduce){.menu summary::after{transition:none}}</style>
+<title>Gross vs Net Burn: Why Your Runway Number Is Wrong | Useful Agents</title>
+<!-- seo -->
+<meta name="description" content="Gross burn vs net burn explained with one worked example: how to calculate burn rate and runway, the common errors, what investors ask for, and what to do next.">
+<link rel="canonical" href="https://usefulagents.net/guides/runway-gross-vs-net-burn.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Useful Agents">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://usefulagents.net/guides/runway-gross-vs-net-burn.html">
+<meta property="og:title" content="Gross vs Net Burn: Why Your Runway Number Is Wrong | Useful Agents">
+<meta property="og:description" content="Gross burn vs net burn explained with one worked example: how to calculate burn rate and runway, the common errors, what investors ask for, and what to do next.">
+<meta property="og:image" content="https://usefulagents.net/img/og-founders-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gross vs Net Burn: Why Your Runway Number Is Wrong | Useful Agents">
+<meta name="twitter:description" content="Gross burn vs net burn explained with one worked example: how to calculate burn rate and runway, the common errors, what investors ask for, and what to do next.">
+<meta name="twitter:image" content="https://usefulagents.net/img/og-founders-en.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Your runway number is probably wrong: gross vs net burn", "description": "Gross burn vs net burn explained with one worked example: how to calculate burn rate and runway, the common errors, what investors ask for, and what to do next.", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "en", "author": {"@id": "https://usefulagents.net/#org"}, "publisher": {"@id": "https://usefulagents.net/#org"}, "mainEntityOfPage": "https://usefulagents.net/guides/runway-gross-vs-net-burn.html", "image": "https://usefulagents.net/img/tp-cash.webp"}]}</script>
+<!-- /seo -->
+<style>.guide{max-width:720px;font-size:1.06rem;line-height:1.65}.guide h1{font-size:clamp(2rem,4vw,2.8rem);line-height:1.08;letter-spacing:-.02em;margin:48px 0 12px}.guide .lede{font-size:1.2rem;color:var(--ink2);margin:0 0 8px}.guide .meta{color:var(--muted);font-size:.9rem;margin:0 0 32px}.guide h2{margin:44px 0 12px}.guide figure{margin:28px 0}.guide figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.guide figcaption{font-size:.88rem;color:var(--muted);margin-top:6px}.guide pre{white-space:pre-wrap;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:.95rem}.guide .cta{background:var(--ink);color:#fff;border-radius:20px;padding:32px;margin:56px 0}.guide .cta h2{margin:0 0 8px;color:#fff}.guide .cta p{color:#D5D8DE}.guide .cta .btn{margin:8px 12px 0 0}.guide-list{list-style:none;padding:0;max-width:720px}.guide-list li{border-top:1px solid var(--line);padding:20px 0}.guide-list a{font-family:var(--head);font-size:1.25rem;color:var(--ink);text-decoration:none}.guide-list a:hover{color:var(--accent)}.guide-list p{margin:4px 0 0;color:var(--ink2)}</style></head>
+<body><header class="top"><a class="brand" href="/">Useful Agents <span class="by">for Founders</span></a>
+<nav><details class="menu"><summary>Products</summary><div class="menu-panel"><a href="/founders/"><b>for Founders</b><span>Business plan, market, runway, pitch</span></a><a class="all" href="/#products">All products</a></div></details><a href="/guides/">Guides</a><a href="/faq.html">FAQ</a><a href="/fr/" lang="fr">Français</a></nav></header>
+<main><div class="wrap"><article class="legal guide"><h1>Your runway number is probably wrong: gross vs net burn</h1><p class="lede">Runway looks like simple division: cash in the bank divided by monthly burn. Most runway numbers are still wrong, because the burn figure underneath them is the wrong one, or is built from money that hasn't arrived yet. Here is how to get it right.</p><p class="meta">Useful Agents · Updated <time datetime="2026-12-13">2026-12-13</time></p><h2>Gross burn vs net burn, in one minute</h2>
+<p>Both numbers measure how fast cash leaves the business each month. They differ in whether revenue counts.</p>
+<ul>
+<li><strong>Gross burn</strong> is everything you spend in a month: salaries, rent, software, marketing, contractors. Carta defines it as <a href="https://carta.com/learn/startups/metrics/burn-rate/" rel="noopener">"the company's total monthly cash outflow"</a>, before any revenue.</li>
+<li><strong>Net burn</strong> is what you actually lose each month after the cash that comes in: <em>net burn = gross burn − monthly cash revenue</em>. First Round describes it as <a href="https://review.firstround.com/glossary/burn-rate/" rel="noopener">how much cash a company "actually loses each month after accounting for revenue"</a>.</li>
+</ul>
+<p>Runway is the number of months you can keep going before the bank account hits zero:</p>
+<pre>Runway (months) = cash in the bank ÷ net monthly burn</pre>
+<p>Before you have revenue, gross and net burn are the same number. The difference starts to matter, and to mislead, as soon as money comes in. Getting runway right is one of the things a <a href="/founders/">complete business plan</a> has to show, because every other section depends on how long the money lasts.</p>
+
+<h2>Burn rate vs runway: two different questions</h2>
+<p>People use the two words interchangeably, but they answer different questions. <strong>Burn rate</strong> is a speed: dollars per month. <strong>Runway</strong> is a distance: months until the cash runs out at that speed. A falling burn rate lengthens runway; a large one-off payment shortens it without changing the burn rate at all. Track both.</p>
+
+<h2>How to calculate burn rate: a worked example</h2>
+<p>Take a fictional company with $300,000 in the bank at the end of March. Over the last three months it spent, on average, $50,000 a month. It invoices about $20,000 a month to customers.</p>
+<p><strong>Step 1: gross burn.</strong> Use an average of recent months, not one month, so a quiet or unusually busy month doesn't distort it. Average spend: <strong>$50,000 a month</strong>.</p>
+<p><strong>Step 2: net burn, the naive way.</strong> $50,000 − $20,000 invoiced = $30,000 a month. Runway: $300,000 ÷ $30,000 = <strong>10 months</strong>.</p>
+<p><strong>Step 3: net burn, the honest way.</strong> Look at what customers actually paid. Say they pay on 60-day terms and some invoices slip, so cash received has averaged $14,000 a month. Last quarter also included a one-off $9,000 annual software licence, which inflated the average by $3,000 a month. Strip that out of the recurring burn, but keep in mind that it will come back next year.</p>
+<pre>Recurring gross burn:  $50,000 − $3,000 = $47,000
+Cash collected:                         $14,000
+Net burn:              $47,000 − $14,000 = $33,000
+Runway:                $300,000 ÷ $33,000 ≈ 9.1 months</pre>
+<p><strong>Step 4: the date that matters.</strong> 9.1 months is not how long you have to act. If you plan for a raise to take around six months and want three months of cash left at closing as a buffer, you need to start raising almost immediately. The "10 months" figure from Step 2 would have told you that you had time to spare.</p>
+<p>As a cross-check, First Round suggests a simpler method: <a href="https://review.firstround.com/glossary/burn-rate/" rel="noopener">starting cash minus ending cash, divided by the number of months</a>. If that number and your Step 3 number are far apart, something in your spreadsheet doesn't match your bank statement.</p>
+<figure><img src="/img/tp-cash.webp" alt="36-month cash balance chart for a sample business plan, showing the lowest cash point and break-even month" width="1333" height="729" loading="lazy"><figcaption>A 36-month cash curve from a fictional sample plan. The lowest point on the curve, not today's balance, decides when you must have new money in the bank.</figcaption></figure>
+
+<h2>The four errors behind most wrong runway numbers</h2>
+<h3>1. Using invoiced revenue instead of collected cash</h3>
+<p>Runway is about cash. Revenue you've invoiced but not collected doesn't pay salaries. If customers pay on 30, 60 or 90-day terms, or some pay late, your net burn is higher than your income statement suggests. Use cash received, and be conservative about what's still outstanding.</p>
+<h3>2. Treating one-off costs as recurring, or forgetting them</h3>
+<p>A legal bill, a deposit or an annual licence can make one quarter look expensive. Take one-offs out of the monthly burn, then list the ones you know are coming (renewals, equipment, a hire's first-month costs) and subtract them from cash in the month they land. Leaving them out entirely makes runway look longer than it is.</p>
+<h3>3. Using today's burn for the next twelve months</h3>
+<p>Burn rarely stays flat. If you plan to hire two people in the spring, runway calculated on today's spending is wrong from the day they start. Build month-by-month forecasts of spending and collections, and read runway off the forecast, not off a single division.</p>
+<h3>4. Ignoring how long raising takes, and leaving no buffer</h3>
+<p>The month your cash hits zero is not your deadline. Your deadline is that month minus the time it takes to raise, minus a safety margin for a round that closes late or a customer that pays late. Raising money usually takes months, so the practical question is "when must I start?", not "when do I run out?".</p>
+
+<h2>Which number do investors ask for?</h2>
+<p>Investors usually ask for <strong>net burn</strong> and <strong>runway</strong>, and they look at gross burn to understand what you're spending on. First Round notes that investors use burn rate to <a href="https://review.firstround.com/glossary/burn-rate/" rel="noopener">gauge discipline and efficiency and the likelihood of hitting key milestones before the next round</a>. Carta puts the underlying question plainly: <a href="https://carta.com/learn/startups/metrics/burn-rate/" rel="noopener">what you are spending their money on, where that money is taking the company, and when they will see a return</a>.</p>
+<p>So give both numbers, say whether net burn uses cash collected or revenue booked, and show what the money buys: which milestones you reach before the next raise.</p>
+<p>How much runway should you have? There is no single standard. As a rule of thumb, First Round suggests early-stage startups <a href="https://review.firstround.com/glossary/burn-rate/" rel="noopener">aim for 12–18 months of runway, and 24–36 months in tight fundraising markets</a>. Treat that as a starting point and adjust it to how long raising actually takes in your sector and country.</p>
+
+<h2>What to do when runway is short</h2>
+<p>If the honest number is shorter than you'd like, act early, while you still have choices.</p>
+<ul>
+<li><strong>Collect faster.</strong> Shorten payment terms, invoice on time, chase late payers, ask for deposits or annual prepayment. This lowers net burn without cutting anything.</li>
+<li><strong>Cut or delay costs that don't move the next milestone.</strong> Postpone hires, pause tools and spending you can restart later.</li>
+<li><strong>Start the raise now</strong>, using the deadline from Step 4, not the zero-cash date.</li>
+<li><strong>Look at non-dilutive options</strong>: grants, revenue-based financing or a bank line, depending on your stage and country.</li>
+<li><strong>Redefine the milestone.</strong> If the next round needs proof you can't reach in time, choose a smaller milestone you can reach and raise against it.</li>
+</ul>
+<p>Whatever you choose, rerun the forecast and check that the new runway covers the time to raise plus your buffer.</p>
+
+<h2>Where doing it by hand gets hard</h2>
+<p>The formula fits on one line. The hard part is everything around it: a month-by-month forecast that separates invoiced from collected cash, one-off costs placed in the right month, hiring plans that match the salary line, a runway figure that agrees with the funding ask, and charts that show all of it consistently. Our guide to <a href="/guides/business-plan-with-claude.html">writing a business plan with Claude</a> covers how to keep those numbers consistent across sections, and the <a href="/guides/tam-sam-som-local-business.html">TAM, SAM, SOM guide</a> covers the market side that your revenue forecast depends on.</p>
+<div class="cta"><h2>Want the whole plan done for you?</h2><p>Useful Agents for Founders runs these methods inside Claude or ChatGPT and writes a complete business plan in Word with about 30 charts.</p><a class="btn" href="/founders/#free" data-goatcounter-click="guide-cta-free">Get the free edition</a><a class="btn ghost" href="/founders/">See the full edition</a></div></article></div></main><footer><p><a href="/legal/terms.html">Product Terms</a> · <a href="/legal/license.html">Licence</a> · <a href="/legal/free-edition-license.html">Free Edition Licence</a> · <a href="/legal/privacy.html">Privacy Policy</a> · <a href="/legal/notices.html">Notices</a> · <a href="mailto:support@usefulagents.net">Contact</a> · <a href="#" onclick="gmgCookieSettings(event)">Cookie settings</a> · <a href="/fr/" lang="fr">Français</a></p><p>© 2026 Useful Agents · a brand of Youssoupha Gueye · 4-7305 Rue de Chambéry, Brossard, QC, Canada</p></footer><script>document.addEventListener('click',function(e){document.querySelectorAll('details.menu[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});document.addEventListener('keydown',function(e){if(e.key=='Escape')document.querySelectorAll('details.menu[open]').forEach(function(d){d.removeAttribute('open');d.querySelector('summary').focus()})});</script><script data-goatcounter="https://usefulagents.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

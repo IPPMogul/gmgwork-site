@@ -24,11 +24,11 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://usefulagents.net/start.html"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://usefulagents.net/fr/demarrer.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://usefulagents.net/start.html"/></url>
-<url><loc>https://usefulagents.net/faq.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
+<url><loc>https://usefulagents.net/faq.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority>
   <xhtml:link rel="alternate" hreflang="en" href="https://usefulagents.net/faq.html"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://usefulagents.net/fr/faq.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://usefulagents.net/faq.html"/></url>
-<url><loc>https://usefulagents.net/fr/faq.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
+<url><loc>https://usefulagents.net/fr/faq.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority>
   <xhtml:link rel="alternate" hreflang="en" href="https://usefulagents.net/faq.html"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://usefulagents.net/fr/faq.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://usefulagents.net/faq.html"/></url>
@@ -80,7 +80,7 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://usefulagents.net/legal/versions.html"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://usefulagents.net/fr/legal/versions.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://usefulagents.net/legal/versions.html"/></url>
-<url><loc>https://usefulagents.net/guides/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority>
+<url><loc>https://usefulagents.net/guides/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority>
   <xhtml:link rel="alternate" hreflang="en" href="https://usefulagents.net/guides/"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://usefulagents.net/fr/guides/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://usefulagents.net/guides/"/></url>
@@ -100,4 +100,5 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://usefulagents.net/guides/tam-sam-som-local-business.html"/>
   <xhtml:link rel="alternate" hreflang="fr" href="https://usefulagents.net/fr/guides/tam-sam-som-exemple.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://usefulagents.net/guides/tam-sam-som-local-business.html"/></url>
+<url><loc>https://usefulagents.net/guides/write-business-plan-with-ai.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 </urlset>
